@@ -1,6 +1,7 @@
 package com.nextzenorbit.app.feature.auth.ui;
 
 import android.content.Context;
+import android.content.pm.ApplicationInfo;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
@@ -10,6 +11,7 @@ import com.google.android.material.button.MaterialButton;
 import com.nextzenorbit.app.R;
 import com.nextzenorbit.app.core.utils.UiUtils;
 import com.nextzenorbit.app.databinding.ActivitySignInBinding;
+import com.nextzenorbit.app.feature.dashboard.ui.DashboardActivity;
 
 /**
  * Native "Welcome back" authentication screen supporting Google sign-in and an Email SSO hook.
@@ -57,9 +59,23 @@ public class SignInActivity extends BaseAuthActivity {
 
     /**
      * Future integration point: Android Credential Manager Google sign-in and backend session fetch.
+     *
+     * <p>During debug development, navigates directly to the candidate dashboard without
+     * opening the Google account selector, authenticating, or creating a fake session.
      */
     protected void onContinueWithGoogleClicked() {
+        if (isDebuggable()) {
+            if (!tryAcquireNavigationLock()) {
+                return;
+            }
+            DashboardActivity.start(this);
+            return;
+        }
         showAuthPlaceholderFeedback(R.string.msg_auth_google_placeholder);
+    }
+
+    private boolean isDebuggable() {
+        return (getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0;
     }
 
     /**

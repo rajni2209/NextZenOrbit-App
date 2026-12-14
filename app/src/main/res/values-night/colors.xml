@@ -58,4 +58,47 @@
     <color name="app_selection_item_selected_border">#73FF2869</color>
     <color name="app_bottom_bar_scrim_mid">#CC0D0C11</color>
     <color name="app_bottom_bar_scrim_end">#F50D0C11</color>
+
+    <!-- Dashboard Semantic Tokens (Dark mode) -->
+    <color name="dashboard_bg_base">@color/dark_bg_primary</color>
+    <color name="dashboard_glow_top_left">#FF360B1D</color>
+    <color name="dashboard_glow_top_right">#FF261133</color>
+    <color name="dashboard_glow_bottom">#FF0C222D</color>
+    <color name="dashboard_card_bg">#E614131A</color>
+    <color name="dashboard_card_border">#24FFFFFF</color>
+    <color name="dashboard_drawer_bg">#FF111017</color>
+    <color name="dashboard_drawer_scrim">#99000000</color>
+    <color name="dashboard_drawer_selected_bg">#26FF0048</color>
+    <color name="dashboard_bottom_nav_bg">#F5111017</color>
+    <color name="dashboard_bottom_nav_selected_bg">#24FF0048</color>
+    <color name="dashboard_pro_badge_bg">#1FF59E0B</color>
+    <color name="dashboard_pro_badge_border">#59FBBF24</color>
+    <color name="dashboard_pro_badge_text">#FFFBBF24</color>
+    <color name="dashboard_qa_resume_bg">#1CFF0048</color>
+    <color name="dashboard_qa_resume_border">#4DFF2869</color>
+    <color name="dashboard_qa_resume_icon_bg">#2EFF0048</color>
+    <color name="dashboard_qa_analyzer_bg">#21BC38B0</color>
+    <color name="dashboard_qa_analyzer_border">#4DBC38B0</color>
+    <color name="dashboard_qa_analyzer_icon_bg">#2EBC38B0</color>
+    <color name="dashboard_qa_tracker_bg">#1A22D3EE</color>
+    <color name="dashboard_qa_tracker_border">#4D22D3EE</color>
+    <color name="dashboard_qa_tracker_icon_bg">#2622D3EE</color>
+    <color name="dashboard_qa_tracker_accent">@color/brand_cyan</color>
+    <color name="dashboard_qa_btn_bg">#1AFFFFFF</color>
+    <color name="dashboard_qa_btn_border">#2EFFFFFF</color>
+    <color name="dashboard_empty_state_bg">#B814131A</color>
+    <color name="dashboard_empty_state_border">#3DFFFFFF</color>
+    <color name="dashboard_empty_icon_bg">#1FFF0048</color>
+    <color name="dashboard_badge_new_bg">#26FF0048</color>
+    <color name="dashboard_badge_new_border">#66FF2869</color>
+
+    <!-- Profile Screen Semantic Tokens (Dark mode) -->
+    <color name="profile_avatar_glow">#52FF0048</color>
+    <color name="profile_avatar_fallback_bg">#FF231628</color>
+    <color name="profile_pill_bg">#4D1C1A26</color>
+    <color name="profile_pill_border">#2EFFFFFF</color>
+    <color name="profile_edit_btn_bg">#14FF2869</color>
+    <color name="profile_work_type_pill_bg">#24FF0048</color>
+    <color name="profile_divider">#1FFFFFFF</color>
+    <color name="profile_row_label">#FFEAE6F2</color>
 </resources>

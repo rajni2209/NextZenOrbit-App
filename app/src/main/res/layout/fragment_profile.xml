@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nsv_profile_content"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <FrameLayout
+        android:id="@+id/fl_profile_scroll_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.nextzenorbit.app.feature.profile.ui.ProfileOrbitalBackdropView
+            android:id="@+id/view_profile_orbital_backdrop"
+            android:layout_width="match_parent"
+            android:layout_height="340dp"
+            android:layout_gravity="top" />
+
+        <LinearLayout
+            android:id="@+id/ll_profile_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/profile_horizontal_padding"
+            android:paddingTop="12dp"
+            android:paddingEnd="@dimen/profile_horizontal_padding"
+            android:paddingBottom="28dp">
+
+            <!-- Top-left Profile Heading -->
+            <TextView
+                android:id="@+id/tv_profile_heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp"
+                android:text="@string/profile_heading"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ProfileHeading" />
+
+            <!-- Centered Profile Avatar & Camera Action -->
+            <FrameLayout
+                android:id="@+id/fl_profile_avatar_wrapper"
+                android:layout_width="@dimen/profile_avatar_glow_size"
+                android:layout_height="@dimen/profile_avatar_glow_size"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <View
+                    android:id="@+id/view_profile_avatar_glow"
+                    android:layout_width="@dimen/profile_avatar_glow_size"
+                    android:layout_height="@dimen/profile_avatar_glow_size"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_profile_avatar_glow" />
+
+                <com.nextzenorbit.app.feature.profile.ui.ProfileAvatarRingView
+                    android:id="@+id/view_profile_avatar_ring"
+                    android:layout_width="@dimen/profile_avatar_ring_size"
+                    android:layout_height="@dimen/profile_avatar_ring_size"
+                    android:layout_gravity="center" />
+
+                <FrameLayout
+                    android:id="@+id/fl_profile_avatar_clip"
+                    android:layout_width="@dimen/profile_avatar_photo_size"
+                    android:layout_height="@dimen/profile_avatar_photo_size"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_profile_avatar_fallback">
+
+                    <TextView
+                        android:id="@+id/tv_profile_avatar_initials"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/profile_demo_initials"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="@dimen/profile_avatar_initials_size"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/iv_profile_photo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@string/cd_profile_photo"
+                        android:scaleType="centerCrop"
+                        tools:src="@drawable/img_profile_placeholder" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/btn_profile_camera"
+                    android:layout_width="@dimen/profile_camera_touch_size"
+                    android:layout_height="@dimen/profile_camera_touch_size"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_profile_change_photo"
+                    android:focusable="true">
+
+                    <View
+                        android:layout_width="@dimen/profile_camera_visual_size"
+                        android:layout_height="@dimen/profile_camera_visual_size"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_profile_camera_button" />
+
+                    <ImageView
+                        android:layout_width="@dimen/profile_camera_icon_size"
+                        android:layout_height="@dimen/profile_camera_icon_size"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_profile_camera"
+                        app:tint="@color/white" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <!-- Identity Stack -->
+            <TextView
+                android:id="@+id/tv_profile_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/profile_demo_name"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ProfileName" />
+
+            <TextView
+                android:id="@+id/tv_profile_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/profile_demo_email"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ProfileEmail" />
+
+            <LinearLayout
+                android:id="@+id/ll_profile_headline_pill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_profile_pill"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="6dp">
+
+                <View
+                    android:layout_width="@dimen/profile_headline_dot_size"
+                    android:layout_height="@dimen/profile_headline_dot_size"
+                    android:background="@drawable/bg_profile_headline_dot" />
+
+                <TextView
+                    android:id="@+id/tv_profile_headline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/profile_demo_headline"
+                    android:textColor="@color/home_text_primary"
+                    android:textSize="@dimen/profile_pill_text_size" />
+            </LinearLayout>
+
+            <!-- Summary Chips -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_profile_summary_chips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <androidx.constraintlayout.helper.widget.Flow
+                    android:id="@+id/flow_profile_chips"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:constraint_referenced_ids="chip_profile_experience,chip_profile_location"
+                    app:flow_horizontalGap="10dp"
+                    app:flow_horizontalStyle="packed"
+                    app:flow_verticalGap="8dp"
+                    app:flow_wrapMode="chain"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <LinearLayout
+                    android:id="@+id/chip_profile_experience"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_profile_pill"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/profile_summary_chip_min_height"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="6dp">
+
+                    <ImageView
+                        android:layout_width="@dimen/profile_summary_chip_icon_size"
+                        android:layout_height="@dimen/profile_summary_chip_icon_size"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_profile_experience"
+                        app:tint="@color/brand_secondary" />
+
+                    <TextView
+                        android:id="@+id/tv_chip_experience"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="@string/profile_demo_chip_experience"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="@dimen/profile_pill_text_size" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/chip_profile_location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_profile_pill"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/profile_summary_chip_min_height"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="6dp">
+
+                    <ImageView
+                        android:layout_width="@dimen/profile_summary_chip_icon_size"
+                        android:layout_height="@dimen/profile_summary_chip_icon_size"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_profile_location"
+                        app:tint="@color/brand_secondary" />
+
+                    <TextView
+                        android:id="@+id/tv_chip_location"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="@string/profile_demo_chip_location"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="@dimen/profile_pill_text_size" />
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Contact & Location Section -->
+            <LinearLayout
+                android:id="@+id/ll_contact_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/profile_section_heading_icon_size"
+                    android:layout_height="@dimen/profile_section_heading_icon_size"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_profile_phone"
+                    app:tint="@color/brand_secondary" />
+
+                <TextView
+                    android:id="@+id/tv_contact_heading"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/profile_section_contact_location"
+                    android:textAppearance="@style/TextAppearance.NextZenOrbit.ProfileSectionHeading" />
+
+                <FrameLayout
+                    android:id="@+id/btn_profile_edit"
+                    android:layout_width="@dimen/profile_edit_btn_touch_size"
+                    android:layout_height="@dimen/profile_edit_btn_touch_size"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_profile_edit"
+                    android:focusable="true">
+
+                    <View
+                        android:layout_width="@dimen/profile_edit_btn_visual_size"
+                        android:layout_height="@dimen/profile_edit_btn_visual_size"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_profile_edit_button" />
+
+                    <ImageView
+                        android:layout_width="@dimen/profile_edit_btn_icon_size"
+                        android:layout_height="@dimen/profile_edit_btn_icon_size"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_profile_edit"
+                        app:tint="@color/home_text_primary" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <include
+                android:id="@+id/include_contact_phone"
+                layout="@layout/component_profile_contact_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+            <include
+                android:id="@+id/include_contact_location"
+                layout="@layout/component_profile_contact_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_contact_linkedin"
+                layout="@layout/component_profile_contact_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Job Preferences Section -->
+            <LinearLayout
+                android:id="@+id/ll_preferences_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/profile_section_spacing"
+                android:layout_marginBottom="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/profile_section_heading_icon_size"
+                    android:layout_height="@dimen/profile_section_heading_icon_size"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_nav_applications"
+                    app:tint="@color/brand_secondary" />
+
+                <TextView
+                    android:id="@+id/tv_preferences_heading"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:text="@string/profile_section_job_preferences"
+                    android:textAppearance="@style/TextAppearance.NextZenOrbit.ProfileSectionHeading" />
+            </LinearLayout>
+
+            <include
+                android:id="@+id/include_pref_role"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_pref_location"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_pref_salary"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_pref_experience"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_pref_work_type"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <include
+                android:id="@+id/include_pref_portals"
+                layout="@layout/component_profile_preference_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</androidx.core.widget.NestedScrollView>

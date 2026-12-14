@@ -17,6 +17,7 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.interpolator.view.animation.FastOutSlowInInterpolator;
 
 /**
  * Shared UI helpers for edge-to-edge system bar styling, system animation checks,
@@ -29,10 +30,29 @@ public final class UiUtils {
      */
     public static final Interpolator DECELERATE_INTERPOLATOR = new DecelerateInterpolator();
 
+    /**
+     * Shared ease-in-out interpolator for bottom navigation sliding selection indicator.
+     */
+    public static final Interpolator EASE_IN_OUT_INTERPOLATOR = new FastOutSlowInInterpolator();
+
     private static final long PRESS_ANIM_MS = 100L;
 
     private UiUtils() {
         // Utility class
+    }
+
+    /**
+     * Converts dp density-independent pixels to raw screen pixels.
+     */
+    public static float dpToPx(@NonNull Context context, float dp) {
+        return dp * context.getResources().getDisplayMetrics().density;
+    }
+
+    /**
+     * Converts dp density-independent pixels to rounded raw screen pixels.
+     */
+    public static int dpToPxInt(@NonNull Context context, float dp) {
+        return Math.round(dpToPx(context, dp));
     }
 
     /**

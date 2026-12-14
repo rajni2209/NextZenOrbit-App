@@ -52,6 +52,12 @@
             android:exported="false"
             android:theme="@style/Theme.NextZenOrbit.Auth"
             android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".feature.dashboard.ui.DashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.NextZenOrbit.Dashboard"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

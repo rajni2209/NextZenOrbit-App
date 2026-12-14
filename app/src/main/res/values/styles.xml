@@ -274,4 +274,76 @@
         <item name="android:background">@drawable/bg_selection_sheet</item>
         <item name="backgroundTint">@null</item>
     </style>
+
+    <!-- Candidate Dashboard Typography & Controls -->
+    <style name="TextAppearance.NextZenOrbit.DashboardGreeting" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/dashboard_greeting_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.12</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.DashboardSectionHeading" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/dashboard_section_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.DashboardDescription" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/dashboard_description_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.42</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.QuickAction" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/dashboard_qa_button_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">@dimen/spacing_md</item>
+        <item name="android:paddingEnd">@dimen/spacing_md</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:textSize">@dimen/dashboard_qa_button_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_dashboard_qa_action_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="iconGravity">textEnd</item>
+        <item name="iconSize">15dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconTint">@color/home_text_primary</item>
+        <item name="rippleColor">@color/ripple_on_surface</item>
+    </style>
+
+    <!-- Candidate Profile Typography -->
+    <style name="TextAppearance.NextZenOrbit.ProfileHeading" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/profile_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ProfileName" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/profile_name_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ProfileEmail" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/profile_email_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ProfileSectionHeading" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/profile_section_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
 </resources>

@@ -456,4 +456,125 @@
         <item>No</item>
         <item>Prefer not to say</item>
     </string-array>
+
+    <!-- Candidate Dashboard -->
+    <string name="dashboard_welcome_back">Welcome back</string>
+    <string name="dashboard_plan_pro">Pro Plan</string>
+    <string name="dashboard_greeting_full">Good afternoon, Beta</string>
+    <string name="dashboard_greeting_highlight">Beta</string>
+    <string name="dashboard_description">Your job search command center. Track applications, optimize resumes with AI, and land your dream role.</string>
+
+    <!-- Dashboard Statistics -->
+    <string name="dashboard_stat_total_activities_label">Total Activities</string>
+    <string name="dashboard_stat_total_activities_value">3</string>
+    <string name="dashboard_stat_resumes_label">Resumes</string>
+    <string name="dashboard_stat_resumes_value">3</string>
+    <string name="dashboard_stat_applications_label">Applications</string>
+    <string name="dashboard_stat_applications_value">0</string>
+    <string name="dashboard_stat_avg_match_label">Avg. Match</string>
+    <string name="dashboard_stat_avg_match_value">—</string>
+    <string name="dashboard_stat_ai_credits_label">AI Credits</string>
+    <string name="dashboard_stat_ai_credits_value">∞</string>
+
+    <!-- Dashboard Quick Actions -->
+    <string name="dashboard_section_quick_actions">Quick Actions</string>
+    <string name="dashboard_qa_create_resume_title">Create Resume</string>
+    <string name="dashboard_qa_create_resume_desc">AI-powered resume builder</string>
+    <string name="dashboard_qa_create_resume_cta">Get Started</string>
+    <string name="dashboard_qa_analyze_job_title">Analyze Job</string>
+    <string name="dashboard_qa_analyze_job_desc">Match score &amp; suggestions</string>
+    <string name="dashboard_qa_analyze_job_cta">Analyze Now</string>
+    <string name="dashboard_qa_track_app_title">Track Application</string>
+    <string name="dashboard_qa_track_app_desc">Log &amp; monitor progress</string>
+    <string name="dashboard_qa_track_app_cta">Add New</string>
+
+    <!-- Dashboard Your Team's Work -->
+    <string name="dashboard_section_team_work">Your Team\'s Work</string>
+    <string name="dashboard_team_empty_title">No team activity yet</string>
+    <string name="dashboard_team_empty_desc">Applications, tailored resumes and cover letters your Orbit team prepares for you will appear here.</string>
+    <string name="dashboard_team_upload_cta">Upload your resume</string>
+
+    <!-- Dashboard Navigation Drawer -->
+    <string name="nav_drawer_section_account">Account</string>
+    <string name="nav_drawer_my_resumes">My Resumes</string>
+    <string name="nav_drawer_cover_letter">Cover Letter</string>
+    <string name="nav_drawer_job_analyzer">Job Analyzer</string>
+    <string name="nav_drawer_job_search">Job Search</string>
+    <string name="nav_drawer_applications">Applications</string>
+    <string name="nav_drawer_messages">Messages</string>
+    <string name="nav_drawer_linkedin">LinkedIn</string>
+    <string name="nav_drawer_offer_compare">Offer Compare</string>
+    <string name="nav_drawer_mock_interview">Mock Interview</string>
+    <string name="nav_drawer_careers">Careers</string>
+    <string name="nav_drawer_subscription">Subscription</string>
+    <string name="nav_drawer_settings">Settings</string>
+    <string name="badge_ai">AI</string>
+    <string name="badge_new">NEW</string>
+
+    <!-- Dashboard Bottom Navigation -->
+    <string name="bottom_nav_dashboard">Dashboard</string>
+    <string name="bottom_nav_inbox">Inbox</string>
+    <string name="bottom_nav_profile">Profile</string>
+
+    <!-- Dashboard Content Descriptions & Placeholder Feedback -->
+    <string name="cd_open_navigation_drawer">Open navigation menu</string>
+    <string name="cd_close_navigation_drawer">Close navigation menu</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="msg_dashboard_notifications_placeholder">Notifications will be available in a future update.</string>
+    <string name="msg_dashboard_destination_placeholder">%1$s will be implemented in an upcoming phase.</string>
+    <string name="msg_dashboard_upload_placeholder">Resume upload from the dashboard will be connected in a future phase.</string>
+
+    <!-- Candidate Profile Screen -->
+    <string name="profile_heading">Profile</string>
+    <string name="profile_demo_name">Beta Test Client</string>
+    <string name="profile_demo_initials">BT</string>
+    <string name="profile_demo_email">beta.client@nextzenorbit.com</string>
+    <string name="profile_demo_headline">test</string>
+    <string name="profile_demo_chip_experience">2 Yrs Exp</string>
+    <string name="profile_demo_chip_location">India</string>
+
+    <string name="profile_section_contact_location">Contact &amp; Location</string>
+    <string name="profile_demo_phone">+91 98765 43210</string>
+    <string name="profile_demo_city">Bangalore, India</string>
+    <string name="profile_demo_linkedin">https://www.linkedin.com/in/betatestclient</string>
+
+    <string name="profile_section_job_preferences">Job Preferences</string>
+    <string name="profile_pref_label_role">Preferred Role</string>
+    <string name="profile_pref_value_role">Software Engineer</string>
+    <string name="profile_pref_label_location">Preferred Location</string>
+    <string name="profile_pref_value_location">India (Remote)</string>
+    <string name="profile_pref_label_salary">Salary Range</string>
+    <string name="profile_pref_value_salary">₹80,000 – ₹1,20,000 / month</string>
+    <string name="profile_pref_label_experience">Years of Experience</string>
+    <string name="profile_pref_value_experience">2 Years</string>
+    <string name="profile_pref_label_work_type">Work Type</string>
+    <string name="profile_pref_value_work_type">Any</string>
+    <string name="profile_pref_label_portals">Preferred Job Portals</string>
+    <string name="profile_pref_value_portals">Indeed, LinkedIn, Naukri</string>
+
+    <string name="cd_profile_photo">Profile photograph</string>
+    <string name="cd_profile_change_photo">Change profile photograph</string>
+    <string name="cd_profile_edit">Edit profile information</string>
+    <string name="msg_profile_photo_placeholder">Profile photo selection will be available in a future update.</string>
+    <string name="msg_profile_edit_placeholder">Profile editing will be available in a future update.</string>
+
+    <!-- Cover Letter Generator -->
+    <string name="cover_letter_title">Cover Letter Generator</string>
+    <string name="cover_letter_description">Create personalized cover letters powered by AI. Select a resume and paste the job description.</string>
+    <string name="cover_letter_form_title">Generate Cover Letter</string>
+    <string name="cover_letter_label_select_resume">Select Resume</string>
+    <string name="cover_letter_placeholder_select_resume">Select a resume</string>
+    <string name="cover_letter_label_company_name">Company Name *</string>
+    <string name="cover_letter_placeholder_company_name">e.g., Google, Infosys, Razorpay</string>
+    <string name="cover_letter_label_job_title">Job Title *</string>
+    <string name="cover_letter_placeholder_job_title">e.g., Senior Software Engineer</string>
+    <string name="cover_letter_label_hiring_manager">Hiring Manager (optional)</string>
+    <string name="cover_letter_placeholder_hiring_manager">e.g., Ms. Priya Sharma</string>
+    <string name="cover_letter_label_job_description">Job Description *</string>
+    <string name="cover_letter_placeholder_job_description">Paste the full job description here...</string>
+    <string name="cover_letter_char_counter_fmt">%1$d characters (minimum 50)</string>
+    <string name="cover_letter_btn_generate">Generate Cover Letter</string>
+    <string name="cover_letter_btn_generating">Generating Cover Letter...</string>
+    <string name="cover_letter_daily_usage">30 of 30 cover letters left today · resets 00:00 GMT</string>
+    <string name="cover_letter_generated_title">Generated Cover Letter</string>
 </resources>

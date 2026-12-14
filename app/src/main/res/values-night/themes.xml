@@ -29,6 +29,11 @@
         <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
     </style>
 
+    <style name="Theme.NextZenOrbit.Dashboard" parent="Theme.NextZenOrbit">
+        <item name="android:windowBackground">@drawable/bg_dashboard_gradient</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+    </style>
+
     <style name="Theme.NextZenOrbit.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/dark_bg_primary</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
