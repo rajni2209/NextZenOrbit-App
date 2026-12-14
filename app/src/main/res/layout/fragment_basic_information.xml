@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nsv_step_1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/screen_horizontal_padding"
+        android:paddingTop="@dimen/spacing_md"
+        android:paddingEnd="@dimen/screen_horizontal_padding"
+        android:paddingBottom="@dimen/spacing_xl">
+
+        <LinearLayout
+            android:id="@+id/ll_step_1_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/app_form_max_width">
+
+            <TextView
+                android:id="@+id/tv_step_1_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_step_1_title"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationStepHeading" />
+
+            <LinearLayout
+                android:id="@+id/card_basic_information"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_application_form_card"
+                android:orientation="vertical"
+                android:padding="@dimen/app_form_card_padding">
+
+                <!-- Country where you want to work * -->
+                <TextView
+                    android:id="@+id/tv_label_country"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_label_country" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_country"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_country_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_country"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Conditional Other country input -->
+                <LinearLayout
+                    android:id="@+id/ll_other_country_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tv_label_other_country"
+                        style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_label_other_country" />
+
+                    <EditText
+                        android:id="@+id/et_other_country"
+                        style="@style/Widget.NextZenOrbit.FormInput"
+                        android:autofillHints="countryName"
+                        android:hint="@string/app_hint_other_country"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords" />
+                </LinearLayout>
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/border_stroke_width"
+                    android:layout_marginTop="@dimen/app_section_spacing"
+                    android:layout_marginBottom="@dimen/app_section_spacing"
+                    android:background="@color/home_border_subtle" />
+
+                <!-- Personal information heading -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/app_field_spacing"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_person_outline" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:text="@string/app_section_personal_info"
+                        android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationSectionHeading" />
+                </LinearLayout>
+
+                <!-- Full name * -->
+                <TextView
+                    android:id="@+id/tv_label_full_name"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_label_full_name" />
+
+                <EditText
+                    android:id="@+id/et_full_name"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:autofillHints="name"
+                    android:hint="@string/app_hint_full_name"
+                    android:imeOptions="actionNext"
+                    android:inputType="textPersonName|textCapWords" />
+
+                <!-- Email address * -->
+                <TextView
+                    android:id="@+id/tv_label_email"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_email" />
+
+                <EditText
+                    android:id="@+id/et_email"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:autofillHints="emailAddress"
+                    android:hint="@string/app_hint_email"
+                    android:imeOptions="actionNext"
+                    android:inputType="textEmailAddress" />
+
+                <!-- Phone with country code * -->
+                <TextView
+                    android:id="@+id/tv_label_phone"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_phone" />
+
+                <LinearLayout
+                    android:id="@+id/ll_phone_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_form_input"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/app_input_min_height"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/ll_phone_code_trigger"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center_vertical"
+                        android:minHeight="@dimen/app_min_touch_target"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/spacing_md"
+                        android:paddingEnd="10dp">
+
+                        <TextView
+                            android:id="@+id/tv_phone_flag"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🇺🇸"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:id="@+id/tv_phone_dial_code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:text="+1"
+                            android:textColor="@color/home_text_primary"
+                            android:textSize="@dimen/app_input_text_size"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:layout_marginStart="4dp"
+                            android:contentDescription="@null"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_chevron_down" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="@dimen/border_stroke_width"
+                        android:layout_height="26dp"
+                        android:background="@color/app_input_border" />
+
+                    <EditText
+                        android:id="@+id/et_phone_number"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:autofillHints="phoneNumber"
+                        android:background="@null"
+                        android:hint="@string/app_hint_phone"
+                        android:imeOptions="actionNext"
+                        android:inputType="phone"
+                        android:maxLines="1"
+                        android:minHeight="@dimen/app_input_min_height"
+                        android:paddingStart="@dimen/spacing_md"
+                        android:paddingTop="@dimen/spacing_md"
+                        android:paddingEnd="@dimen/app_input_padding_h"
+                        android:paddingBottom="@dimen/spacing_md"
+                        android:singleLine="true"
+                        android:textColor="@color/home_text_primary"
+                        android:textColorHint="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+                </LinearLayout>
+
+                <!-- Current location (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_current_location"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_current_location" />
+
+                <EditText
+                    android:id="@+id/et_current_location"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:autofillHints="postalAddress"
+                    android:hint="@string/app_hint_current_location"
+                    android:imeOptions="actionDone"
+                    android:inputType="textPostalAddress|textCapWords" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

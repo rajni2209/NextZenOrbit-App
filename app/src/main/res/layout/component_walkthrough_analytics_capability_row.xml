@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/analytics_capability_row_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="top"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/iv_capability_trending_icon"
+        android:layout_width="@dimen/benefit_icon_size"
+        android:layout_height="@dimen/benefit_icon_size"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="@dimen/spacing_md"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_trending_up" />
+
+    <TextView
+        android:id="@+id/tv_analytics_capability_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:lineSpacingMultiplier="1.2"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.Benefit" />
+
+</LinearLayout>

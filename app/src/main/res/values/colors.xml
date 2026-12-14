@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Palette -->
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Accent Palette (NextZen Orbit) -->
+    <color name="brand_primary">#FFFF0048</color>
+    <color name="brand_secondary">#FFFF2869</color>
+    <color name="brand_purple">#FFBC38B0</color>
+
+    <!-- Dark Theme Palette -->
+    <color name="dark_bg_primary">#FF0D0C11</color>
+    <color name="dark_surface">#FF14131A</color>
+    <color name="dark_surface_elevated">#FF1C1B23</color>
+    <color name="dark_text_primary">#FFF8F6FA</color>
+    <color name="dark_text_secondary">#FFB5AFC3</color>
+    <color name="dark_border_subtle">#26FFFFFF</color>
+    <color name="dark_ambient_red_glow">#FF360B1D</color>
+    <color name="dark_ambient_purple_glow">#FF261133</color>
+
+    <!-- Light Theme Palette -->
+    <color name="light_bg_primary">#FFFFFFFF</color>
+    <color name="light_surface">#FFF8F5F9</color>
+    <color name="light_surface_elevated">#FFF8F5F9</color>
+    <color name="light_text_primary">#FF19141F</color>
+    <color name="light_text_secondary">#FF615A6C</color>
+    <color name="light_border_subtle">#FFE5DCE8</color>
+    <color name="light_ambient_red_glow">#FFFFF0F5</color>
+    <color name="light_ambient_purple_glow">#FFF5EFFA</color>
+
+    <!-- Semantic Theme Tokens (Light default, overridden in values-night) -->
+    <color name="home_background">@color/light_bg_primary</color>
+    <color name="home_surface">@color/light_surface</color>
+    <color name="home_surface_elevated">@color/light_surface_elevated</color>
+    <color name="home_text_primary">@color/light_text_primary</color>
+    <color name="home_text_secondary">@color/light_text_secondary</color>
+    <color name="home_border_subtle">@color/light_border_subtle</color>
+    <color name="home_ambient_red_glow">@color/light_ambient_red_glow</color>
+    <color name="home_ambient_purple_glow">@color/light_ambient_purple_glow</color>
+    <color name="home_badge_background">@color/light_surface</color>
+    <color name="home_badge_border">@color/light_border_subtle</color>
+    <color name="home_badge_text">@color/light_text_secondary</color>
+    <color name="theme_toggle_icon_tint">@color/light_text_primary</color>
+
+    <!-- Walkthrough Semantic Tokens (Light default, overridden in values-night) -->
+    <color name="walkthrough_card_start">#FFFFFFFF</color>
+    <color name="walkthrough_card_end">#FFF7EFF8</color>
+    <color name="walkthrough_icon_container_bg">#1AFF0048</color>
+    <color name="walkthrough_footer_bg">#EBFDFBFD</color>
+    <color name="walkthrough_dot_inactive">#3319141F</color>
+    <color name="walkthrough_step_circle_border">#59FF2869</color>
+    <color name="walkthrough_timeline_line">#40FF2869</color>
+    <color name="walkthrough_modules_card_bg">#FFF9F6FA</color>
+    <color name="walkthrough_module_row_bg">#FFFFFFFF</color>
+    <color name="walkthrough_progress_track">#1F19141F</color>
+    <color name="walkthrough_chart_grid_line">#1819141F</color>
+    <color name="walkthrough_chart_area_top">#29FF0048</color>
+    <color name="walkthrough_chart_area_bottom">#00BC38B0</color>
+    <color name="brand_cyan">#FF22D3EE</color>
+
+    <!-- Authentication Semantic Tokens (Light default, overridden in values-night) -->
+    <color name="auth_bg_base">@color/light_bg_primary</color>
+    <color name="auth_glow_top_left">#FFFFE2ED</color>
+    <color name="auth_glow_top_right">#FFF1E7FA</color>
+    <color name="auth_glow_bottom">#FFE2F6FC</color>
+    <color name="auth_card_bg">#F2FFFFFF</color>
+    <color name="auth_card_border">#FFE7DFEC</color>
+    <color name="auth_consent_bg">#99F8F5F9</color>
+    <color name="auth_consent_border">#FFE3DBE8</color>
+    <color name="auth_google_btn_bg">#FFFFFFFF</color>
+    <color name="auth_google_btn_border">#FFE0D7E6</color>
+
+    <!-- Application Form Semantic Tokens (Light default, overridden in values-night) -->
+    <color name="app_form_card_bg">#F5FFFFFF</color>
+    <color name="app_form_card_border">#FFE5DCE9</color>
+    <color name="app_input_bg">#FFF6F3F8</color>
+    <color name="app_input_border">#FFD8CFE0</color>
+    <color name="app_input_border_focused">@color/brand_secondary</color>
+    <color name="app_input_hint">#85615A6C</color>
+    <color name="app_upload_container_bg">#85F6F3F8</color>
+    <color name="app_upload_container_border">#FFCABFD3</color>
+    <color name="app_browse_btn_bg">#0DFF0048</color>
+    <color name="app_stepper_track_inactive">#2919141F</color>
+    <color name="app_stepper_node_inactive_border">#4D19141F</color>
+    <color name="app_stepper_node_active_halo">#33FF0048</color>
+    <color name="app_selection_item_selected_bg">#14FF0048</color>
+    <color name="app_selection_item_selected_border">#66FF2869</color>
+    <color name="app_bottom_bar_scrim_mid">#D9FAF8FC</color>
+    <color name="app_bottom_bar_scrim_end">#F5FFFFFF</color>
+
+    <!-- Interactive & Status Colors -->
+    <color name="ripple_on_primary">#33FFFFFF</color>
+    <color name="ripple_on_surface">#26FF0048</color>
+    <color name="status_success">#FF00BB7F</color>
+    <color name="status_warning">#FFF99C00</color>
+    <color name="status_error">#FFFB2C36</color>
+    <color name="status_info">#FF3080FF</color>
+    <color name="transparent">#00000000</color>
+</resources>

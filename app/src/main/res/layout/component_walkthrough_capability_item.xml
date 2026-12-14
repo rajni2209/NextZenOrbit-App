@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/capability_item_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/view_capability_dot"
+        android:layout_width="@dimen/walkthrough_capability_dot_size"
+        android:layout_height="@dimen/walkthrough_capability_dot_size"
+        android:background="@drawable/bg_walkthrough_capability_dot"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/tv_capability_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardDescription" />
+
+</LinearLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/benefits_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/item_benefit_free"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/benefit_icon_size"
+            android:layout_height="@dimen/benefit_icon_size"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check_circle_outline" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/benefit_icon_gap"
+            android:layout_weight="1"
+            android:text="@string/benefit_free_to_apply"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.Benefit" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/item_benefit_export"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/benefit_vertical_gap"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/benefit_icon_size"
+            android:layout_height="@dimen/benefit_icon_size"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check_circle_outline" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/benefit_icon_gap"
+            android:layout_weight="1"
+            android:text="@string/benefit_resume_export_ready"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.Benefit" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/item_benefit_tracking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/benefit_vertical_gap"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/benefit_icon_size"
+            android:layout_height="@dimen/benefit_icon_size"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check_circle_outline" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/benefit_icon_gap"
+            android:layout_weight="1"
+            android:text="@string/benefit_simple_tracking"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.Benefit" />
+    </LinearLayout>
+
+</LinearLayout>

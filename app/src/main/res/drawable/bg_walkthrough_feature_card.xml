@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="135"
+        android:endColor="@color/walkthrough_card_end"
+        android:startColor="@color/walkthrough_card_start"
+        android:type="linear" />
+    <stroke
+        android:width="@dimen/border_stroke_width"
+        android:color="@color/home_border_subtle" />
+    <corners android:radius="@dimen/walkthrough_card_corner_radius" />
+</shape>

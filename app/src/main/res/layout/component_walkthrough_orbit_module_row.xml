@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/orbit_module_row_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_walkthrough_module_row"
+    android:paddingStart="@dimen/walkthrough_module_row_padding_h"
+    android:paddingTop="@dimen/walkthrough_module_row_padding_v"
+    android:paddingEnd="@dimen/walkthrough_module_row_padding_h"
+    android:paddingBottom="@dimen/walkthrough_module_row_padding_v">
+
+    <LinearLayout
+        android:id="@+id/ll_module_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/spacing_md"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/view_module_accent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_module_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardTitle" />
+
+        <TextView
+            android:id="@+id/tv_module_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardDescription" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/view_module_accent"
+        android:layout_width="@dimen/walkthrough_module_accent_width"
+        android:layout_height="@dimen/walkthrough_module_accent_height"
+        android:background="@drawable/bg_walkthrough_module_accent"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

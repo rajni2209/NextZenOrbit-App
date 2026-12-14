@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen & Section Spacing -->
+    <dimen name="screen_horizontal_padding">20dp</dimen>
+    <dimen name="hero_top_spacing">64dp</dimen>
+    <dimen name="hero_top_spacing_compact">48dp</dimen>
+    <dimen name="hero_bottom_spacing">32dp</dimen>
+    <dimen name="spacing_xs">6dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">20dp</dimen>
+    <dimen name="spacing_2xl">24dp</dimen>
+    <dimen name="spacing_3xl">32dp</dimen>
+
+    <!-- Header -->
+    <dimen name="header_height">64dp</dimen>
+    <dimen name="header_logo_width">148dp</dimen>
+    <dimen name="header_action_min_touch">48dp</dimen>
+    <dimen name="theme_toggle_visual_inset">6dp</dimen>
+    <dimen name="theme_toggle_icon_padding">15dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="button_min_height">56dp</dimen>
+    <dimen name="button_corner_radius">28dp</dimen>
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="button_icon_padding">10dp</dimen>
+    <dimen name="button_icon_size">18dp</dimen>
+    <dimen name="button_vertical_gap">14dp</dimen>
+
+    <!-- Badges & Benefits -->
+    <dimen name="badge_corner_radius">20dp</dimen>
+    <dimen name="badge_padding_horizontal">14dp</dimen>
+    <dimen name="badge_padding_vertical">8dp</dimen>
+    <dimen name="badge_icon_size">14dp</dimen>
+    <dimen name="border_stroke_width">1dp</dimen>
+    <dimen name="benefit_icon_size">18dp</dimen>
+    <dimen name="benefit_icon_gap">10dp</dimen>
+    <dimen name="benefit_vertical_gap">10dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_size_badge">11sp</dimen>
+    <dimen name="text_size_benefit">14sp</dimen>
+    <dimen name="text_size_body">15.5sp</dimen>
+    <dimen name="text_size_button">15.5sp</dimen>
+    <dimen name="text_size_hero_heading">34sp</dimen>
+
+    <!-- Splash Screen -->
+    <dimen name="splash_overlay_logo_width">112dp</dimen>
+    <dimen name="splash_overlay_logo_height">85dp</dimen>
+    <dimen name="splash_orbital_stroke_width">1.5dp</dimen>
+    <dimen name="splash_reveal_translation_y">14dp</dimen>
+
+    <!-- Walkthrough -->
+    <dimen name="walkthrough_horizontal_padding">18dp</dimen>
+    <dimen name="walkthrough_content_top_spacing">16dp</dimen>
+    <dimen name="walkthrough_content_bottom_spacing">24dp</dimen>
+    <dimen name="walkthrough_heading_size">30sp</dimen>
+    <dimen name="walkthrough_card_corner_radius">16dp</dimen>
+    <dimen name="walkthrough_card_padding">16dp</dimen>
+    <dimen name="walkthrough_card_grid_gap">12dp</dimen>
+    <dimen name="walkthrough_card_min_height">154dp</dimen>
+    <dimen name="walkthrough_card_title_size">15sp</dimen>
+    <dimen name="walkthrough_card_desc_size">13sp</dimen>
+    <dimen name="walkthrough_icon_container_size">38dp</dimen>
+    <dimen name="walkthrough_icon_container_radius">10dp</dimen>
+    <dimen name="walkthrough_icon_padding">9dp</dimen>
+    <dimen name="walkthrough_footer_vertical_padding">12dp</dimen>
+    <dimen name="walkthrough_footer_button_height">46dp</dimen>
+    <dimen name="walkthrough_footer_button_padding_h">18dp</dimen>
+    <dimen name="walkthrough_dot_size">8dp</dimen>
+    <dimen name="walkthrough_dot_active_width">24dp</dimen>
+    <dimen name="walkthrough_dot_gap">7dp</dimen>
+
+    <!-- AI Platform Walkthrough -->
+    <dimen name="walkthrough_section_label_size">11.5sp</dimen>
+    <dimen name="walkthrough_step_circle_size">30dp</dimen>
+    <dimen name="walkthrough_step_circle_text_size">11sp</dimen>
+    <dimen name="walkthrough_step_line_width">1.5dp</dimen>
+    <dimen name="walkthrough_step_bottom_gap">16dp</dimen>
+    <dimen name="walkthrough_modules_card_radius">18dp</dimen>
+    <dimen name="walkthrough_modules_card_padding">16dp</dimen>
+    <dimen name="walkthrough_module_row_radius">12dp</dimen>
+    <dimen name="walkthrough_module_row_padding_h">14dp</dimen>
+    <dimen name="walkthrough_module_row_padding_v">12dp</dimen>
+    <dimen name="walkthrough_module_row_gap">10dp</dimen>
+    <dimen name="walkthrough_module_accent_width">42dp</dimen>
+    <dimen name="walkthrough_module_accent_height">4dp</dimen>
+    <dimen name="walkthrough_module_accent_radius">2dp</dimen>
+    <dimen name="walkthrough_progress_bar_height">7dp</dimen>
+    <dimen name="walkthrough_capability_dot_size">7dp</dimen>
+    <dimen name="walkthrough_capability_gap_h">16dp</dimen>
+    <dimen name="walkthrough_capability_gap_v">8dp</dimen>
+
+    <!-- Analytics Walkthrough -->
+    <dimen name="walkthrough_analytics_content_bottom_spacing">18dp</dimen>
+    <dimen name="walkthrough_analytics_min_bottom_spacing">16dp</dimen>
+    <dimen name="walkthrough_analytics_max_bottom_spacing">24dp</dimen>
+    <dimen name="walkthrough_analytics_capabilities_top_gap">16dp</dimen>
+    <dimen name="walkthrough_analytics_dashboard_top_gap">20dp</dimen>
+    <dimen name="walkthrough_analytics_capability_gap">9dp</dimen>
+    <dimen name="walkthrough_analytics_capability_max_gap">13dp</dimen>
+    <dimen name="walkthrough_analytics_card_radius">20dp</dimen>
+    <dimen name="walkthrough_analytics_card_padding">12dp</dimen>
+    <dimen name="walkthrough_analytics_title_size">18sp</dimen>
+    <dimen name="walkthrough_analytics_dashboard_section_gap">8dp</dimen>
+    <dimen name="walkthrough_chart_container_padding_h">12dp</dimen>
+    <dimen name="walkthrough_chart_container_padding_v">10dp</dimen>
+    <dimen name="walkthrough_chart_height">122dp</dimen>
+    <dimen name="walkthrough_chart_min_height">96dp</dimen>
+    <dimen name="walkthrough_chart_max_height">130dp</dimen>
+    <dimen name="walkthrough_chart_labels_gap">4dp</dimen>
+    <dimen name="walkthrough_chart_line_width">2.8dp</dimen>
+    <dimen name="walkthrough_chart_marker_radius">4.5dp</dimen>
+    <dimen name="walkthrough_chart_axis_text_size">11sp</dimen>
+    <dimen name="walkthrough_metric_card_radius">14dp</dimen>
+    <dimen name="walkthrough_metric_card_padding_h">10dp</dimen>
+    <dimen name="walkthrough_metric_card_padding_v">8dp</dimen>
+    <dimen name="walkthrough_metric_value_gap">2dp</dimen>
+    <dimen name="walkthrough_metric_grid_gap">8dp</dimen>
+    <dimen name="walkthrough_metric_label_size">11.5sp</dimen>
+    <dimen name="walkthrough_metric_value_size">20sp</dimen>
+
+    <!-- Integrations Walkthrough -->
+    <dimen name="walkthrough_integrations_capabilities_top_gap">16dp</dimen>
+    <dimen name="walkthrough_integrations_capability_gap">10dp</dimen>
+    <dimen name="walkthrough_integrations_capability_max_gap">14dp</dimen>
+    <dimen name="walkthrough_integrations_grid_top_gap">18dp</dimen>
+    <dimen name="walkthrough_integrations_content_bottom_spacing">18dp</dimen>
+    <dimen name="walkthrough_integrations_min_bottom_spacing">16dp</dimen>
+    <dimen name="walkthrough_integrations_max_bottom_spacing">24dp</dimen>
+    <dimen name="walkthrough_integration_card_min_height">166dp</dimen>
+    <dimen name="walkthrough_integration_card_compact_min_height">144dp</dimen>
+    <dimen name="walkthrough_integration_card_max_height">192dp</dimen>
+    <dimen name="walkthrough_integration_logo_padding">7dp</dimen>
+
+    <!-- Home Footer & Legal & Policies -->
+    <dimen name="home_footer_bottom_padding">16dp</dimen>
+    <dimen name="home_footer_row_padding_top">14dp</dimen>
+    <dimen name="home_footer_icon_size">17dp</dimen>
+    <dimen name="home_footer_icon_gap">8dp</dimen>
+    <dimen name="home_footer_chevron_size">14dp</dimen>
+    <dimen name="home_footer_chevron_gap">5dp</dimen>
+    <dimen name="home_footer_link_text_size">13.5sp</dimen>
+    <dimen name="home_footer_copyright_text_size">11sp</dimen>
+
+    <dimen name="legal_overview_bottom_padding">20dp</dimen>
+    <dimen name="legal_card_gap">11dp</dimen>
+    <dimen name="legal_card_min_height">80dp</dimen>
+    <dimen name="legal_card_padding_h">16dp</dimen>
+    <dimen name="legal_card_padding_v">15dp</dimen>
+    <dimen name="legal_card_icon_container_size">42dp</dimen>
+    <dimen name="legal_card_icon_padding">10dp</dimen>
+    <dimen name="legal_card_chevron_size">18dp</dimen>
+    <dimen name="legal_trust_lock_size">14dp</dimen>
+    <dimen name="legal_trust_note_text_size">12sp</dimen>
+    <dimen name="legal_detail_title_size">26sp</dimen>
+    <dimen name="legal_detail_heading_size">17sp</dimen>
+    <dimen name="legal_last_updated_text_size">13sp</dimen>
+    <dimen name="legal_body_text_size">14sp</dimen>
+    <dimen name="legal_section_gap">22dp</dimen>
+    <dimen name="legal_highlight_card_radius">16dp</dimen>
+    <dimen name="legal_highlight_card_padding">15dp</dimen>
+    <dimen name="legal_highlight_icon_size">19dp</dimen>
+    <dimen name="legal_privacy_icon_circle_size">42dp</dimen>
+    <dimen name="legal_privacy_icon_padding">10dp</dimen>
+
+    <!-- Authentication -->
+    <dimen name="auth_screen_padding_h">20dp</dimen>
+    <dimen name="auth_screen_padding_v">24dp</dimen>
+    <dimen name="auth_card_max_width">440dp</dimen>
+    <dimen name="auth_card_corner_radius">28dp</dimen>
+    <dimen name="auth_card_padding">24dp</dimen>
+    <dimen name="auth_heading_text_size">26sp</dimen>
+    <dimen name="auth_description_text_size">15sp</dimen>
+    <dimen name="auth_consent_corner_radius">20dp</dimen>
+    <dimen name="auth_consent_padding">16dp</dimen>
+    <dimen name="auth_consent_text_size">14sp</dimen>
+    <dimen name="auth_button_height">54dp</dimen>
+    <dimen name="auth_google_icon_size">20dp</dimen>
+    <dimen name="auth_google_button_text_size">15sp</dimen>
+    <dimen name="auth_bottom_text_size">14.5sp</dimen>
+    <dimen name="auth_divider_text_size">12.5sp</dimen>
+    <dimen name="auth_transition_translation_y">16dp</dimen>
+    <dimen name="auth_orbital_stroke_width">1.25dp</dimen>
+
+    <!-- Candidate Application Form -->
+    <dimen name="app_form_max_width">560dp</dimen>
+    <dimen name="app_header_logo_bottom_spacing">20dp</dimen>
+    <dimen name="app_header_top_padding">12dp</dimen>
+    <dimen name="app_main_heading_size">25sp</dimen>
+    <dimen name="app_description_size">14.5sp</dimen>
+    <dimen name="app_step_heading_size">16.5sp</dimen>
+    <dimen name="app_section_heading_size">18sp</dimen>
+    <dimen name="app_field_label_size">14sp</dimen>
+    <dimen name="app_input_text_size">15.5sp</dimen>
+    <dimen name="app_form_card_corner_radius">24dp</dimen>
+    <dimen name="app_form_card_padding">18dp</dimen>
+    <dimen name="app_input_corner_radius">14dp</dimen>
+    <dimen name="app_input_min_height">54dp</dimen>
+    <dimen name="app_input_padding_h">16dp</dimen>
+    <dimen name="app_input_focus_stroke_width">1.5dp</dimen>
+    <dimen name="app_field_spacing">16dp</dimen>
+    <dimen name="app_label_input_gap">8dp</dimen>
+    <dimen name="app_section_spacing">22dp</dimen>
+    <dimen name="app_button_height">54dp</dimen>
+    <dimen name="app_min_touch_target">48dp</dimen>
+    <dimen name="app_upload_corner_radius">18dp</dimen>
+    <dimen name="app_upload_padding_v">24dp</dimen>
+    <dimen name="app_upload_padding_h">18dp</dimen>
+    <dimen name="app_cover_letter_min_height">124dp</dimen>
+    <dimen name="app_stepper_node_size">24dp</dimen>
+    <dimen name="app_stepper_node_halo_size">34dp</dimen>
+    <dimen name="app_stepper_line_height">2dp</dimen>
+    <dimen name="app_stepper_label_size">11sp</dimen>
+    <dimen name="app_checkbox_box_size">20dp</dimen>
+    <dimen name="app_checkbox_corner_radius">5dp</dimen>
+    <dimen name="app_checkbox_label_size">14.5sp</dimen>
+    <dimen name="app_consent_corner_radius">18dp</dimen>
+    <dimen name="app_consent_padding">16dp</dimen>
+    <dimen name="app_sheet_corner_radius">24dp</dimen>
+</resources>

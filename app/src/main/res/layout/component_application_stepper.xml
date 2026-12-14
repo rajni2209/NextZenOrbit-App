@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/stepper_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/spacing_xs"
+    android:paddingBottom="@dimen/spacing_xs">
+
+    <!-- Track 1 -> 2 -->
+    <View
+        android:id="@+id/view_track_1_2"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:layout_marginStart="-4dp"
+        android:layout_marginEnd="-4dp"
+        android:background="@color/app_stepper_track_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/fl_node_1"
+        app:layout_constraintEnd_toStartOf="@id/fl_node_2"
+        app:layout_constraintStart_toEndOf="@id/fl_node_1"
+        app:layout_constraintTop_toTopOf="@id/fl_node_1" />
+
+    <View
+        android:id="@+id/view_progress_1_2"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:background="@drawable/bg_stepper_line_active"
+        android:scaleX="0"
+        app:layout_constraintBottom_toBottomOf="@id/view_track_1_2"
+        app:layout_constraintEnd_toEndOf="@id/view_track_1_2"
+        app:layout_constraintStart_toStartOf="@id/view_track_1_2"
+        app:layout_constraintTop_toTopOf="@id/view_track_1_2" />
+
+    <!-- Track 2 -> 3 -->
+    <View
+        android:id="@+id/view_track_2_3"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:layout_marginStart="-4dp"
+        android:layout_marginEnd="-4dp"
+        android:background="@color/app_stepper_track_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/fl_node_1"
+        app:layout_constraintEnd_toStartOf="@id/fl_node_3"
+        app:layout_constraintStart_toEndOf="@id/fl_node_2"
+        app:layout_constraintTop_toTopOf="@id/fl_node_1" />
+
+    <View
+        android:id="@+id/view_progress_2_3"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:background="@drawable/bg_stepper_line_active"
+        android:scaleX="0"
+        app:layout_constraintBottom_toBottomOf="@id/view_track_2_3"
+        app:layout_constraintEnd_toEndOf="@id/view_track_2_3"
+        app:layout_constraintStart_toStartOf="@id/view_track_2_3"
+        app:layout_constraintTop_toTopOf="@id/view_track_2_3" />
+
+    <!-- Track 3 -> 4 -->
+    <View
+        android:id="@+id/view_track_3_4"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:layout_marginStart="-4dp"
+        android:layout_marginEnd="-4dp"
+        android:background="@color/app_stepper_track_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/fl_node_1"
+        app:layout_constraintEnd_toStartOf="@id/fl_node_4"
+        app:layout_constraintStart_toEndOf="@id/fl_node_3"
+        app:layout_constraintTop_toTopOf="@id/fl_node_1" />
+
+    <View
+        android:id="@+id/view_progress_3_4"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:background="@drawable/bg_stepper_line_active"
+        android:scaleX="0"
+        app:layout_constraintBottom_toBottomOf="@id/view_track_3_4"
+        app:layout_constraintEnd_toEndOf="@id/view_track_3_4"
+        app:layout_constraintStart_toStartOf="@id/view_track_3_4"
+        app:layout_constraintTop_toTopOf="@id/view_track_3_4" />
+
+    <!-- Track 4 -> 5 -->
+    <View
+        android:id="@+id/view_track_4_5"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:layout_marginStart="-4dp"
+        android:layout_marginEnd="-4dp"
+        android:background="@color/app_stepper_track_inactive"
+        app:layout_constraintBottom_toBottomOf="@id/fl_node_1"
+        app:layout_constraintEnd_toStartOf="@id/fl_node_5"
+        app:layout_constraintStart_toEndOf="@id/fl_node_4"
+        app:layout_constraintTop_toTopOf="@id/fl_node_1" />
+
+    <View
+        android:id="@+id/view_progress_4_5"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/app_stepper_line_height"
+        android:background="@drawable/bg_stepper_line_active"
+        android:scaleX="0"
+        app:layout_constraintBottom_toBottomOf="@id/view_track_4_5"
+        app:layout_constraintEnd_toEndOf="@id/view_track_4_5"
+        app:layout_constraintStart_toStartOf="@id/view_track_4_5"
+        app:layout_constraintTop_toTopOf="@id/view_track_4_5" />
+
+    <!-- Node 1 (Step 1 of 1) -->
+    <FrameLayout
+        android:id="@+id/fl_node_1"
+        android:layout_width="@dimen/app_stepper_node_halo_size"
+        android:layout_height="@dimen/app_stepper_node_halo_size"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_1_label"
+        app:layout_constraintStart_toStartOf="@id/tv_step_1_label"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_node_1_halo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_stepper_node_halo" />
+
+        <View
+            android:id="@+id/view_node_1_bg"
+            android:layout_width="@dimen/app_stepper_node_size"
+            android:layout_height="@dimen/app_stepper_node_size"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_node_accent" />
+
+        <View
+            android:id="@+id/view_node_1_dot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_dot_white" />
+
+        <ImageView
+            android:id="@+id/iv_node_1_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <!-- Node 2 (Step 1 of 2) -->
+    <FrameLayout
+        android:id="@+id/fl_node_2"
+        android:layout_width="@dimen/app_stepper_node_halo_size"
+        android:layout_height="@dimen/app_stepper_node_halo_size"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_2_label"
+        app:layout_constraintStart_toStartOf="@id/tv_step_2_label"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_node_2_halo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_node_halo" />
+
+        <View
+            android:id="@+id/view_node_2_bg"
+            android:layout_width="@dimen/app_stepper_node_size"
+            android:layout_height="@dimen/app_stepper_node_size"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_node_upcoming" />
+
+        <View
+            android:id="@+id/view_node_2_dot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_dot_white" />
+
+        <ImageView
+            android:id="@+id/iv_node_2_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <!-- Node 3 (Step 1 of 3) -->
+    <FrameLayout
+        android:id="@+id/fl_node_3"
+        android:layout_width="@dimen/app_stepper_node_halo_size"
+        android:layout_height="@dimen/app_stepper_node_halo_size"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_3_label"
+        app:layout_constraintStart_toStartOf="@id/tv_step_3_label"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_node_3_halo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_node_halo" />
+
+        <View
+            android:id="@+id/view_node_3_bg"
+            android:layout_width="@dimen/app_stepper_node_size"
+            android:layout_height="@dimen/app_stepper_node_size"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_node_upcoming" />
+
+        <View
+            android:id="@+id/view_node_3_dot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_dot_white" />
+
+        <ImageView
+            android:id="@+id/iv_node_3_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <!-- Node 4 (Step 2 of 1) -->
+    <FrameLayout
+        android:id="@+id/fl_node_4"
+        android:layout_width="@dimen/app_stepper_node_halo_size"
+        android:layout_height="@dimen/app_stepper_node_halo_size"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_4_label"
+        app:layout_constraintStart_toStartOf="@id/tv_step_4_label"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_node_4_halo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_node_halo" />
+
+        <View
+            android:id="@+id/view_node_4_bg"
+            android:layout_width="@dimen/app_stepper_node_size"
+            android:layout_height="@dimen/app_stepper_node_size"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_node_upcoming" />
+
+        <View
+            android:id="@+id/view_node_4_dot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_dot_white" />
+
+        <ImageView
+            android:id="@+id/iv_node_4_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <!-- Node 5 (Step 2 of 2) -->
+    <FrameLayout
+        android:id="@+id/fl_node_5"
+        android:layout_width="@dimen/app_stepper_node_halo_size"
+        android:layout_height="@dimen/app_stepper_node_halo_size"
+        app:layout_constraintEnd_toEndOf="@id/tv_step_5_label"
+        app:layout_constraintStart_toStartOf="@id/tv_step_5_label"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/view_node_5_halo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_node_halo" />
+
+        <View
+            android:id="@+id/view_node_5_bg"
+            android:layout_width="@dimen/app_stepper_node_size"
+            android:layout_height="@dimen/app_stepper_node_size"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_stepper_node_upcoming" />
+
+        <View
+            android:id="@+id/view_node_5_dot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:background="@drawable/bg_stepper_dot_white" />
+
+        <ImageView
+            android:id="@+id/iv_node_5_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <!-- Five Equal-Width Step Labels -->
+    <TextView
+        android:id="@+id/tv_step_1_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingMultiplier="1.1"
+        android:maxLines="2"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="@string/app_stepper_step_1"
+        android:textColor="@color/brand_secondary"
+        android:textSize="@dimen/app_stepper_label_size"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tv_step_2_label"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/fl_node_1" />
+
+    <TextView
+        android:id="@+id/tv_step_2_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingMultiplier="1.1"
+        android:maxLines="2"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="@string/app_stepper_step_2"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="@dimen/app_stepper_label_size"
+        app:layout_constraintEnd_toStartOf="@id/tv_step_3_label"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/tv_step_1_label"
+        app:layout_constraintTop_toBottomOf="@id/fl_node_1" />
+
+    <TextView
+        android:id="@+id/tv_step_3_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingMultiplier="1.1"
+        android:maxLines="2"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="@string/app_stepper_step_3"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="@dimen/app_stepper_label_size"
+        app:layout_constraintEnd_toStartOf="@id/tv_step_4_label"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/tv_step_2_label"
+        app:layout_constraintTop_toBottomOf="@id/fl_node_1" />
+
+    <TextView
+        android:id="@+id/tv_step_4_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingMultiplier="1.1"
+        android:maxLines="2"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="@string/app_stepper_step_4"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="@dimen/app_stepper_label_size"
+        app:layout_constraintEnd_toStartOf="@id/tv_step_5_label"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/tv_step_3_label"
+        app:layout_constraintTop_toBottomOf="@id/fl_node_1" />
+
+    <TextView
+        android:id="@+id/tv_step_5_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_horizontal|top"
+        android:lineSpacingMultiplier="1.1"
+        android:maxLines="2"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="@string/app_stepper_step_5"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="@dimen/app_stepper_label_size"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/tv_step_4_label"
+        app:layout_constraintTop_toBottomOf="@id/fl_node_1" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Typography Styles -->
+    <style name="TextAppearance.NextZenOrbit.HeroHeading" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_size_hero_heading</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.12</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.BodyMuted" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.45</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.Badge" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">@dimen/text_size_badge</item>
+        <item name="android:textColor">@color/home_badge_text</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.Benefit" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_benefit</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+    </style>
+
+    <!-- Reusable Button Styles -->
+    <style name="Widget.NextZenOrbit.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_button</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_primary_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="iconGravity">textEnd</item>
+        <item name="iconPadding">@dimen/button_icon_padding</item>
+        <item name="iconSize">@dimen/button_icon_size</item>
+        <item name="iconTint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:textSize">@dimen/text_size_button</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_secondary_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="iconGravity">textEnd</item>
+        <item name="iconPadding">@dimen/button_icon_padding</item>
+        <item name="iconSize">@dimen/button_icon_size</item>
+        <item name="iconTint">@color/brand_secondary</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.HeaderText" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/header_action_min_touch</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">@dimen/spacing_md</item>
+        <item name="android:paddingEnd">@dimen/spacing_md</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/ripple_on_surface</item>
+    </style>
+
+    <!-- Walkthrough Typography & Controls -->
+    <style name="TextAppearance.NextZenOrbit.WalkthroughHeading" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/walkthrough_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.12</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.FeatureCardTitle" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">@dimen/walkthrough_card_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.FeatureCardDescription" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/walkthrough_card_desc_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.WalkthroughPrevious" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/walkthrough_footer_button_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">@dimen/walkthrough_footer_button_padding_h</item>
+        <item name="android:paddingEnd">@dimen/walkthrough_footer_button_padding_h</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:textSize">@dimen/text_size_benefit</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_walkthrough_previous_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/spacing_xs</item>
+        <item name="iconSize">@dimen/benefit_icon_size</item>
+        <item name="iconTint">@color/home_text_secondary</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.WalkthroughNext" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/walkthrough_footer_button_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">@dimen/walkthrough_footer_button_padding_h</item>
+        <item name="android:paddingEnd">@dimen/walkthrough_footer_button_padding_h</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_benefit</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_primary_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="iconGravity">textEnd</item>
+        <item name="iconPadding">@dimen/spacing_xs</item>
+        <item name="iconSize">@dimen/benefit_icon_size</item>
+        <item name="iconTint">@color/white</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.WalkthroughSectionLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">@dimen/walkthrough_section_label_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Authentication Styles -->
+    <style name="TextAppearance.NextZenOrbit.AuthHeading" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/auth_heading_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.AuthDescription" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/auth_description_text_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.45</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.GoogleAuth" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/auth_button_height</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:textSize">@dimen/auth_google_button_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:background">@drawable/bg_auth_google_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/button_icon_padding</item>
+        <item name="iconSize">@dimen/auth_google_icon_size</item>
+        <item name="iconTint">@null</item>
+        <item name="elevation">3dp</item>
+    </style>
+
+    <!-- Candidate Application Form Styles -->
+    <style name="TextAppearance.NextZenOrbit.ApplicationHeading" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/app_main_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ApplicationDescription" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/app_description_size</item>
+        <item name="android:textColor">@color/home_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.38</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ApplicationStepHeading" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/app_step_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.ApplicationSectionHeading" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/app_section_heading_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.NextZenOrbit.FormLabel" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/app_field_label_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:layout_marginBottom">@dimen/app_label_input_gap</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.FormInput" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/app_input_min_height</item>
+        <item name="android:background">@drawable/bg_form_input</item>
+        <item name="android:paddingStart">@dimen/app_input_padding_h</item>
+        <item name="android:paddingEnd">@dimen/app_input_padding_h</item>
+        <item name="android:paddingTop">@dimen/spacing_md</item>
+        <item name="android:paddingBottom">@dimen/spacing_md</item>
+        <item name="android:textColor">@color/home_text_primary</item>
+        <item name="android:textColorHint">@color/app_input_hint</item>
+        <item name="android:textSize">@dimen/app_input_text_size</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.FormDropdownContainer" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/app_input_min_height</item>
+        <item name="android:background">@drawable/bg_form_input</item>
+        <item name="android:paddingStart">@dimen/app_input_padding_h</item>
+        <item name="android:paddingEnd">@dimen/app_input_padding_h</item>
+        <item name="android:paddingTop">@dimen/spacing_md</item>
+        <item name="android:paddingBottom">@dimen/spacing_md</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.FormPrimary" parent="Widget.NextZenOrbit.Button.Primary">
+        <item name="android:minHeight">@dimen/app_button_height</item>
+        <item name="android:paddingStart">@dimen/spacing_lg</item>
+        <item name="android:paddingEnd">@dimen/spacing_lg</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.Button.FormSecondary" parent="Widget.NextZenOrbit.Button.Secondary">
+        <item name="android:minHeight">@dimen/app_button_height</item>
+        <item name="android:paddingStart">@dimen/spacing_lg</item>
+        <item name="android:paddingEnd">@dimen/spacing_lg</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconTint">@color/home_text_primary</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="ThemeOverlay.NextZenOrbit.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.NextZenOrbit.BottomSheet.Modal</item>
+    </style>
+
+    <style name="Widget.NextZenOrbit.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@drawable/bg_selection_sheet</item>
+        <item name="backgroundTint">@null</item>
+    </style>
+</resources>

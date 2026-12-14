@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/legal_policy_card_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_legal_policy_card"
+    android:clickable="true"
+    android:elevation="3dp"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/legal_card_min_height"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/legal_card_padding_h"
+    android:paddingTop="@dimen/legal_card_padding_v"
+    android:paddingEnd="@dimen/legal_card_padding_h"
+    android:paddingBottom="@dimen/legal_card_padding_v">
+
+    <FrameLayout
+        android:id="@+id/fl_legal_card_icon_container"
+        android:layout_width="@dimen/legal_card_icon_container_size"
+        android:layout_height="@dimen/legal_card_icon_container_size"
+        android:background="@drawable/bg_walkthrough_icon_container"
+        android:padding="@dimen/legal_card_icon_padding">
+
+        <ImageView
+            android:id="@+id/iv_legal_card_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_legal_card_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:layout_marginEnd="@dimen/spacing_md"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_legal_card_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardTitle" />
+
+        <TextView
+            android:id="@+id/tv_legal_card_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardDescription" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/iv_legal_card_chevron"
+        android:layout_width="@dimen/legal_card_chevron_size"
+        android:layout_height="@dimen/legal_card_chevron_size"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_chevron_right" />
+
+</LinearLayout>

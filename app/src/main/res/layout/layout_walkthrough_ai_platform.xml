@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ai_platform_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/walkthrough_horizontal_padding"
+    android:paddingTop="@dimen/walkthrough_content_top_spacing"
+    android:paddingEnd="@dimen/walkthrough_horizontal_padding"
+    android:paddingBottom="@dimen/walkthrough_content_bottom_spacing">
+
+    <LinearLayout
+        android:id="@+id/ll_ai_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_admission_badge"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/badge_padding_horizontal"
+        android:paddingTop="@dimen/badge_padding_vertical"
+        android:paddingEnd="@dimen/badge_padding_horizontal"
+        android:paddingBottom="@dimen/badge_padding_vertical">
+
+        <ImageView
+            android:id="@+id/iv_ai_badge_icon"
+            android:layout_width="@dimen/badge_icon_size"
+            android:layout_height="@dimen/badge_icon_size"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_sparkle" />
+
+        <TextView
+            android:id="@+id/tv_ai_badge_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/walkthrough_badge_ai_platform"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.Badge" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_ai_heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/walkthrough_ai_heading"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.WalkthroughHeading" />
+
+    <TextView
+        android:id="@+id/tv_ai_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:text="@string/walkthrough_ai_description"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.BodyMuted" />
+
+    <TextView
+        android:id="@+id/tv_journey_section_heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_2xl"
+        android:text="@string/walkthrough_journey_heading"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.WalkthroughSectionLabel" />
+
+    <com.nextzenorbit.app.feature.walkthrough.ui.CandidateJourneyTimeline
+        android:id="@+id/candidate_journey_timeline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md" />
+
+    <com.nextzenorbit.app.feature.walkthrough.ui.OrbitModulesCard
+        android:id="@+id/orbit_modules_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg" />
+
+    <com.nextzenorbit.app.feature.walkthrough.ui.PlatformCapabilityIndicators
+        android:id="@+id/platform_capability_indicators"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md" />
+
+</LinearLayout>

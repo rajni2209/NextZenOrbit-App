@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nsv_step_5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/screen_horizontal_padding"
+        android:paddingTop="@dimen/spacing_md"
+        android:paddingEnd="@dimen/screen_horizontal_padding"
+        android:paddingBottom="@dimen/spacing_xl">
+
+        <LinearLayout
+            android:id="@+id/ll_step_5_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/app_form_max_width">
+
+            <TextView
+                android:id="@+id/tv_step_5_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_step_5_title"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationStepHeading" />
+
+            <LinearLayout
+                android:id="@+id/card_application_consent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_application_form_card"
+                android:orientation="vertical"
+                android:padding="@dimen/app_form_card_padding">
+
+                <!-- Disability status (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_disability"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_label_disability_status" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_disability"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_disability_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Protected veteran status (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_veteran"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_veteran_status" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_veteran"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_veteran_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Subtle divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/border_stroke_width"
+                    android:layout_marginTop="@dimen/app_section_spacing"
+                    android:layout_marginBottom="@dimen/app_section_spacing"
+                    android:background="@color/home_border_subtle" />
+
+                <!-- Consent 1 -->
+                <include
+                    android:id="@+id/include_consent_voluntary"
+                    layout="@layout/component_consent_checkbox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <!-- Consent 2 -->
+                <include
+                    android:id="@+id/include_consent_review"
+                    layout="@layout/component_consent_checkbox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_legal_links"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:gravity="center"
+                android:minHeight="@dimen/app_min_touch_target"
+                android:paddingStart="@dimen/spacing_md"
+                android:paddingEnd="@dimen/spacing_md"
+                android:text="@string/app_legal_links_row"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/app_field_label_size" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

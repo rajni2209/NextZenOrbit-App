@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nsv_step_2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/screen_horizontal_padding"
+        android:paddingTop="@dimen/spacing_md"
+        android:paddingEnd="@dimen/screen_horizontal_padding"
+        android:paddingBottom="@dimen/spacing_xl">
+
+        <LinearLayout
+            android:id="@+id/ll_step_2_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/app_form_max_width">
+
+            <TextView
+                android:id="@+id/tv_step_2_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_step_2_title"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationStepHeading" />
+
+            <LinearLayout
+                android:id="@+id/card_professional_information"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_application_form_card"
+                android:orientation="vertical"
+                android:padding="@dimen/app_form_card_padding">
+
+                <!-- Current company (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_current_company"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_label_current_company" />
+
+                <EditText
+                    android:id="@+id/et_current_company"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_current_company"
+                    android:imeOptions="actionNext"
+                    android:inputType="textCapWords" />
+
+                <!-- Current job title (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_current_title"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_current_title" />
+
+                <EditText
+                    android:id="@+id/et_current_title"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_current_title"
+                    android:imeOptions="actionNext"
+                    android:inputType="textCapWords" />
+
+                <!-- Years of experience * -->
+                <TextView
+                    android:id="@+id/tv_label_years_experience"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_years_experience" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_years_experience"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_years_experience_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Target job role * -->
+                <TextView
+                    android:id="@+id/tv_label_target_role"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_target_role" />
+
+                <EditText
+                    android:id="@+id/et_target_role"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_target_role"
+                    android:imeOptions="actionNext"
+                    android:inputType="textCapWords" />
+
+                <!-- Preferred work location (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_preferred_location"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_preferred_location" />
+
+                <EditText
+                    android:id="@+id/et_preferred_location"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_preferred_location"
+                    android:imeOptions="actionDone"
+                    android:inputType="textCapWords" />
+
+                <!-- Work arrangement (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_work_arrangement"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_work_arrangement" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_work_arrangement"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_work_arrangement_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Notice period (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_notice_period"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_notice_period" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_notice_period"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_notice_period_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+                <!-- Expected annual salary (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_expected_salary"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_expected_salary" />
+
+                <LinearLayout
+                    android:id="@+id/ll_salary_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_form_input"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/app_input_min_height"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_salary_currency_prefix"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:minWidth="42dp"
+                        android:paddingStart="@dimen/spacing_md"
+                        android:paddingEnd="@dimen/spacing_md"
+                        android:text="@string/app_currency_prefix_placeholder"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="@dimen/border_stroke_width"
+                        android:layout_height="26dp"
+                        android:background="@color/app_input_border" />
+
+                    <EditText
+                        android:id="@+id/et_expected_salary"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="@string/app_hint_expected_salary"
+                        android:imeOptions="actionDone"
+                        android:inputType="number"
+                        android:maxLines="1"
+                        android:minHeight="@dimen/app_input_min_height"
+                        android:paddingStart="@dimen/spacing_md"
+                        android:paddingTop="@dimen/spacing_md"
+                        android:paddingEnd="@dimen/app_input_padding_h"
+                        android:paddingBottom="@dimen/spacing_md"
+                        android:singleLine="true"
+                        android:textColor="@color/home_text_primary"
+                        android:textColorHint="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+                </LinearLayout>
+
+                <!-- Preferred start date (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_preferred_start_date"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_preferred_start_date" />
+
+                <LinearLayout
+                    android:id="@+id/ll_date_picker_start_date"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_start_date_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_select_date"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_calendar_icon"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_calendar_outline" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

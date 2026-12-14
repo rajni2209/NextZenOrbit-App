@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/momentum_chart_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_walkthrough_module_row"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/walkthrough_chart_container_padding_h"
+    android:paddingTop="@dimen/walkthrough_chart_container_padding_v"
+    android:paddingEnd="@dimen/walkthrough_chart_container_padding_h"
+    android:paddingBottom="@dimen/walkthrough_chart_container_padding_v">
+
+    <com.nextzenorbit.app.feature.walkthrough.ui.AnimatedMomentumChart
+        android:id="@+id/animated_momentum_chart"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/walkthrough_chart_height" />
+
+    <LinearLayout
+        android:id="@+id/ll_chart_week_labels"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/walkthrough_chart_labels_gap"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:maxLines="1"
+            android:text="@string/walkthrough_chart_week_1"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/walkthrough_chart_axis_text_size" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:text="@string/walkthrough_chart_week_2"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/walkthrough_chart_axis_text_size" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:text="@string/walkthrough_chart_week_3"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/walkthrough_chart_axis_text_size" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:text="@string/walkthrough_chart_week_4"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/walkthrough_chart_axis_text_size" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:maxLines="1"
+            android:text="@string/walkthrough_chart_week_5"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/walkthrough_chart_axis_text_size" />
+    </LinearLayout>
+
+</LinearLayout>

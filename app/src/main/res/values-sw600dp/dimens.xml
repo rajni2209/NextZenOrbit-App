@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet / large screen responsive adjustments -->
+    <dimen name="screen_horizontal_padding">32dp</dimen>
+    <dimen name="header_logo_width">154dp</dimen>
+    <dimen name="text_size_hero_heading">36sp</dimen>
+    <dimen name="walkthrough_horizontal_padding">28dp</dimen>
+    <dimen name="walkthrough_heading_size">34sp</dimen>
+    <dimen name="app_form_card_padding">24dp</dimen>
+</resources>

@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NextZenOrbit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/brand_purple</item>
+        <item name="android:colorBackground">@color/home_background</item>
+        <item name="colorSurface">@color/home_surface</item>
+        <item name="colorSurfaceVariant">@color/home_surface_elevated</item>
+        <item name="colorOnSurface">@color/home_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/home_text_secondary</item>
+        <item name="colorOutline">@color/home_border_subtle</item>
+        <item name="android:windowBackground">@color/home_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.NextZenOrbit" parent="Base.Theme.NextZenOrbit" />
+
+    <style name="Theme.NextZenOrbit.Home" parent="Theme.NextZenOrbit">
+        <item name="android:windowBackground">@drawable/bg_home_gradient</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+    </style>
+
+    <style name="Theme.NextZenOrbit.Auth" parent="Theme.NextZenOrbit">
+        <item name="android:windowBackground">@drawable/bg_auth_gradient</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+    </style>
+
+    <style name="Theme.NextZenOrbit.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/light_bg_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.NextZenOrbit.Home</item>
+        <item name="android:windowSplashScreenBehavior" tools:targetApi="33">icon_preferred</item>
+    </style>
+</resources>

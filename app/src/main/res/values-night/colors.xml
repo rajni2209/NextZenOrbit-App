@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic Theme Tokens (Dark mode) -->
+    <color name="home_background">@color/dark_bg_primary</color>
+    <color name="home_surface">@color/dark_surface</color>
+    <color name="home_surface_elevated">@color/dark_surface_elevated</color>
+    <color name="home_text_primary">@color/dark_text_primary</color>
+    <color name="home_text_secondary">@color/dark_text_secondary</color>
+    <color name="home_border_subtle">@color/dark_border_subtle</color>
+    <color name="home_ambient_red_glow">@color/dark_ambient_red_glow</color>
+    <color name="home_ambient_purple_glow">@color/dark_ambient_purple_glow</color>
+    <color name="home_badge_background">#CC16141C</color>
+    <color name="home_badge_border">@color/dark_border_subtle</color>
+    <color name="home_badge_text">@color/dark_text_secondary</color>
+    <color name="theme_toggle_icon_tint">@color/dark_text_primary</color>
+
+    <!-- Walkthrough Semantic Tokens (Dark mode) -->
+    <color name="walkthrough_card_start">#FF15121B</color>
+    <color name="walkthrough_card_end">#FF1E1324</color>
+    <color name="walkthrough_icon_container_bg">#29FF0048</color>
+    <color name="walkthrough_footer_bg">#E60D0C11</color>
+    <color name="walkthrough_dot_inactive">#40FFFFFF</color>
+    <color name="walkthrough_step_circle_border">#66FF2869</color>
+    <color name="walkthrough_timeline_line">#4DFF2869</color>
+    <color name="walkthrough_modules_card_bg">#FF14121B</color>
+    <color name="walkthrough_module_row_bg">#FF1C1A24</color>
+    <color name="walkthrough_progress_track">#29FFFFFF</color>
+    <color name="walkthrough_chart_grid_line">#1FFFFFFF</color>
+    <color name="walkthrough_chart_area_top">#38FF0048</color>
+    <color name="walkthrough_chart_area_bottom">#00BC38B0</color>
+
+    <!-- Authentication Semantic Tokens (Dark mode) -->
+    <color name="auth_bg_base">@color/dark_bg_primary</color>
+    <color name="auth_glow_top_left">#FF360B1D</color>
+    <color name="auth_glow_top_right">#FF261133</color>
+    <color name="auth_glow_bottom">#FF0C222D</color>
+    <color name="auth_card_bg">#EB16141D</color>
+    <color name="auth_card_border">#24FFFFFF</color>
+    <color name="auth_consent_bg">#BF1D1B25</color>
+    <color name="auth_consent_border">#22FFFFFF</color>
+    <color name="auth_google_btn_bg">#FF1F1D28</color>
+    <color name="auth_google_btn_border">#2EFFFFFF</color>
+
+    <!-- Application Form Semantic Tokens (Dark mode) -->
+    <color name="app_form_card_bg">#E615131B</color>
+    <color name="app_form_card_border">#24FFFFFF</color>
+    <color name="app_input_bg">#FF211F2A</color>
+    <color name="app_input_border">#2EFFFFFF</color>
+    <color name="app_input_border_focused">@color/brand_secondary</color>
+    <color name="app_input_hint">#88B5AFC3</color>
+    <color name="app_upload_container_bg">#851C1A24</color>
+    <color name="app_upload_container_border">#42FFFFFF</color>
+    <color name="app_browse_btn_bg">#14FF0048</color>
+    <color name="app_stepper_track_inactive">#30FFFFFF</color>
+    <color name="app_stepper_node_inactive_border">#59FFFFFF</color>
+    <color name="app_stepper_node_active_halo">#4DFF0048</color>
+    <color name="app_selection_item_selected_bg">#1FFF0048</color>
+    <color name="app_selection_item_selected_border">#73FF2869</color>
+    <color name="app_bottom_bar_scrim_mid">#CC0D0C11</color>
+    <color name="app_bottom_bar_scrim_end">#F50D0C11</color>
+</resources>

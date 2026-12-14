@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_demographic_checkbox_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/app_min_touch_target"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingTop="10dp"
+    android:paddingEnd="4dp"
+    android:paddingBottom="10dp">
+
+    <FrameLayout
+        android:id="@+id/fl_checkbox_box"
+        android:layout_width="@dimen/app_checkbox_box_size"
+        android:layout_height="@dimen/app_checkbox_box_size"
+        android:background="@drawable/bg_app_checkbox">
+
+        <ImageView
+            android:id="@+id/iv_checkbox_check"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_checkbox_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:layout_weight="1"
+        android:lineSpacingMultiplier="1.28"
+        android:textColor="@color/home_text_primary"
+        android:textSize="@dimen/app_checkbox_label_size" />
+
+</LinearLayout>

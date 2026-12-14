@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nsv_step_3"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:scrollbars="none">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/screen_horizontal_padding"
+        android:paddingTop="@dimen/spacing_md"
+        android:paddingEnd="@dimen/screen_horizontal_padding"
+        android:paddingBottom="@dimen/spacing_xl">
+
+        <LinearLayout
+            android:id="@+id/ll_step_3_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/app_form_max_width">
+
+            <TextView
+                android:id="@+id/tv_step_3_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_step_3_title"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationStepHeading" />
+
+            <LinearLayout
+                android:id="@+id/card_online_presence"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_application_form_card"
+                android:orientation="vertical"
+                android:padding="@dimen/app_form_card_padding">
+
+                <!-- Online presence heading -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/app_field_spacing"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_link_outline" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:text="@string/app_section_online_presence"
+                        android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationSectionHeading" />
+                </LinearLayout>
+
+                <!-- LinkedIn profile URL (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_linkedin"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_label_linkedin" />
+
+                <EditText
+                    android:id="@+id/et_linkedin_url"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_linkedin"
+                    android:imeOptions="actionNext"
+                    android:inputType="textUri" />
+
+                <!-- GitHub profile URL (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_github"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_github" />
+
+                <EditText
+                    android:id="@+id/et_github_url"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_github"
+                    android:imeOptions="actionNext"
+                    android:inputType="textUri" />
+
+                <!-- Portfolio / website URL (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_portfolio"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_portfolio" />
+
+                <EditText
+                    android:id="@+id/et_portfolio_url"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:hint="@string/app_hint_portfolio"
+                    android:imeOptions="actionNext"
+                    android:inputType="textUri" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/border_stroke_width"
+                    android:layout_marginTop="@dimen/app_section_spacing"
+                    android:layout_marginBottom="@dimen/app_section_spacing"
+                    android:background="@color/home_border_subtle" />
+
+                <!-- Resume & documents heading -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/app_field_spacing"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_feature_resume" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:text="@string/app_section_resume_documents"
+                        android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationSectionHeading" />
+                </LinearLayout>
+
+                <!-- Upload container (visual-only) -->
+                <LinearLayout
+                    android:id="@+id/ll_resume_upload_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_resume_upload_container"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingStart="@dimen/app_upload_padding_h"
+                    android:paddingTop="@dimen/app_upload_padding_v"
+                    android:paddingEnd="@dimen/app_upload_padding_h"
+                    android:paddingBottom="@dimen/app_upload_padding_v">
+
+                    <ImageView
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:contentDescription="@string/cd_upload_cloud_icon"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_cloud_upload" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_md"
+                        android:gravity="center"
+                        android:text="@string/app_upload_heading"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:gravity="center"
+                        android:text="@string/app_upload_subtitle"
+                        android:textColor="@color/home_text_secondary"
+                        android:textSize="13.5sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_browse_files"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_lg"
+                        android:background="@drawable/bg_browse_files_button"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minHeight="@dimen/app_min_touch_target"
+                        android:paddingStart="@dimen/spacing_2xl"
+                        android:paddingEnd="@dimen/spacing_2xl"
+                        android:text="@string/app_upload_browse_files"
+                        android:textAllCaps="false"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="14.5sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@null"
+                        app:strokeWidth="0dp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/app_upload_security_note"
+                    android:textColor="@color/home_text_secondary"
+                    android:textSize="13sp" />
+
+                <!-- Cover letter (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_cover_letter"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_section_spacing"
+                    android:text="@string/app_label_cover_letter" />
+
+                <EditText
+                    android:id="@+id/et_cover_letter"
+                    style="@style/Widget.NextZenOrbit.FormInput"
+                    android:gravity="top|start"
+                    android:hint="@string/app_hint_cover_letter"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:maxLines="8"
+                    android:minHeight="@dimen/app_cover_letter_min_height"
+                    android:overScrollMode="always"
+                    android:scrollbars="vertical"
+                    android:singleLine="false" />
+
+                <!-- How did you hear about us? (optional) -->
+                <TextView
+                    android:id="@+id/tv_label_hear_about_us"
+                    style="@style/TextAppearance.NextZenOrbit.FormLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/app_field_spacing"
+                    android:text="@string/app_label_hear_about_us" />
+
+                <LinearLayout
+                    android:id="@+id/ll_dropdown_hear_about_us"
+                    style="@style/Widget.NextZenOrbit.FormDropdownContainer">
+
+                    <TextView
+                        android:id="@+id/tv_hear_about_us_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/app_hint_choose_answer"
+                        android:textColor="@color/app_input_hint"
+                        android:textSize="@dimen/app_input_text_size" />
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_marginStart="@dimen/spacing_sm"
+                        android:contentDescription="@string/cd_dropdown_chevron"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

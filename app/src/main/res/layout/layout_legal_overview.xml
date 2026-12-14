@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/legal_overview_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/include_legal_back_bar"
+        layout="@layout/component_legal_back_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/walkthrough_horizontal_padding"
+        android:layout_marginEnd="@dimen/walkthrough_horizontal_padding" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nsv_legal_overview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="always"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/ll_legal_overview_root"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/walkthrough_horizontal_padding"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/walkthrough_horizontal_padding"
+            android:paddingBottom="@dimen/legal_overview_bottom_padding">
+
+        <LinearLayout
+            android:id="@+id/ll_legal_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_admission_badge"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/badge_padding_horizontal"
+            android:paddingTop="@dimen/badge_padding_vertical"
+            android:paddingEnd="@dimen/badge_padding_horizontal"
+            android:paddingBottom="@dimen/badge_padding_vertical">
+
+            <ImageView
+                android:id="@+id/iv_legal_badge_icon"
+                android:layout_width="@dimen/badge_icon_size"
+                android:layout_height="@dimen/badge_icon_size"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_shield_check" />
+
+            <TextView
+                android:id="@+id/tv_legal_badge_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/legal_badge_trust_safety"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.Badge" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_legal_heading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:text="@string/legal_heading"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.WalkthroughHeading" />
+
+        <TextView
+            android:id="@+id/tv_legal_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/legal_description"
+            android:textAppearance="@style/TextAppearance.NextZenOrbit.BodyMuted" />
+
+        <LinearLayout
+            android:id="@+id/ll_legal_policy_cards"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/spacing_xs" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/ll_legal_trust_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_legal_trust_lock"
+                android:layout_width="@dimen/legal_trust_lock_size"
+                android:layout_height="@dimen/legal_trust_lock_size"
+                android:layout_marginEnd="@dimen/spacing_xs"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_lock_outline" />
+
+            <TextView
+                android:id="@+id/tv_legal_trust_note"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/legal_trust_note"
+                android:textColor="@color/home_text_secondary"
+                android:textSize="@dimen/legal_trust_note_text_size" />
+        </LinearLayout>
+
+        <View
+            android:id="@+id/view_legal_footer_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/border_stroke_width"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:background="@color/home_border_subtle" />
+
+        <TextView
+            android:id="@+id/tv_legal_footer_copyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.3"
+            android:text="@string/legal_footer_copyright_single_line"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/home_footer_copyright_text_size" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

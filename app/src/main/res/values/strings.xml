@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NextZenOrbit</string>
+
+    <!-- Header -->
+    <string name="cd_brand_logo">NextZen Orbit logo</string>
+    <string name="cd_theme_toggle">Switch to dark mode</string>
+    <string name="action_sign_in">Sign In</string>
+
+    <!-- Hero Section -->
+    <string name="hero_admission_badge">SELECTIVE CANDIDATE ADMISSION</string>
+    <string name="cd_admission_badge_icon">Admission badge sparkle icon</string>
+    <string name="hero_heading_line_1">Find your next role,</string>
+    <string name="hero_heading_line_2">without the chaos.</string>
+    <string name="hero_description">Apply with your profile and resume. Our team reviews every application. If selected, choose a paid plan to unlock resume tools, cover letters and application support.</string>
+    <string name="action_apply_to_join">Apply to Join</string>
+    <string name="action_how_it_works">How it works</string>
+
+    <!-- Hero Benefits -->
+    <string name="benefit_free_to_apply">Free to apply</string>
+    <string name="benefit_resume_export_ready">Resume export ready</string>
+    <string name="benefit_simple_tracking">Simple tracking</string>
+
+    <!-- How It Works Walkthrough -->
+    <string name="walkthrough_action_apply">Apply</string>
+    <string name="cd_walkthrough_badge_icon">Premium features lightning icon</string>
+    <string name="walkthrough_badge_premium_features">PREMIUM FEATURES</string>
+    <string name="walkthrough_premium_heading">Everything you need to win your next role.</string>
+    <string name="walkthrough_premium_heading_highlight">next role.</string>
+    <string name="walkthrough_premium_description">Build better resumes, discover opportunities and manage your entire career journey in one place.</string>
+
+    <string name="walkthrough_feature_resume_title">AI Resume Builder</string>
+    <string name="walkthrough_feature_resume_desc">ATS-ready resumes with AI-powered improvements.</string>
+    <string name="walkthrough_feature_analyzer_title">Job Analyzer</string>
+    <string name="walkthrough_feature_analyzer_desc">Match scores, skill gaps and role insights.</string>
+    <string name="walkthrough_feature_tracker_title">Application Tracker</string>
+    <string name="walkthrough_feature_tracker_desc">Track applications from applied to offer.</string>
+    <string name="walkthrough_feature_cover_letter_title">Cover Letter Studio</string>
+    <string name="walkthrough_feature_cover_letter_desc">Personalized cover letters in seconds.</string>
+    <string name="walkthrough_feature_radar_title">Job Search Radar</string>
+    <string name="walkthrough_feature_radar_desc">Discover relevant career opportunities.</string>
+    <string name="walkthrough_feature_intelligence_title">Career Intelligence</string>
+    <string name="walkthrough_feature_intelligence_desc">Understand your progress and next steps.</string>
+
+    <string name="walkthrough_action_previous">Previous</string>
+    <string name="walkthrough_action_next">Next</string>
+    <string name="cd_walkthrough_pagination">Walkthrough page %1$d of %2$d</string>
+
+    <!-- Walkthrough Screen 2: AI Platform -->
+    <string name="walkthrough_badge_ai_platform">AI PLATFORM</string>
+    <string name="walkthrough_ai_heading">The intelligence layer for job search excellence.</string>
+    <string name="walkthrough_ai_heading_highlight">job search excellence.</string>
+    <string name="walkthrough_ai_description">Resume intelligence, job analysis and application tracking — unified in one powerful platform.</string>
+
+    <string name="walkthrough_journey_heading">YOUR JOURNEY WITH ORBIT</string>
+    <string name="walkthrough_journey_step_01_num">01</string>
+    <string name="walkthrough_journey_step_01_title">Register &amp; Complete Your Profile</string>
+    <string name="walkthrough_journey_step_01_desc">Create your account, give consent and add your professional details.</string>
+    <string name="walkthrough_journey_step_02_num">02</string>
+    <string name="walkthrough_journey_step_02_title">Upload Your Resume</string>
+    <string name="walkthrough_journey_step_02_desc">Submit your resume for review by our admissions team.</string>
+    <string name="walkthrough_journey_step_03_num">03</string>
+    <string name="walkthrough_journey_step_03_title">Choose Your Plan</string>
+    <string name="walkthrough_journey_step_03_desc">If selected, choose a plan and complete payment.</string>
+    <string name="walkthrough_journey_step_04_num">04</string>
+    <string name="walkthrough_journey_step_04_title">Unlock Career Services</string>
+    <string name="walkthrough_journey_step_04_desc">Access your career tools once payment is confirmed.</string>
+
+    <string name="walkthrough_modules_heading">ORBIT MODULES</string>
+    <string name="walkthrough_modules_count_pill">6 Modules</string>
+    <string name="walkthrough_module_resume_title">Resume Studio</string>
+    <string name="walkthrough_module_resume_desc">Build premium templates</string>
+    <string name="walkthrough_module_analyzer_title">Job Analyzer</string>
+    <string name="walkthrough_module_analyzer_desc">Match score and insights</string>
+    <string name="walkthrough_module_cover_title">Cover Letters</string>
+    <string name="walkthrough_module_cover_desc">Personalized in seconds</string>
+    <string name="walkthrough_module_tracker_title">Application Tracker</string>
+    <string name="walkthrough_module_tracker_desc">Pipeline clarity</string>
+
+    <string name="walkthrough_automation_coverage_label">Automation coverage</string>
+    <string name="walkthrough_automation_coverage_format">%1$d%%</string>
+
+    <string name="walkthrough_capability_resume">Resume intelligence</string>
+    <string name="walkthrough_capability_analysis">AI job analysis</string>
+    <string name="walkthrough_capability_tracking">Pipeline tracking</string>
+
+    <!-- Walkthrough Screen 3: Analytics -->
+    <string name="walkthrough_badge_analytics">ANALYTICS</string>
+    <string name="walkthrough_analytics_heading">Command your job search momentum.</string>
+    <string name="walkthrough_analytics_heading_highlight">momentum.</string>
+    <string name="walkthrough_analytics_description">Track match scores, interview rates, and pipeline velocity with cinematic clarity.</string>
+
+    <string name="walkthrough_analytics_cap_1">Live match score monitoring across roles.</string>
+    <string name="walkthrough_analytics_cap_2">Application pipeline health with follow-up alerts.</string>
+    <string name="walkthrough_analytics_cap_3">Outcome analytics to optimize every resume iteration.</string>
+
+    <string name="walkthrough_analytics_dashboard_label">ORBIT ANALYTICS</string>
+    <string name="walkthrough_analytics_dashboard_title">Interview Momentum</string>
+    <string name="walkthrough_analytics_preview_badge">Preview</string>
+
+    <string name="walkthrough_chart_week_1">Week 1</string>
+    <string name="walkthrough_chart_week_2">Week 2</string>
+    <string name="walkthrough_chart_week_3">Week 3</string>
+    <string name="walkthrough_chart_week_4">Week 4</string>
+    <string name="walkthrough_chart_week_5">Week 5</string>
+
+    <string name="walkthrough_metric_interview_rate_label">Interview rate</string>
+    <string name="walkthrough_metric_response_time_label">Response time</string>
+    <string name="walkthrough_metric_active_roles_label">Active roles</string>
+    <string name="walkthrough_analytics_caption">Illustrative analytics preview</string>
+
+    <!-- Walkthrough Screen 4: Integrations -->
+    <string name="walkthrough_badge_integrations">INTEGRATIONS</string>
+    <string name="walkthrough_integrations_heading">Connected to every workflow.</string>
+    <string name="walkthrough_integrations_heading_highlight">workflow.</string>
+    <string name="walkthrough_integrations_description">Export-ready resumes, ATS-friendly formatting, and seamless compatibility across your stack.</string>
+
+    <string name="walkthrough_integrations_cap_1">PDF and DOCX exports that stay clean across platforms.</string>
+    <string name="walkthrough_integrations_cap_2">ATS parsing that keeps your formatting intact.</string>
+    <string name="walkthrough_integrations_cap_3">Auto-apply and follow-up flows in one place.</string>
+
+    <string name="walkthrough_integration_ats_title">ATS Ready</string>
+    <string name="walkthrough_integration_ats_desc">Formatting tuned for ATS parsing and clean exports.</string>
+    <string name="walkthrough_integration_boards_title">Global Boards</string>
+    <string name="walkthrough_integration_boards_desc">Apply confidently across top job boards and portals.</string>
+    <string name="walkthrough_integration_workflows_title">Smart Workflows</string>
+    <string name="walkthrough_integration_workflows_desc">Auto-apply queue and follow-ups in one flow.</string>
+    <string name="walkthrough_integration_nextzen_title">NEXTZEN</string>
+    <string name="walkthrough_integration_nextzen_desc">Powered by the NEXTZEN orbit engine.</string>
+
+    <!-- Home Footer & Legal & Policies -->
+    <string name="action_legal_policies">Legal &amp; Policies</string>
+    <string name="cd_footer_legal_policies">Open Legal and Policies</string>
+    <string name="footer_copyright_multiline">© 2026 NEXTZEN Orbit\nPowered by Next Zen AI Strategix.\nAll rights reserved.</string>
+    <string name="legal_footer_copyright_single_line">© 2026 NEXTZEN Orbit powered by Next Zen AI Strategix. All rights reserved.</string>
+
+    <string name="cd_legal_back">Back to Home</string>
+    <string name="action_back_to_home">Home</string>
+    <string name="cd_policy_back">Back to Legal and Policies</string>
+    <string name="action_back_to_legal">Legal &amp; Policies</string>
+    <string name="legal_badge_trust_safety">TRUST &amp; SAFETY</string>
+    <string name="legal_heading">Legal &amp;\nPolicies.</string>
+    <string name="legal_heading_highlight">Policies.</string>
+    <string name="legal_description">Transparency matters. Explore the policies that govern your experience with NEXTZEN Orbit.</string>
+    <string name="legal_trust_note">Transparency. Privacy. Trust.</string>
+
+    <string name="policy_terms_title">Terms of Service</string>
+    <string name="policy_terms_desc">Terms governing the use of our platform.</string>
+    <string name="policy_privacy_title">Privacy Policy</string>
+    <string name="policy_privacy_desc">How we handle and protect your personal data.</string>
+    <string name="policy_refund_title">Refund Policy</string>
+    <string name="policy_refund_desc">Information about payments and refunds.</string>
+    <string name="policy_compliance_title">Compliance</string>
+    <string name="policy_compliance_detail_title">Compliance &amp; Legal Disclosures</string>
+    <string name="policy_compliance_desc">Our regulatory and compliance information.</string>
+    <string name="msg_email_copied">Copied %1$s to clipboard</string>
+    <string name="action_copy_email">Copy email</string>
+    <string name="msg_no_email_app">No email app found.</string>
+
+    <!-- Contact Emails -->
+    <string name="legal_email_support">support@nextzenorbit.com</string>
+    <string name="legal_email_privacy">privacy@nextzenorbit.com</string>
+    <string name="legal_email_legal">legal@nextzenorbit.com</string>
+
+    <!-- Terms of Service -->
+    <string name="terms_last_updated">Last updated: September 16, 2026</string>
+    <string name="terms_s1_heading">1. Acceptance of Terms</string>
+    <string name="terms_s1_body">By accessing or using NextZenOrbit, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you may not use our service.</string>
+    <string name="terms_s2_heading">2. Description of Service</string>
+    <string name="terms_s2_body">NextZenOrbit provides career tools to selected candidates. To apply, register, provide consent, complete your professional profile and upload a resume. Our supervisors or superadmins review your application. Registration does not guarantee acceptance. Rejected applicants cannot register again using the same email or matching phone number, including under another email. Phone numbers are supplied by applicants; SMS verification is not required.</string>
+    <string name="terms_s3_heading">3. No Job Guarantee</string>
+    <string name="terms_s3_bold">We do not guarantee employment, interviews, or any specific outcomes from using our service.</string>
+    <string name="terms_s3_body">NextZenOrbit provides tools to assist in your job search, but the success of your job applications depends on various factors outside of our control, including your qualifications, the job market, and employer decisions.</string>
+    <string name="terms_s4_heading">4. User Responsibilities</string>
+    <string name="terms_s4_b1">You are responsible for maintaining the confidentiality of your account credentials.</string>
+    <string name="terms_s4_b2">You agree to provide accurate, current, and complete information.</string>
+    <string name="terms_s4_b3">You agree not to use the service for any illegal or unauthorized purpose.</string>
+    <string name="terms_s4_b4">You are solely responsible for the content of your resumes and applications submitted through our platform.</string>
+    <string name="terms_s5_heading">5. Subscriptions and Payments</string>
+    <string name="terms_s5_body">Only approved candidates can choose a plan and make payment. Approval alone does not grant access to services. Resume generation, cover letters and other career services require a confirmed payment and an active paid subscription. Payments are processed via PayU in INR. Each successful monthly purchase provides 30 days of access; another confirmed payment is required to extend access. If payment has been debited but access has not updated, use Check payment status on your plan page or contact support before paying again.</string>
+    <string name="terms_s6_heading">6. No Refunds Policy</string>
+    <string name="terms_s6_bold">All purchases are final and non-refundable.</string>
+    <string name="terms_s6_body">Due to the nature of our digital services and the immediate costs incurred by AI processing and recruiter support, we cannot offer refunds, prorated or otherwise, for any subscription plan. Please review our Refund Policy for more details.</string>
+    <string name="terms_s6_link_text">Refund Policy</string>
+    <string name="terms_s7_heading">7. Intellectual Property</string>
+    <string name="terms_s7_body">The service and its original content, features, and functionality are owned by NextZenOrbit and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.</string>
+    <string name="terms_s8_heading">8. Limitation of Liability</string>
+    <string name="terms_s8_body">In no event shall NextZenOrbit, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the service.</string>
+    <string name="terms_s9_heading">9. Termination</string>
+    <string name="terms_s9_body">We may terminate or suspend your account immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms. Upon termination, your right to use the service will immediately cease.</string>
+    <string name="terms_contact_title">Questions?</string>
+    <string name="terms_contact_body">If you have any questions about these Terms, please contact us at support@nextzenorbit.com.</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_last_updated">Last updated: September 16, 2026</string>
+    <string name="privacy_card_protection_title">Data Protection</string>
+    <string name="privacy_card_protection_desc">Your data is encrypted at rest and in transit.</string>
+    <string name="privacy_card_storage_title">Secure Storage</string>
+    <string name="privacy_card_storage_desc">We use Supabase for industry-standard secure hosting.</string>
+    <string name="privacy_card_transparency_title">Full Transparency</string>
+    <string name="privacy_card_transparency_desc">Contact us to request access to or deletion of your personal data.</string>
+    <string name="privacy_s1_heading">1. Information We Collect</string>
+    <string name="privacy_s1_intro">When you use NextZenOrbit, we collect the following types of information:</string>
+    <string name="privacy_s1_b1_label">Account Information:</string>
+    <string name="privacy_s1_b1_body">Account Information: Name, email address, profile picture (via Google OAuth), applicant-supplied phone number, consent record and admission review status.</string>
+    <string name="privacy_s1_b2_label">Professional Data:</string>
+    <string name="privacy_s1_b2_body">Professional Data: Resumes, cover letters, and professional preferences you upload or generate.</string>
+    <string name="privacy_s1_b3_label">Usage Data:</string>
+    <string name="privacy_s1_b3_body">Usage Data: Information about your job search queries and applications processed through our platform.</string>
+    <string name="privacy_s2_heading">2. How We Use Your Information</string>
+    <string name="privacy_s2_intro">We use the collected information to:</string>
+    <string name="privacy_s2_b1">Review your application and uploaded resume before making payment available. Authorized supervisors and superadmins review these details.</string>
+    <string name="privacy_s2_b2">Prevent repeat applications after rejection by matching email addresses and normalized phone numbers, including across different email addresses. We do not use SMS verification.</string>
+    <string name="privacy_s2_b3">Provide, maintain, and improve our services after confirmed payment.</string>
+    <string name="privacy_s2_b4">Process your job applications automatically as requested.</string>
+    <string name="privacy_s2_b5">Generate tailored cover letters and interview notes.</string>
+    <string name="privacy_s2_b6">Communicate with you regarding service updates or account issues.</string>
+    <string name="privacy_s3_heading">3. Data Sharing and Third Parties</string>
+    <string name="privacy_s3_intro">We do not sell your personal data. We only share information with third parties in the following circumstances:</string>
+    <string name="privacy_s3_b1_label">Service Providers:</string>
+    <string name="privacy_s3_b1_body">Service Providers: We use third-party services (like Groq for generation, and Adzuna for job search) to provide our core features.</string>
+    <string name="privacy_s3_b2_label">Payment Processors:</string>
+    <string name="privacy_s3_b2_body">Payment Processors: We use PayU for secure payment processing. We do not store your full credit card information.</string>
+    <string name="privacy_s3_b3_label">Employers:</string>
+    <string name="privacy_s3_b3_body">Employers: When you use our auto-apply feature, your resume and details are shared with the respective employers.</string>
+    <string name="privacy_s4_heading">4. Data Retention and Deletion</string>
+    <string name="privacy_s4_body">We retain account and application information to operate the service and review admissions. You can request deletion by contacting our support team. Rejected email addresses and normalized phone numbers are retained separately to prevent repeat applications, including after an account is deleted. Contact privacy@nextzenorbit.com to request review of a contact block or discuss retention.</string>
+    <string name="privacy_s5_heading">5. Changes to This Policy</string>
+    <string name="privacy_s5_body">We may update this Privacy Policy from time to time. We will notify you of any significant changes by posting the new Privacy Policy on this page and updating the \"Last updated\" date.</string>
+    <string name="privacy_contact_title">Contact Us</string>
+    <string name="privacy_contact_body">If you have any questions about this Privacy Policy, please contact us at privacy@nextzenorbit.com.</string>
+
+    <!-- Refund Policy -->
+    <string name="refund_last_updated">Last updated: December 13, 2026</string>
+    <string name="refund_intro">Applying and awaiting review do not require payment. Only selected, approved candidates can purchase a plan. Services unlock after payment is confirmed. If you were charged but your subscription has not updated, check payment status on your plan page or contact support before paying again.</string>
+    <string name="refund_s1_heading">1. No Refunds</string>
+    <string name="refund_s1_bold">All purchases and subscription payments are final and non-refundable.</string>
+    <string name="refund_s1_body">Due to the nature of our digital services, which include access to AI processing resources after confirmed payment, automated application queues, and immediate recruiter support allocation, we incur upfront costs as soon as a subscription is activated. As a result, we cannot offer refunds, prorated or otherwise, for any subscription plan under any circumstances.</string>
+    <string name="refund_s2_heading">2. Subscription Cancellations</string>
+    <string name="refund_s2_body">You may cancel your subscription at any time. If you cancel, your subscription will remain active until the end of your current billing cycle. You will not be charged for the subsequent billing cycle. Canceling your subscription does not entitle you to a refund for the period you have already paid for.</string>
+    <string name="refund_s3_heading">3. Failed Payments &amp; Account Access</string>
+    <string name="refund_s3_body">If a payment fails or is disputed, your access to premium features (Plan 1, Plan 2, Plan 3) will be immediately suspended. We reserve the right to suspend or terminate accounts that initiate fraudulent chargebacks or payment disputes.</string>
+    <string name="refund_s4_heading">4. Plan Changes</string>
+    <string name="refund_s4_body">If you upgrade your plan, the change is effective immediately and you will be billed for the new plan rate. Upgrades are non-refundable. If you downgrade, the downgrade will take effect at the end of your current billing cycle. No prorated refunds will be issued for downgrades.</string>
+    <string name="refund_contact_title">Questions?</string>
+    <string name="refund_contact_body">If you have any questions about this policy, please contact our billing support at support@nextzenorbit.com.</string>
+
+    <!-- Compliance & Legal Disclosures -->
+    <string name="compliance_last_updated">Last updated: September 16, 2026</string>
+    <string name="compliance_s1_heading">1. Regulatory Compliance</string>
+    <string name="compliance_s1_body">NextZenOrbit is committed to complying with all applicable local, national, and international laws regarding data protection and user privacy, including the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).</string>
+    <string name="compliance_s2_heading">2. Disclosure of No Job Guarantee</string>
+    <string name="compliance_s2_bold">NextZenOrbit is a technology platform, not an employment agency.</string>
+    <string name="compliance_s2_body">We provide AI-driven software tools designed to assist in the creation of resumes and the automation of job applications. We do not act as a recruiter on your behalf, and we do not guarantee employment, job interviews, or any specific career outcomes. The \"assigned recruiter support\" feature provides strategic guidance and feedback but does not promise job placement.</string>
+    <string name="compliance_s3_heading">3. Data Usage &amp; AI Processing</string>
+    <string name="compliance_s3_body">By using our resume parsing and generation tools, you consent to your data being processed by our AI partners (including but not limited to Groq and OpenAI). We ensure that our partners adhere to strict data security standards. Your data is used solely for the purpose of providing the service and is not sold to third parties.</string>
+    <string name="compliance_s4_heading">4. Payment Processing Compliance</string>
+    <string name="compliance_s4_body">Admission is selective: candidates submit a profile, consent and resume for review by a supervisor or superadmin. Only approved candidates can pay. Services remain locked until payment is confirmed and require an active paid subscription. Approval is not a promise of employment. All payment transactions are processed securely through PayU. NextZenOrbit does not store your full credit card information on our servers. We comply with Payment Card Industry Data Security Standards (PCI DSS) through our payment partners.</string>
+    <string name="compliance_contact_title">Legal Inquiries</string>
+    <string name="compliance_contact_body">For any compliance or legal inquiries, please contact our legal team at legal@nextzenorbit.com.</string>
+
+    <!-- Authentication -->
+    <string name="auth_action_google">Continue with Google</string>
+    <string name="auth_signup_heading">Create your account</string>
+    <string name="auth_signup_description">Complete your profile and upload a resume for review. Payment opens after approval.</string>
+    <string name="auth_signup_consent_full">I agree to the Terms of Service and acknowledge the Privacy Policy.</string>
+    <string name="auth_signup_consent_terms">Terms of Service</string>
+    <string name="auth_signup_consent_privacy">Privacy Policy</string>
+    <string name="auth_signup_consent_checkbox_cd">Agree to Terms of Service and Privacy Policy</string>
+    <string name="auth_signup_footer_full">Already have an account? Sign in</string>
+    <string name="auth_signup_footer_sign_in">Sign in</string>
+    <string name="auth_signin_heading">Welcome back</string>
+    <string name="auth_signin_description">Sign in to continue building your career orbit.</string>
+    <string name="auth_divider_or">or</string>
+    <string name="auth_action_email_sso">Sign in with Email (SSO only)</string>
+    <string name="msg_auth_google_placeholder">Google authentication will connect via Credential Manager in a future phase.</string>
+    <string name="msg_auth_sso_placeholder">Email SSO sign-in will be connected in a future phase.</string>
+
+    <!-- Candidate Application Form -->
+    <string name="app_form_heading">Complete your application</string>
+    <string name="app_form_description">Add your profile and contact details, then upload your resume. Our team will review everything before you can pay.</string>
+
+    <string name="app_stepper_step_1">Step\u00A01 of\u00A01</string>
+    <string name="app_stepper_step_2">Step\u00A01 of\u00A02</string>
+    <string name="app_stepper_step_3">Step\u00A01 of\u00A03</string>
+    <string name="app_stepper_step_4">Step\u00A02 of\u00A01</string>
+    <string name="app_stepper_step_5">Step\u00A02 of\u00A02</string>
+    <string name="cd_app_stepper">Application progress: %1$s</string>
+
+    <!-- Step 1 -->
+    <string name="app_step_1_title">Step 1 of 1 · Basic &amp; personal information</string>
+    <string name="app_label_country">Country where you want to work</string>
+    <string name="app_hint_choose_country">Choose a country</string>
+    <string name="app_label_other_country">Specify country</string>
+    <string name="app_hint_other_country">Enter your country name</string>
+    <string name="app_section_personal_info">Personal information</string>
+    <string name="app_label_full_name">Full name</string>
+    <string name="app_hint_full_name">Enter your full name</string>
+    <string name="app_label_email">Email address</string>
+    <string name="app_hint_email">Enter your email address</string>
+    <string name="app_label_phone">Phone with country code</string>
+    <string name="app_hint_phone">Enter your phone number</string>
+    <string name="app_label_current_location">Current location — city, state/country</string>
+    <string name="app_hint_current_location">e.g., Hyderabad, India</string>
+    <string name="app_sheet_country_code_title">Select country code</string>
+    <string name="cd_phone_country_code">Phone country code %1$s</string>
+
+    <!-- Step 2 -->
+    <string name="app_step_2_title">Step 1 of 2 · Professional experience &amp; preferences</string>
+    <string name="app_label_current_company">Current company</string>
+    <string name="app_hint_current_company">e.g., Google</string>
+    <string name="app_label_current_title">Current job title</string>
+    <string name="app_hint_current_title">e.g., Software Engineer</string>
+    <string name="app_label_years_experience">Years of experience</string>
+    <string name="app_hint_choose_answer">Choose an answer</string>
+    <string name="app_label_target_role">Target job role</string>
+    <string name="app_hint_target_role">e.g., Software Engineer</string>
+    <string name="app_label_preferred_location">Preferred work location</string>
+    <string name="app_hint_preferred_location">Enter preferred city or region</string>
+    <string name="app_label_work_arrangement">Work arrangement</string>
+    <string name="app_label_notice_period">Notice period</string>
+    <string name="app_label_expected_salary">Expected annual salary (target country\'s currency)</string>
+    <string name="app_hint_expected_salary">Enter expected annual salary</string>
+    <string name="app_currency_prefix_placeholder">$</string>
+    <string name="app_label_preferred_start_date">Preferred start date</string>
+    <string name="app_hint_select_date">Select a date</string>
+    <string name="app_date_picker_title">Preferred start date</string>
+
+    <!-- Step 3 -->
+    <string name="app_step_3_title">Step 1 of 3 · Online presence &amp; documents</string>
+    <string name="app_section_online_presence">Online presence</string>
+    <string name="app_label_linkedin">LinkedIn profile URL</string>
+    <string name="app_hint_linkedin">https://www.linkedin.com/in/yourprofile</string>
+    <string name="app_label_github">GitHub profile URL</string>
+    <string name="app_hint_github">https://github.com/yourusername</string>
+    <string name="app_label_portfolio">Portfolio / website URL</string>
+    <string name="app_hint_portfolio">https://yourportfolio.com</string>
+    <string name="app_section_resume_documents">Resume &amp; documents</string>
+    <string name="app_upload_heading">Upload your resume</string>
+    <string name="app_upload_subtitle">PDF or Word document · Up to 10 MB</string>
+    <string name="app_upload_browse_files">Browse files</string>
+    <string name="app_upload_security_note">Your original document will be securely available to the review team.</string>
+    <string name="app_label_cover_letter">Cover letter</string>
+    <string name="app_hint_cover_letter">Write your cover letter here</string>
+    <string name="app_label_hear_about_us">How did you hear about us?</string>
+
+    <!-- Stage 2: Voluntary self-identification -->
+    <string name="app_step_4_title">Step 2 of 1 · Voluntary self-identification</string>
+    <string name="app_step_5_title">Step 2 of 2 · Voluntary self-identification</string>
+    <string name="app_section_voluntary_id">Voluntary self-identification</string>
+    <string name="app_voluntary_disclaimer">You may leave every demographic question unanswered. Responses are stored separately and excluded from recruiter review and job matching. Race and protected veteran categories below use US reporting terminology.</string>
+    <string name="app_label_gender">Gender</string>
+    <string name="app_hint_gender_self_describe">Describe your gender</string>
+    <string name="app_label_race_ethnicity">Race / ethnicity</string>
+    <string name="app_label_race_suffix">(optional, select all that apply)</string>
+    <string name="app_label_disability_status">Disability status</string>
+    <string name="app_label_veteran_status">Protected veteran status</string>
+
+    <!-- Consent & Legal Links -->
+    <string name="app_consent_voluntary_full">I understand that providing this information is voluntary and confidential.\u00A0*</string>
+    <string name="app_consent_review_full">I agree to the Terms of Service, acknowledge the Privacy Policy, and consent to my profile and resume being processed for application review.\u00A0*</string>
+    <string name="app_legal_links_row">Terms of Service · Privacy Policy</string>
+    <string name="app_url_terms">https://app.nextzenorbit.com/terms</string>
+    <string name="app_url_privacy">https://app.nextzenorbit.com/privacy</string>
+    <string name="msg_browser_unavailable">No browser app available to open this link.</string>
+
+    <!-- Navigation & Shared Form Labels -->
+    <string name="app_action_next">Next</string>
+    <string name="app_action_continue">Continue</string>
+    <string name="app_action_back">Back</string>
+    <string name="app_action_submit">Submit Application</string>
+    <string name="app_action_submit_review">Submit for review</string>
+    <string name="app_label_optional_suffix">(optional)</string>
+    <string name="cd_dropdown_chevron">Open options</string>
+    <string name="cd_calendar_icon">Select date</string>
+    <string name="cd_upload_cloud_icon">Upload resume</string>
+    <string name="msg_submit_review_placeholder">Application submission will be connected in a future phase.</string>
+
+    <!-- Dropdown Options -->
+    <string-array name="app_countries">
+        <item>United States</item>
+        <item>India</item>
+        <item>United Kingdom</item>
+        <item>Canada</item>
+        <item>Australia</item>
+        <item>New Zealand</item>
+        <item>Singapore</item>
+        <item>South Africa</item>
+        <item>Other country</item>
+    </string-array>
+
+    <string-array name="app_years_experience">
+        <item>Less than 1 year</item>
+        <item>1–2 years</item>
+        <item>3–5 years</item>
+        <item>6–10 years</item>
+        <item>10–15 years</item>
+        <item>15+ years</item>
+    </string-array>
+
+    <string-array name="app_work_arrangements">
+        <item>Any</item>
+        <item>Remote</item>
+        <item>Hybrid</item>
+        <item>Onsite</item>
+    </string-array>
+
+    <string-array name="app_notice_periods">
+        <item>Immediately available</item>
+        <item>1 week</item>
+        <item>2 weeks</item>
+        <item>1 month</item>
+        <item>2 months</item>
+        <item>3 months</item>
+    </string-array>
+
+    <string-array name="app_hear_about_us">
+        <item>LinkedIn</item>
+        <item>Indeed</item>
+        <item>Glassdoor</item>
+        <item>Company Website</item>
+        <item>Referral</item>
+        <item>Job Fair/Event</item>
+        <item>University/Campus</item>
+        <item>Social Media</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="app_gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Non-binary / Third gender</item>
+        <item>Prefer to self-describe</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <string-array name="app_race_ethnicity_options">
+        <item>Hispanic or Latino</item>
+        <item>White</item>
+        <item>Black or African American</item>
+        <item>Asian</item>
+        <item>Native Hawaiian or Other Pacific Islander</item>
+        <item>American Indian or Alaska Native</item>
+        <item>Two or More Races</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <string-array name="app_disability_options">
+        <item>Yes</item>
+        <item>No</item>
+        <item>Prefer not to answer</item>
+    </string-array>
+
+    <string-array name="app_veteran_options">
+        <item>Yes</item>
+        <item>No</item>
+        <item>Prefer not to say</item>
+    </string-array>
+</resources>

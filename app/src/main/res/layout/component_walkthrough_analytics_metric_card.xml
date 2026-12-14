@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/analytics_metric_card_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_walkthrough_metric_card"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/walkthrough_metric_card_padding_h"
+    android:paddingTop="@dimen/walkthrough_metric_card_padding_v"
+    android:paddingEnd="@dimen/walkthrough_metric_card_padding_h"
+    android:paddingBottom="@dimen/walkthrough_metric_card_padding_v">
+
+    <TextView
+        android:id="@+id/tv_metric_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="@dimen/walkthrough_metric_label_size" />
+
+    <com.nextzenorbit.app.feature.walkthrough.ui.AnimatedCounter
+        android:id="@+id/tv_metric_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/walkthrough_metric_value_gap"
+        android:maxLines="1"
+        android:textColor="@color/home_text_primary"
+        android:textSize="@dimen/walkthrough_metric_value_size"
+        android:textStyle="bold" />
+
+</LinearLayout>

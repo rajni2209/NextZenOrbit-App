@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/home_footer_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_horizontal_padding"
+    android:paddingEnd="@dimen/screen_horizontal_padding"
+    android:paddingBottom="@dimen/home_footer_bottom_padding">
+
+    <View
+        android:id="@+id/home_footer_divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/border_stroke_width"
+        android:background="@color/home_border_subtle" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_home_footer_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/home_footer_row_padding_top">
+
+        <LinearLayout
+            android:id="@+id/btn_footer_legal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="@string/cd_footer_legal_policies"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="@dimen/header_action_min_touch"
+            android:orientation="horizontal"
+            android:paddingStart="0dp"
+            android:paddingEnd="@dimen/spacing_sm"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_footer_legal_shield"
+                android:layout_width="@dimen/home_footer_icon_size"
+                android:layout_height="@dimen/home_footer_icon_size"
+                android:layout_marginEnd="@dimen/home_footer_icon_gap"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_shield_check" />
+
+            <TextView
+                android:id="@+id/tv_footer_legal_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/action_legal_policies"
+                android:textColor="@color/home_text_primary"
+                android:textSize="@dimen/home_footer_link_text_size"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/iv_footer_legal_chevron"
+                android:layout_width="@dimen/home_footer_chevron_size"
+                android:layout_height="@dimen/home_footer_chevron_size"
+                android:layout_marginStart="@dimen/home_footer_chevron_gap"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_footer_copyright"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:gravity="end"
+            android:lineSpacingMultiplier="1.3"
+            android:text="@string/footer_copyright_multiline"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="@dimen/home_footer_copyright_text_size"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btn_footer_legal"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

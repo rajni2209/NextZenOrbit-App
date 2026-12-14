@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="logo_nextzen_orbit_themed">@drawable/logo_nextzen_orbit_dark</drawable>
+    <drawable name="ic_theme_toggle">@drawable/ic_sun</drawable>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/btn_google_auth"
+    style="@style/Widget.NextZenOrbit.Button.GoogleAuth"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/auth_button_height"
+    android:text="@string/auth_action_google"
+    app:icon="@drawable/ic_google_logo" />

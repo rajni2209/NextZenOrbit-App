@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark/light background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/home_background" />
+        </shape>
+    </item>
+
+    <!-- Upper-left ambient glow (red in dark, soft pink in light) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.14"
+                android:centerY="0.12"
+                android:endColor="@color/transparent"
+                android:gradientRadius="320dp"
+                android:startColor="@color/home_ambient_red_glow"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Lower-right ambient glow (purple in dark, soft lavender in light) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.88"
+                android:centerY="0.86"
+                android:endColor="@color/transparent"
+                android:gradientRadius="320dp"
+                android:startColor="@color/home_ambient_purple_glow"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

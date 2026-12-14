@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/analytics_dashboard_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_walkthrough_analytics_card"
+    android:elevation="4dp"
+    android:orientation="vertical"
+    android:padding="@dimen/walkthrough_analytics_card_padding">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/analytics_dashboard_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/ll_dashboard_titles"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_dashboard_preview_pill"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_dashboard_overline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/walkthrough_analytics_dashboard_label"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.WalkthroughSectionLabel" />
+
+            <TextView
+                android:id="@+id/tv_dashboard_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/walkthrough_analytics_dashboard_title"
+                android:textColor="@color/home_text_primary"
+                android:textSize="@dimen/walkthrough_analytics_title_size"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_dashboard_preview_pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_admission_badge"
+            android:paddingStart="@dimen/spacing_md"
+            android:paddingTop="5dp"
+            android:paddingEnd="@dimen/spacing_md"
+            android:paddingBottom="5dp"
+            android:text="@string/walkthrough_analytics_preview_badge"
+            android:textColor="@color/home_text_secondary"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include
+        android:id="@+id/include_momentum_chart"
+        layout="@layout/component_walkthrough_momentum_chart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/walkthrough_analytics_dashboard_section_gap" />
+
+    <LinearLayout
+        android:id="@+id/ll_analytics_metrics_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/walkthrough_analytics_dashboard_section_gap"
+        android:baselineAligned="false"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/tv_analytics_preview_caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/walkthrough_analytics_dashboard_section_gap"
+        android:gravity="center"
+        android:text="@string/walkthrough_analytics_caption"
+        android:textColor="@color/home_text_secondary"
+        android:textSize="11.5sp" />
+
+</LinearLayout>

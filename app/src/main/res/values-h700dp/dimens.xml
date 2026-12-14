@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard & tall phones get +24dp hero top spacing -->
+    <dimen name="hero_top_spacing">88dp</dimen>
+    <dimen name="app_header_logo_bottom_spacing">24dp</dimen>
+</resources>

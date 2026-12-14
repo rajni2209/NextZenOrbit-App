@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/feature_card_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_walkthrough_feature_card"
+    android:elevation="4dp"
+    android:minHeight="@dimen/walkthrough_card_min_height"
+    android:orientation="vertical"
+    android:padding="@dimen/walkthrough_card_padding">
+
+    <FrameLayout
+        android:id="@+id/fl_feature_icon_container"
+        android:layout_width="@dimen/walkthrough_icon_container_size"
+        android:layout_height="@dimen/walkthrough_icon_container_size"
+        android:background="@drawable/bg_walkthrough_icon_container"
+        android:padding="@dimen/walkthrough_icon_padding">
+
+        <ImageView
+            android:id="@+id/iv_feature_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_feature_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardTitle" />
+
+    <TextView
+        android:id="@+id/tv_feature_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xs"
+        android:textAppearance="@style/TextAppearance.NextZenOrbit.FeatureCardDescription" />
+
+</LinearLayout>
