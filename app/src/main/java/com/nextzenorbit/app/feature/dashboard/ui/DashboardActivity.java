@@ -405,17 +405,17 @@ public class DashboardActivity extends AppCompatActivity
 
         dashboardItem.setOnClickListener(v -> selectBottomTab(TAB_DASHBOARD));
 
-        inboxItem.setOnClickListener(v -> {
-            selectBottomTab(TAB_INBOX);
-            showPlaceholderMessage(
-                    getString(
-                            R.string.msg_dashboard_destination_placeholder,
-                            getString(R.string.bottom_nav_inbox)
-                    )
-            );
-        });
+        inboxItem.setOnClickListener(v -> openNotificationsBottomSheet());
 
         profileItem.setOnClickListener(v -> selectBottomTab(TAB_PROFILE));
+    }
+
+    private void openNotificationsBottomSheet() {
+        if (getSupportFragmentManager().findFragmentByTag("notifications_bottom_sheet") != null) {
+            return;
+        }
+        NotificationsBottomSheet sheet = new NotificationsBottomSheet();
+        sheet.show(getSupportFragmentManager(), "notifications_bottom_sheet");
     }
 
     private void ensureFragments() {
