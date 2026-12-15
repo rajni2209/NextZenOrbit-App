@@ -56,6 +56,24 @@ public class LegalPoliciesActivity extends AppCompatActivity {
     private static final long PAGE_TRANSITION_MS = 270L;
 
     /**
+     * Opens Legal &amp; Policies overview screen displaying all policy cards.
+     */
+    public static void start(@NonNull Context context) {
+        Intent intent = new Intent(context, LegalPoliciesActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        if (UiUtils.areAnimationsEnabled(context)) {
+            Bundle options = ActivityOptions.makeCustomAnimation(
+                    context,
+                    R.anim.walkthrough_enter,
+                    R.anim.walkthrough_hold
+            ).toBundle();
+            context.startActivity(intent, options);
+        } else {
+            context.startActivity(intent);
+        }
+    }
+
+    /**
      * Opens Legal &amp; Policies directly to the specified policy document.
      */
     public static void startWithPolicy(
@@ -123,12 +141,6 @@ public class LegalPoliciesActivity extends AppCompatActivity {
                 getLayoutInflater(),
                 binding.legalContentViewport,
                 false
-        );
-        LegalBackBar.bind(
-                overviewBinding.includeLegalBackBar,
-                R.string.action_back_to_home,
-                R.string.cd_legal_back,
-                this::closeToHome
         );
         headingLayoutListener = GradientTextHelper.applyHighlightGradient(
                 overviewBinding.tvLegalHeading,

@@ -111,6 +111,7 @@ public class ApplicationFormActivity extends AppCompatActivity
         setupBackNavigation();
 
         stepperController.setStep(currentStep, false);
+        updateStepIndicatorUi(currentStep);
         updateBottomNavigationUi(currentStep, false);
     }
 
@@ -277,6 +278,7 @@ public class ApplicationFormActivity extends AppCompatActivity
 
         currentStep = targetStep;
         stepperController.setStep(currentStep, true);
+        updateStepIndicatorUi(currentStep);
         updateBottomNavigationUi(currentStep, true);
 
         FragmentManager fm = getSupportFragmentManager();
@@ -285,6 +287,7 @@ public class ApplicationFormActivity extends AppCompatActivity
                 .commitNow();
 
         if (incoming instanceof BaseApplicationStepFragment) {
+            ((BaseApplicationStepFragment) incoming).resetScrollToTop();
             ((BaseApplicationStepFragment) incoming).setImeBottomPadding(currentImeOverlapPadding);
         }
 
@@ -372,6 +375,34 @@ public class ApplicationFormActivity extends AppCompatActivity
             tag = TAG_STEP_5;
         }
         return getSupportFragmentManager().findFragmentByTag(tag);
+    }
+
+    private void updateStepIndicatorUi(int step) {
+        if (binding == null) {
+            return;
+        }
+        int stepNameRes;
+        switch (step) {
+            case STEP_2:
+                stepNameRes = R.string.app_step_2_name;
+                break;
+            case STEP_3:
+                stepNameRes = R.string.app_step_3_name;
+                break;
+            case STEP_4:
+                stepNameRes = R.string.app_step_4_name;
+                break;
+            case STEP_5:
+                stepNameRes = R.string.app_step_5_name;
+                break;
+            case STEP_1:
+            default:
+                stepNameRes = R.string.app_step_1_name;
+                break;
+        }
+        String stepName = getString(stepNameRes);
+        String text = getString(R.string.app_step_indicator_fmt, step, stepName);
+        binding.includeApplicationHeader.tvApplicationStepIndicator.setText(text);
     }
 
     private void updateBottomNavigationUi(int step, boolean animatePrimaryState) {

@@ -88,16 +88,6 @@ public class PolicyDetailScreen extends FrameLayout {
                 true
         );
         baseDetailScrollPaddingBottom = binding.nsvPolicyDetail.getPaddingBottom();
-        LegalBackBar.bind(
-                binding.includePolicyBackBar,
-                R.string.action_back_to_legal,
-                R.string.cd_policy_back,
-                () -> {
-                    if (onBackClicked != null) {
-                        onBackClicked.run();
-                    }
-                }
-        );
     }
 
     public void setOnBackClicked(@Nullable Runnable onBackClicked) {

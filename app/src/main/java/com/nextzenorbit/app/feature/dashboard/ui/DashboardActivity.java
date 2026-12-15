@@ -50,7 +50,12 @@ import java.util.List;
 /**
  * Main candidate dashboard Activity hosting the left-side navigation drawer,
  * fixed top header, scrollable {@link DashboardFragment}, {@link ProfileFragment},
- * {@link CoverLetterFragment}, and fixed three-item bottom navigation.
+ * {@link CoverLetterFragment}, {@link GeneratedCoverLetterFragment},
+ * {@link JobAnalyzerFragment}, {@link JobAnalysisResultsFragment},
+ * {@link SettingsFragment}, {@link SubscriptionFragment}, {@link MessagesFragment},
+ * {@link JobSearchFragment}, {@link JobSearchResultsFragment}, {@link AutoApplyQueueFragment},
+ * {@link ApplicationsFragment}, {@link OfferCompareFragment}, {@link MyResumesFragment},
+ * and fixed three-item bottom navigation.
  */
 public class DashboardActivity extends AppCompatActivity
         implements DashboardFragment.OnDashboardActionListener,
@@ -61,6 +66,18 @@ public class DashboardActivity extends AppCompatActivity
     private static final String TAG_DASHBOARD_FRAGMENT = "dashboard_content_fragment";
     private static final String TAG_PROFILE_FRAGMENT = "profile_content_fragment";
     private static final String TAG_COVER_LETTER_FRAGMENT = "cover_letter_content_fragment";
+    private static final String TAG_GENERATED_COVER_LETTER_FRAGMENT = "generated_cover_letter_content_fragment";
+    private static final String TAG_JOB_ANALYZER_FRAGMENT = "job_analyzer_content_fragment";
+    private static final String TAG_JOB_ANALYSIS_RESULTS_FRAGMENT = "job_analysis_results_content_fragment";
+    private static final String TAG_SETTINGS_FRAGMENT = "settings_content_fragment";
+    private static final String TAG_SUBSCRIPTION_FRAGMENT = "subscription_content_fragment";
+    private static final String TAG_MESSAGES_FRAGMENT = "messages_content_fragment";
+    private static final String TAG_JOB_SEARCH_FRAGMENT = "job_search_content_fragment";
+    private static final String TAG_JOB_SEARCH_RESULTS_FRAGMENT = "job_search_results_content_fragment";
+    private static final String TAG_AUTO_APPLY_QUEUE_FRAGMENT = "auto_apply_queue_content_fragment";
+    private static final String TAG_APPLICATIONS_FRAGMENT = "applications_content_fragment";
+    private static final String TAG_OFFER_COMPARE_FRAGMENT = "offer_compare_content_fragment";
+    private static final String TAG_MY_RESUMES_FRAGMENT = "my_resumes_content_fragment";
 
     private static final int TAB_DASHBOARD = 0;
     private static final int TAB_INBOX = 1;
@@ -82,6 +99,10 @@ public class DashboardActivity extends AppCompatActivity
     private static final int ITEM_CAREERS = 10;
     private static final int ITEM_SUBSCRIPTION = 11;
     private static final int ITEM_SETTINGS = 12;
+    private static final int ITEM_GENERATED_COVER_LETTER = 13;
+    private static final int ITEM_JOB_ANALYSIS_RESULTS = 14;
+    private static final int ITEM_JOB_SEARCH_RESULTS = 15;
+    private static final int ITEM_AUTO_APPLY_QUEUE = 16;
 
     private enum ScreenMode {
         DASHBOARD,
@@ -222,10 +243,12 @@ public class DashboardActivity extends AppCompatActivity
         UiUtils.attachPressScaleFeedback(menuButton, PRESS_SCALE);
         menuButton.setOnClickListener(v -> binding.drawerLayout.openDrawer(GravityCompat.START));
 
-        View notificationButton = binding.includeDashboardHeader.btnDashboardNotifications;
-        UiUtils.attachPressScaleFeedback(notificationButton, PRESS_SCALE);
-        notificationButton.setOnClickListener(
-                v -> showPlaceholderMessage(getString(R.string.msg_dashboard_notifications_placeholder))
+        View messageButton = binding.includeDashboardHeader.btnDashboardNotifications;
+        binding.includeDashboardHeader.ivDashboardNotifications.setImageResource(R.drawable.ic_chat_bubble_outline);
+        binding.includeDashboardHeader.viewNotificationDot.setVisibility(View.GONE);
+        UiUtils.attachPressScaleFeedback(messageButton, PRESS_SCALE);
+        messageButton.setOnClickListener(
+                v -> displayScreen(selectedBottomTab, ITEM_MESSAGES, false)
         );
     }
 
@@ -312,10 +335,24 @@ public class DashboardActivity extends AppCompatActivity
     }
 
     private void onDrawerMenuItemClicked(@NonNull DashboardDrawerItem item) {
-        if (item.getId() == ITEM_COVER_LETTER) {
+        if (item.getId() == ITEM_MY_RESUMES) {
+            displayScreen(selectedBottomTab, ITEM_MY_RESUMES, false);
+        } else if (item.getId() == ITEM_COVER_LETTER) {
             displayScreen(selectedBottomTab, ITEM_COVER_LETTER, false);
+        } else if (item.getId() == ITEM_JOB_ANALYZER) {
+            displayScreen(selectedBottomTab, ITEM_JOB_ANALYZER, false);
+        } else if (item.getId() == ITEM_JOB_SEARCH) {
+            displayScreen(selectedBottomTab, ITEM_JOB_SEARCH, false);
+        } else if (item.getId() == ITEM_APPLICATIONS) {
+            displayScreen(selectedBottomTab, ITEM_APPLICATIONS, false);
+        } else if (item.getId() == ITEM_OFFER_COMPARE) {
+            displayScreen(selectedBottomTab, ITEM_OFFER_COMPARE, false);
+        } else if (item.getId() == ITEM_SETTINGS) {
+            displayScreen(selectedBottomTab, ITEM_SETTINGS, false);
+        } else if (item.getId() == ITEM_SUBSCRIPTION) {
+            displayScreen(selectedBottomTab, ITEM_SUBSCRIPTION, false);
         } else {
-            if (isCoverLetterActive()) {
+            if (isMenuDestinationActive()) {
                 displayScreen(selectedBottomTab, item.getId(), false);
             } else {
                 selectedDrawerItemId = item.getId();
@@ -386,6 +423,18 @@ public class DashboardActivity extends AppCompatActivity
         DashboardFragment dashFrag = (DashboardFragment) fm.findFragmentByTag(TAG_DASHBOARD_FRAGMENT);
         ProfileFragment profFrag = (ProfileFragment) fm.findFragmentByTag(TAG_PROFILE_FRAGMENT);
         CoverLetterFragment coverFrag = (CoverLetterFragment) fm.findFragmentByTag(TAG_COVER_LETTER_FRAGMENT);
+        GeneratedCoverLetterFragment genCoverFrag = (GeneratedCoverLetterFragment) fm.findFragmentByTag(TAG_GENERATED_COVER_LETTER_FRAGMENT);
+        JobAnalyzerFragment jobAnalyzerFrag = (JobAnalyzerFragment) fm.findFragmentByTag(TAG_JOB_ANALYZER_FRAGMENT);
+        JobAnalysisResultsFragment jobResultsFrag = (JobAnalysisResultsFragment) fm.findFragmentByTag(TAG_JOB_ANALYSIS_RESULTS_FRAGMENT);
+        SettingsFragment settingsFrag = (SettingsFragment) fm.findFragmentByTag(TAG_SETTINGS_FRAGMENT);
+        SubscriptionFragment subFrag = (SubscriptionFragment) fm.findFragmentByTag(TAG_SUBSCRIPTION_FRAGMENT);
+        MessagesFragment messagesFrag = (MessagesFragment) fm.findFragmentByTag(TAG_MESSAGES_FRAGMENT);
+        JobSearchFragment jobSearchFrag = (JobSearchFragment) fm.findFragmentByTag(TAG_JOB_SEARCH_FRAGMENT);
+        JobSearchResultsFragment searchResultsFrag = (JobSearchResultsFragment) fm.findFragmentByTag(TAG_JOB_SEARCH_RESULTS_FRAGMENT);
+        AutoApplyQueueFragment queueFrag = (AutoApplyQueueFragment) fm.findFragmentByTag(TAG_AUTO_APPLY_QUEUE_FRAGMENT);
+        ApplicationsFragment applicationsFrag = (ApplicationsFragment) fm.findFragmentByTag(TAG_APPLICATIONS_FRAGMENT);
+        OfferCompareFragment offerCompareFrag = (OfferCompareFragment) fm.findFragmentByTag(TAG_OFFER_COMPARE_FRAGMENT);
+        MyResumesFragment myResumesFrag = (MyResumesFragment) fm.findFragmentByTag(TAG_MY_RESUMES_FRAGMENT);
 
         FragmentTransaction ft = fm.beginTransaction();
         if (dashFrag == null) {
@@ -400,7 +449,71 @@ public class DashboardActivity extends AppCompatActivity
             coverFrag = new CoverLetterFragment();
             ft.add(R.id.dashboard_fragment_container, coverFrag, TAG_COVER_LETTER_FRAGMENT);
         }
+        if (genCoverFrag == null) {
+            genCoverFrag = new GeneratedCoverLetterFragment();
+            ft.add(R.id.dashboard_fragment_container, genCoverFrag, TAG_GENERATED_COVER_LETTER_FRAGMENT);
+        }
+        if (jobAnalyzerFrag == null) {
+            jobAnalyzerFrag = new JobAnalyzerFragment();
+            ft.add(R.id.dashboard_fragment_container, jobAnalyzerFrag, TAG_JOB_ANALYZER_FRAGMENT);
+        }
+        if (jobResultsFrag == null) {
+            jobResultsFrag = new JobAnalysisResultsFragment();
+            ft.add(R.id.dashboard_fragment_container, jobResultsFrag, TAG_JOB_ANALYSIS_RESULTS_FRAGMENT);
+        }
+        if (settingsFrag == null) {
+            settingsFrag = new SettingsFragment();
+            ft.add(R.id.dashboard_fragment_container, settingsFrag, TAG_SETTINGS_FRAGMENT);
+        }
+        if (subFrag == null) {
+            subFrag = new SubscriptionFragment();
+            ft.add(R.id.dashboard_fragment_container, subFrag, TAG_SUBSCRIPTION_FRAGMENT);
+        }
+        if (messagesFrag == null) {
+            messagesFrag = new MessagesFragment();
+            ft.add(R.id.dashboard_fragment_container, messagesFrag, TAG_MESSAGES_FRAGMENT);
+        }
+        if (jobSearchFrag == null) {
+            jobSearchFrag = new JobSearchFragment();
+            ft.add(R.id.dashboard_fragment_container, jobSearchFrag, TAG_JOB_SEARCH_FRAGMENT);
+        }
+        if (searchResultsFrag == null) {
+            searchResultsFrag = new JobSearchResultsFragment();
+            ft.add(R.id.dashboard_fragment_container, searchResultsFrag, TAG_JOB_SEARCH_RESULTS_FRAGMENT);
+        }
+        if (queueFrag == null) {
+            queueFrag = new AutoApplyQueueFragment();
+            ft.add(R.id.dashboard_fragment_container, queueFrag, TAG_AUTO_APPLY_QUEUE_FRAGMENT);
+        }
+        if (applicationsFrag == null) {
+            applicationsFrag = new ApplicationsFragment();
+            ft.add(R.id.dashboard_fragment_container, applicationsFrag, TAG_APPLICATIONS_FRAGMENT);
+        }
+        if (offerCompareFrag == null) {
+            offerCompareFrag = new OfferCompareFragment();
+            ft.add(R.id.dashboard_fragment_container, offerCompareFrag, TAG_OFFER_COMPARE_FRAGMENT);
+        }
+        if (myResumesFrag == null) {
+            myResumesFrag = new MyResumesFragment();
+            ft.add(R.id.dashboard_fragment_container, myResumesFrag, TAG_MY_RESUMES_FRAGMENT);
+        }
         ft.commitNow();
+    }
+
+    public void openGeneratedCoverLetterScreen() {
+        displayScreen(selectedBottomTab, ITEM_GENERATED_COVER_LETTER, false);
+    }
+
+    public void openJobAnalysisResultsScreen() {
+        displayScreen(selectedBottomTab, ITEM_JOB_ANALYSIS_RESULTS, false);
+    }
+
+    public void openJobSearchResultsScreen() {
+        displayScreen(selectedBottomTab, ITEM_JOB_SEARCH_RESULTS, false);
+    }
+
+    public void openAutoApplyQueueScreen() {
+        displayScreen(selectedBottomTab, ITEM_AUTO_APPLY_QUEUE, false);
     }
 
     private void selectBottomTab(int targetTab) {
@@ -408,7 +521,7 @@ public class DashboardActivity extends AppCompatActivity
             return;
         }
 
-        if (targetTab == selectedBottomTab && !isCoverLetterActive()) {
+        if (targetTab == selectedBottomTab && !isMenuDestinationActive()) {
             if (targetTab == TAB_DASHBOARD) {
                 DashboardFragment fragment = findDashboardFragment();
                 if (fragment != null) {
@@ -460,9 +573,45 @@ public class DashboardActivity extends AppCompatActivity
         DashboardFragment dashFrag = findDashboardFragment();
         ProfileFragment profFrag = findProfileFragment();
         CoverLetterFragment coverFrag = findCoverLetterFragment();
+        GeneratedCoverLetterFragment genCoverFrag = findGeneratedCoverLetterFragment();
+        JobAnalyzerFragment jobAnalyzerFrag = findJobAnalyzerFragment();
+        JobAnalysisResultsFragment jobResultsFrag = findJobAnalysisResultsFragment();
+        SettingsFragment settingsFrag = findSettingsFragment();
+        SubscriptionFragment subFrag = findSubscriptionFragment();
+        MessagesFragment messagesFrag = findMessagesFragment();
+        JobSearchFragment jobSearchFrag = findJobSearchFragment();
+        JobSearchResultsFragment searchResultsFrag = findJobSearchResultsFragment();
+        AutoApplyQueueFragment queueFrag = findAutoApplyQueueFragment();
+        ApplicationsFragment applicationsFrag = findApplicationsFragment();
+        OfferCompareFragment offerCompareFrag = findOfferCompareFragment();
+        MyResumesFragment myResumesFrag = findMyResumesFragment();
 
         Fragment activeFrag;
-        if (drawerItemId == ITEM_COVER_LETTER) {
+        if (drawerItemId == ITEM_MY_RESUMES) {
+            activeFrag = myResumesFrag;
+        } else if (drawerItemId == ITEM_OFFER_COMPARE) {
+            activeFrag = offerCompareFrag;
+        } else if (drawerItemId == ITEM_APPLICATIONS) {
+            activeFrag = applicationsFrag;
+        } else if (drawerItemId == ITEM_AUTO_APPLY_QUEUE) {
+            activeFrag = queueFrag;
+        } else if (drawerItemId == ITEM_JOB_SEARCH_RESULTS) {
+            activeFrag = searchResultsFrag;
+        } else if (drawerItemId == ITEM_JOB_SEARCH) {
+            activeFrag = jobSearchFrag;
+        } else if (drawerItemId == ITEM_MESSAGES) {
+            activeFrag = messagesFrag;
+        } else if (drawerItemId == ITEM_SUBSCRIPTION) {
+            activeFrag = subFrag;
+        } else if (drawerItemId == ITEM_SETTINGS) {
+            activeFrag = settingsFrag;
+        } else if (drawerItemId == ITEM_JOB_ANALYSIS_RESULTS) {
+            activeFrag = jobResultsFrag;
+        } else if (drawerItemId == ITEM_JOB_ANALYZER) {
+            activeFrag = jobAnalyzerFrag;
+        } else if (drawerItemId == ITEM_GENERATED_COVER_LETTER) {
+            activeFrag = genCoverFrag;
+        } else if (drawerItemId == ITEM_COVER_LETTER) {
             activeFrag = coverFrag;
         } else if (targetTab == TAB_PROFILE) {
             activeFrag = profFrag;
@@ -495,6 +644,90 @@ public class DashboardActivity extends AppCompatActivity
             if (coverFrag.getView() != null) {
                 coverFrag.getView().setAlpha(1.0f);
                 coverFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (genCoverFrag != null && genCoverFrag != activeFrag) {
+            ft.hide(genCoverFrag);
+            if (genCoverFrag.getView() != null) {
+                genCoverFrag.getView().setAlpha(1.0f);
+                genCoverFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (jobAnalyzerFrag != null && jobAnalyzerFrag != activeFrag) {
+            ft.hide(jobAnalyzerFrag);
+            if (jobAnalyzerFrag.getView() != null) {
+                jobAnalyzerFrag.getView().setAlpha(1.0f);
+                jobAnalyzerFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (jobResultsFrag != null && jobResultsFrag != activeFrag) {
+            ft.hide(jobResultsFrag);
+            if (jobResultsFrag.getView() != null) {
+                jobResultsFrag.getView().setAlpha(1.0f);
+                jobResultsFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (settingsFrag != null && settingsFrag != activeFrag) {
+            ft.hide(settingsFrag);
+            if (settingsFrag.getView() != null) {
+                settingsFrag.getView().setAlpha(1.0f);
+                settingsFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (subFrag != null && subFrag != activeFrag) {
+            ft.hide(subFrag);
+            if (subFrag.getView() != null) {
+                subFrag.getView().setAlpha(1.0f);
+                subFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (messagesFrag != null && messagesFrag != activeFrag) {
+            ft.hide(messagesFrag);
+            if (messagesFrag.getView() != null) {
+                messagesFrag.getView().setAlpha(1.0f);
+                messagesFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (jobSearchFrag != null && jobSearchFrag != activeFrag) {
+            ft.hide(jobSearchFrag);
+            if (jobSearchFrag.getView() != null) {
+                jobSearchFrag.getView().setAlpha(1.0f);
+                jobSearchFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (searchResultsFrag != null && searchResultsFrag != activeFrag) {
+            ft.hide(searchResultsFrag);
+            if (searchResultsFrag.getView() != null) {
+                searchResultsFrag.getView().setAlpha(1.0f);
+                searchResultsFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (queueFrag != null && queueFrag != activeFrag) {
+            ft.hide(queueFrag);
+            if (queueFrag.getView() != null) {
+                queueFrag.getView().setAlpha(1.0f);
+                queueFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (applicationsFrag != null && applicationsFrag != activeFrag) {
+            ft.hide(applicationsFrag);
+            if (applicationsFrag.getView() != null) {
+                applicationsFrag.getView().setAlpha(1.0f);
+                applicationsFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (offerCompareFrag != null && offerCompareFrag != activeFrag) {
+            ft.hide(offerCompareFrag);
+            if (offerCompareFrag.getView() != null) {
+                offerCompareFrag.getView().setAlpha(1.0f);
+                offerCompareFrag.getView().setTranslationY(0f);
+            }
+        }
+        if (myResumesFrag != null && myResumesFrag != activeFrag) {
+            ft.hide(myResumesFrag);
+            if (myResumesFrag.getView() != null) {
+                myResumesFrag.getView().setAlpha(1.0f);
+                myResumesFrag.getView().setTranslationY(0f);
             }
         }
 
@@ -755,6 +988,10 @@ public class DashboardActivity extends AppCompatActivity
         return Color.argb((int) a, (int) r, (int) g, (int) b);
     }
 
+    private boolean isMenuDestinationActive() {
+        return selectedDrawerItemId != NO_DRAWER_SELECTION;
+    }
+
     private boolean isCoverLetterActive() {
         return selectedDrawerItemId == ITEM_COVER_LETTER;
     }
@@ -816,6 +1053,12 @@ public class DashboardActivity extends AppCompatActivity
             public void handleOnBackPressed() {
                 if (binding != null && binding.drawerLayout.isDrawerOpen(GravityCompat.START)) {
                     binding.drawerLayout.closeDrawer(GravityCompat.START);
+                } else if (selectedDrawerItemId == ITEM_JOB_SEARCH_RESULTS || selectedDrawerItemId == ITEM_AUTO_APPLY_QUEUE) {
+                    displayScreen(selectedBottomTab, ITEM_JOB_SEARCH, false);
+                } else if (selectedDrawerItemId == ITEM_GENERATED_COVER_LETTER) {
+                    displayScreen(selectedBottomTab, ITEM_COVER_LETTER, false);
+                } else if (selectedDrawerItemId == ITEM_JOB_ANALYSIS_RESULTS) {
+                    displayScreen(selectedBottomTab, ITEM_JOB_ANALYZER, false);
                 } else if (selectedBottomTab != TAB_DASHBOARD || selectedDrawerItemId != NO_DRAWER_SELECTION) {
                     displayScreen(TAB_DASHBOARD, NO_DRAWER_SELECTION, true);
                 } else {
@@ -846,6 +1089,78 @@ public class DashboardActivity extends AppCompatActivity
                 .findFragmentByTag(TAG_COVER_LETTER_FRAGMENT);
     }
 
+    @Nullable
+    private GeneratedCoverLetterFragment findGeneratedCoverLetterFragment() {
+        return (GeneratedCoverLetterFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_GENERATED_COVER_LETTER_FRAGMENT);
+    }
+
+    @Nullable
+    private JobAnalyzerFragment findJobAnalyzerFragment() {
+        return (JobAnalyzerFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_JOB_ANALYZER_FRAGMENT);
+    }
+
+    @Nullable
+    private JobAnalysisResultsFragment findJobAnalysisResultsFragment() {
+        return (JobAnalysisResultsFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_JOB_ANALYSIS_RESULTS_FRAGMENT);
+    }
+
+    @Nullable
+    private SettingsFragment findSettingsFragment() {
+        return (SettingsFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_SETTINGS_FRAGMENT);
+    }
+
+    @Nullable
+    private SubscriptionFragment findSubscriptionFragment() {
+        return (SubscriptionFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_SUBSCRIPTION_FRAGMENT);
+    }
+
+    @Nullable
+    private MessagesFragment findMessagesFragment() {
+        return (MessagesFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_MESSAGES_FRAGMENT);
+    }
+
+    @Nullable
+    private JobSearchFragment findJobSearchFragment() {
+        return (JobSearchFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_JOB_SEARCH_FRAGMENT);
+    }
+
+    @Nullable
+    private JobSearchResultsFragment findJobSearchResultsFragment() {
+        return (JobSearchResultsFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_JOB_SEARCH_RESULTS_FRAGMENT);
+    }
+
+    @Nullable
+    private AutoApplyQueueFragment findAutoApplyQueueFragment() {
+        return (AutoApplyQueueFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_AUTO_APPLY_QUEUE_FRAGMENT);
+    }
+
+    @Nullable
+    private ApplicationsFragment findApplicationsFragment() {
+        return (ApplicationsFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_APPLICATIONS_FRAGMENT);
+    }
+
+    @Nullable
+    private OfferCompareFragment findOfferCompareFragment() {
+        return (OfferCompareFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_OFFER_COMPARE_FRAGMENT);
+    }
+
+    @Nullable
+    private MyResumesFragment findMyResumesFragment() {
+        return (MyResumesFragment) getSupportFragmentManager()
+                .findFragmentByTag(TAG_MY_RESUMES_FRAGMENT);
+    }
+
     @Override
     public void onDashboardPlaceholderAction(@NonNull String featureTitle) {
         showPlaceholderMessage(
@@ -855,7 +1170,22 @@ public class DashboardActivity extends AppCompatActivity
 
     @Override
     public void onUploadResumePlaceholderClicked() {
-        showPlaceholderMessage(getString(R.string.msg_dashboard_upload_placeholder));
+        displayScreen(selectedBottomTab, ITEM_MY_RESUMES, false);
+    }
+
+    @Override
+    public void onViewResumeClicked() {
+        displayScreen(selectedBottomTab, ITEM_MY_RESUMES, false);
+    }
+
+    @Override
+    public void onAnalyseJobClicked() {
+        displayScreen(selectedBottomTab, ITEM_JOB_ANALYZER, false);
+    }
+
+    @Override
+    public void onTrackApplicationClicked() {
+        displayScreen(selectedBottomTab, ITEM_APPLICATIONS, false);
     }
 
     @Override
@@ -893,11 +1223,7 @@ public class DashboardActivity extends AppCompatActivity
                 new DashboardDrawerItem(ITEM_JOB_ANALYZER, R.string.nav_drawer_job_analyzer, R.drawable.ic_nav_job_analyzer, BadgeType.AI),
                 new DashboardDrawerItem(ITEM_JOB_SEARCH, R.string.nav_drawer_job_search, R.drawable.ic_nav_job_search, BadgeType.NEW),
                 new DashboardDrawerItem(ITEM_APPLICATIONS, R.string.nav_drawer_applications, R.drawable.ic_nav_applications, BadgeType.NONE),
-                new DashboardDrawerItem(ITEM_MESSAGES, R.string.nav_drawer_messages, R.drawable.ic_nav_messages, BadgeType.NONE),
-                new DashboardDrawerItem(ITEM_LINKEDIN, R.string.nav_drawer_linkedin, R.drawable.ic_nav_linkedin, BadgeType.AI),
-                new DashboardDrawerItem(ITEM_OFFER_COMPARE, R.string.nav_drawer_offer_compare, R.drawable.ic_nav_offer_compare, BadgeType.NONE),
-                new DashboardDrawerItem(ITEM_MOCK_INTERVIEW, R.string.nav_drawer_mock_interview, R.drawable.ic_nav_mock_interview, BadgeType.AI),
-                new DashboardDrawerItem(ITEM_CAREERS, R.string.nav_drawer_careers, R.drawable.ic_nav_careers, BadgeType.NONE)
+                new DashboardDrawerItem(ITEM_OFFER_COMPARE, R.string.nav_drawer_offer_compare, R.drawable.ic_nav_offer_compare, BadgeType.NONE)
         );
     }
 

@@ -1,47 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/nsv_step_4"
+    android:id="@+id/ll_voluntary_id_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:clipToPadding="false"
-    android:fillViewport="true"
-    android:overScrollMode="ifContentScrolls"
-    android:scrollbars="none">
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_horizontal_padding"
+    android:paddingTop="@dimen/spacing_xs"
+    android:paddingEnd="@dimen/screen_horizontal_padding"
+    android:paddingBottom="@dimen/spacing_xs">
 
-    <androidx.constraintlayout.widget.ConstraintLayout
+    <!-- Stationary Form Container (Outer Box) -->
+    <LinearLayout
+        android:id="@+id/card_voluntary_identification"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingStart="@dimen/screen_horizontal_padding"
-        android:paddingTop="@dimen/spacing_md"
-        android:paddingEnd="@dimen/screen_horizontal_padding"
-        android:paddingBottom="@dimen/spacing_xl">
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_application_form_card"
+        android:clipToOutline="true"
+        android:orientation="vertical"
+        android:padding="@dimen/app_form_card_padding">
 
-        <LinearLayout
-            android:id="@+id/ll_step_4_content"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintWidth_max="@dimen/app_form_max_width">
-
-            <TextView
-                android:id="@+id/tv_step_4_title"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/app_step_4_title"
-                android:textAppearance="@style/TextAppearance.NextZenOrbit.ApplicationStepHeading" />
+        <!-- Scrollable Internal Form Content Area -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/nsv_step_4"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="ifContentScrolls"
+            android:scrollbars="vertical">
 
             <LinearLayout
-                android:id="@+id/card_voluntary_identification"
+                android:id="@+id/ll_step_4_content"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/spacing_md"
-                android:background="@drawable/bg_application_form_card"
                 android:orientation="vertical"
-                android:padding="@dimen/app_form_card_padding">
+                android:paddingBottom="4dp">
 
                 <!-- Voluntary self-identification heading -->
                 <LinearLayout
@@ -143,8 +138,8 @@
 
             </LinearLayout>
 
-        </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
 
-    </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
 
-</androidx.core.widget.NestedScrollView>
+</LinearLayout>

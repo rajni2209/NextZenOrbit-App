@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_applications_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical">
+
+    <!-- Scrollable Content Container -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nsv_applications_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/ll_applications_scroll_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="18dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="18dp"
+            android:paddingBottom="36dp">
+
+            <!-- 1. Page Introduction (Scrolls with page) -->
+            <LinearLayout
+                android:id="@+id/ll_applications_intro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="3.5dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_stepper_line_active" />
+
+                    <TextView
+                        android:id="@+id/tv_applications_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_tracker_title"
+                        android:textAppearance="@style/TextAppearance.NextZenOrbit.DashboardGreeting"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_applications_subtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/app_tracker_subtitle"
+                    android:textAppearance="@style/TextAppearance.NextZenOrbit.DashboardDescription"
+                    android:textColor="@color/home_text_secondary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- 2. Application Statistics -->
+            <include
+                android:id="@+id/include_application_statistics"
+                layout="@layout/component_application_statistics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- 3. Search and Status Filter -->
+            <include
+                android:id="@+id/include_application_filters"
+                layout="@layout/component_application_filters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" />
+
+            <!-- 4. Applications Section Heading + Add Button -->
+            <RelativeLayout
+                android:id="@+id/rl_apps_heading_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp">
+
+                <TextView
+                    android:id="@+id/tv_apps_count_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:text="Applications (1)"
+                    android:textColor="@color/home_text_primary"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <!-- + Add Application Button -->
+                <FrameLayout
+                    android:id="@+id/btn_add_application"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="@drawable/bg_primary_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:layout_marginEnd="6dp"
+                            android:contentDescription="@null"
+                            android:importantForAccessibility="no"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_plus"
+                            app:tint="@color/white" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Add Application"
+                            android:textColor="@color/white"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </FrameLayout>
+            </RelativeLayout>
+
+            <!-- 5. Horizontal Status Tabs -->
+            <HorizontalScrollView
+                android:id="@+id/hsv_status_tabs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/ll_status_tabs_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Tab 1: Applied -->
+                    <LinearLayout
+                        android:id="@+id/tab_applied"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="20dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_tab_applied"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingBottom="6dp"
+                            android:text="Applied (1)"
+                            android:textColor="@color/brand_secondary"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <View
+                            android:id="@+id/indicator_tab_applied"
+                            android:layout_width="match_parent"
+                            android:layout_height="2.5dp"
+                            android:background="@color/brand_secondary" />
+                    </LinearLayout>
+
+                    <!-- Tab 2: Screening -->
+                    <LinearLayout
+                        android:id="@+id/tab_screening"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="20dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_tab_screening"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingBottom="6dp"
+                            android:text="Screening (0)"
+                            android:textColor="@color/home_text_secondary"
+                            android:textSize="14sp" />
+
+                        <View
+                            android:id="@+id/indicator_tab_screening"
+                            android:layout_width="match_parent"
+                            android:layout_height="2.5dp"
+                            android:background="@android:color/transparent" />
+                    </LinearLayout>
+
+                    <!-- Tab 3: Interview -->
+                    <LinearLayout
+                        android:id="@+id/tab_interview"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="20dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_tab_interview"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingBottom="6dp"
+                            android:text="Interview (0)"
+                            android:textColor="@color/home_text_secondary"
+                            android:textSize="14sp" />
+
+                        <View
+                            android:id="@+id/indicator_tab_interview"
+                            android:layout_width="match_parent"
+                            android:layout_height="2.5dp"
+                            android:background="@android:color/transparent" />
+                    </LinearLayout>
+
+                    <!-- Tab 4: Offer -->
+                    <LinearLayout
+                        android:id="@+id/tab_offer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_tab_offer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingBottom="6dp"
+                            android:text="Offer (0)"
+                            android:textColor="@color/home_text_secondary"
+                            android:textSize="14sp" />
+
+                        <View
+                            android:id="@+id/indicator_tab_offer"
+                            android:layout_width="match_parent"
+                            android:layout_height="2.5dp"
+                            android:background="@android:color/transparent" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/home_border_subtle" />
+
+            <!-- 6. Application Rows RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_applications_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never" />
+
+            <!-- 7. Empty State View -->
+            <include
+                android:id="@+id/include_application_empty_state"
+                layout="@layout/component_application_empty_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

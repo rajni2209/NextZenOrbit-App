@@ -33,6 +33,16 @@ public abstract class BaseApplicationStepFragment extends Fragment {
     }
 
     /**
+     * Resets the step's internal scroll position to the top.
+     */
+    public final void resetScrollToTop() {
+        NestedScrollView scrollView = getStepScrollView();
+        if (scrollView != null) {
+            scrollView.scrollTo(0, 0);
+        }
+    }
+
+    /**
      * Adjusts bottom padding on the step's scroll container when the IME is visible.
      */
     public final void setImeBottomPadding(int extraBottomPaddingPx) {

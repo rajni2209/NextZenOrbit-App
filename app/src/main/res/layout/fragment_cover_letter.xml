@@ -19,63 +19,79 @@
         android:paddingEnd="18dp"
         android:paddingBottom="8dp">
 
-        <TextView
-            android:id="@+id/tv_cover_letter_title"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/cover_letter_title"
-            android:textAppearance="@style/TextAppearance.NextZenOrbit.DashboardGreeting"
-            android:textSize="28sp"
-            android:textStyle="bold" />
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="3.5dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_stepper_line_active" />
+
+            <TextView
+                android:id="@+id/tv_cover_letter_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cover_letter_title"
+                android:textAppearance="@style/TextAppearance.NextZenOrbit.DashboardGreeting"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/tv_cover_letter_description"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="4dp"
             android:text="@string/cover_letter_description"
             android:textAppearance="@style/TextAppearance.NextZenOrbit.DashboardDescription"
             android:textColor="@color/home_text_secondary"
-            android:textSize="14.5sp" />
+            android:textSize="14sp" />
     </LinearLayout>
 
-    <!-- Scrollable Content (Form Card + Generated Response) -->
-    <androidx.core.widget.NestedScrollView
-        android:id="@+id/nsv_cover_letter_content"
+    <!-- Fixed Outer Form Card Container (Stationary Box) -->
+    <LinearLayout
+        android:id="@+id/ll_cover_letter_form_card"
         android:layout_width="match_parent"
         android:layout_height="0dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="16dp"
         android:layout_weight="1"
-        android:background="@android:color/transparent"
-        android:clipToPadding="false"
-        android:fillViewport="true"
-        android:overScrollMode="ifContentScrolls"
-        android:scrollbars="none">
+        android:background="@drawable/bg_application_form_card"
+        android:clipToOutline="true"
+        android:orientation="vertical"
+        android:padding="18dp">
 
-        <LinearLayout
-            android:id="@+id/ll_cover_letter_content"
+        <!-- Internally Scrollable Content Container -->
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/nsv_cover_letter_content"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:paddingStart="18dp"
-            android:paddingTop="4dp"
-            android:paddingEnd="18dp"
-            android:paddingBottom="32dp">
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="ifContentScrolls"
+            android:scrollbars="none">
 
-            <!-- Form Card Container -->
             <LinearLayout
-                android:id="@+id/ll_cover_letter_form_card"
+                android:id="@+id/ll_cover_letter_content"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_application_form_card"
                 android:orientation="vertical"
-                android:padding="18dp">
+                android:paddingTop="2dp"
+                android:paddingBottom="12dp">
 
-                <!-- Section Heading Row -->
+                <!-- Section Heading Row (Scrolls with form fields) -->
                 <LinearLayout
                     android:id="@+id/ll_form_header_row"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
 
@@ -105,7 +121,6 @@
                     android:id="@+id/ll_field_select_resume"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="18dp"
                     android:orientation="vertical">
 
                     <LinearLayout
@@ -434,43 +449,43 @@
                     android:textColor="@color/home_text_secondary"
                     android:textSize="12sp" />
 
-            </LinearLayout>
-
-            <!-- Generated Cover Letter Result Container (Hidden by default) -->
-            <LinearLayout
-                android:id="@+id/ll_generated_result_container"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:background="@drawable/bg_application_form_card"
-                android:orientation="vertical"
-                android:padding="20dp"
-                android:visibility="gone"
-                tools:visibility="visible">
-
-                <TextView
-                    android:id="@+id/tv_generated_title"
+                <!-- Generated Cover Letter Result Container (Hidden by default) -->
+                <LinearLayout
+                    android:id="@+id/ll_generated_result_container"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/cover_letter_generated_title"
-                    android:textColor="@color/brand_secondary"
-                    android:textSize="19sp"
-                    android:textStyle="bold" />
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_application_form_card"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:visibility="gone"
+                    tools:visibility="visible">
 
-                <TextView
-                    android:id="@+id/tv_generated_cover_letter_content"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:lineSpacingMultiplier="1.25"
-                    android:textColor="@color/home_text_primary"
-                    android:textSize="15sp"
-                    tools:text="Dear Hiring Manager,\n\nI am writing to express my enthusiastic interest in the Software Engineer position..." />
+                    <TextView
+                        android:id="@+id/tv_generated_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cover_letter_generated_title"
+                        android:textColor="@color/brand_secondary"
+                        android:textSize="19sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_generated_cover_letter_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:lineSpacingMultiplier="1.25"
+                        android:textColor="@color/home_text_primary"
+                        android:textSize="15sp"
+                        tools:text="Dear Hiring Manager,\n\nI am writing to express my enthusiastic interest in the Software Engineer position..." />
+
+                </LinearLayout>
 
             </LinearLayout>
 
-        </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
 
-    </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
 
 </LinearLayout>

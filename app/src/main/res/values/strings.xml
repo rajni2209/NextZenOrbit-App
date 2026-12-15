@@ -280,12 +280,20 @@
     <string name="app_form_heading">Complete your application</string>
     <string name="app_form_description">Add your profile and contact details, then upload your resume. Our team will review everything before you can pay.</string>
 
-    <string name="app_stepper_step_1">Step\u00A01 of\u00A01</string>
-    <string name="app_stepper_step_2">Step\u00A01 of\u00A02</string>
-    <string name="app_stepper_step_3">Step\u00A01 of\u00A03</string>
-    <string name="app_stepper_step_4">Step\u00A02 of\u00A01</string>
-    <string name="app_stepper_step_5">Step\u00A02 of\u00A02</string>
+    <string name="app_stepper_step_1">1 of 5</string>
+    <string name="app_stepper_step_2">2 of 5</string>
+    <string name="app_stepper_step_3">3 of 5</string>
+    <string name="app_stepper_step_4">4 of 5</string>
+    <string name="app_stepper_step_5">5 of 5</string>
     <string name="cd_app_stepper">Application progress: %1$s</string>
+
+    <!-- Application Step Indicator -->
+    <string name="app_step_indicator_fmt">Step %1$d of 5 %2$s</string>
+    <string name="app_step_1_name">Basic &amp; personal information</string>
+    <string name="app_step_2_name">Professional experience &amp; preferences</string>
+    <string name="app_step_3_name">Online presence &amp; documents</string>
+    <string name="app_step_4_name">Voluntary self-identification</string>
+    <string name="app_step_5_name">Voluntary self-identification</string>
 
     <!-- Step 1 -->
     <string name="app_step_1_title">Step 1 of 1 · Basic &amp; personal information</string>
@@ -478,7 +486,7 @@
 
     <!-- Dashboard Quick Actions -->
     <string name="dashboard_section_quick_actions">Quick Actions</string>
-    <string name="dashboard_qa_create_resume_title">Create Resume</string>
+    <string name="dashboard_qa_create_resume_title">View Resume</string>
     <string name="dashboard_qa_create_resume_desc">AI-powered resume builder</string>
     <string name="dashboard_qa_create_resume_cta">Get Started</string>
     <string name="dashboard_qa_analyze_job_title">Analyze Job</string>
@@ -577,4 +585,132 @@
     <string name="cover_letter_btn_generating">Generating Cover Letter...</string>
     <string name="cover_letter_daily_usage">30 of 30 cover letters left today · resets 00:00 GMT</string>
     <string name="cover_letter_generated_title">Generated Cover Letter</string>
+
+    <!-- Job Analyzer -->
+    <string name="job_analyzer_title">Job Analyzer</string>
+    <string name="job_analyzer_badge_ai_powered">AI Powered</string>
+    <string name="job_analyzer_description">Paste a job description and let AI analyze the match with your resume. Get actionable insights to improve your application.</string>
+    <string name="job_analyzer_form_title">Job Description Analyzer</string>
+    <string name="job_analyzer_form_subtitle">Paste the job description and select a resume for AI-powered compatibility analysis.</string>
+    <string name="job_analyzer_label_compare_resume">Compare with Resume</string>
+    <string name="job_analyzer_label_job_description">Job Description</string>
+    <string name="job_analyzer_placeholder_job_description">Paste the full job description here...</string>
+    <string name="job_analyzer_char_counter_fmt">%1$d characters · Include requirements, responsibilities, and qualifications for best results</string>
+    <string name="job_analyzer_btn_analyze">Analyze Match</string>
+    <string name="job_analyzer_daily_usage">50 of 50 AI actions left today · resets 00:00 GMT</string>
+    <string name="job_analyzer_results_title">Job Analysis Results</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Manage your account preferences and security.</string>
+    <string name="settings_section_account">Account</string>
+    <string name="settings_account_subtitle">Your account information and login method.</string>
+    <string name="settings_label_email">Email</string>
+    <string name="settings_value_email">beta.client@nextzenorbit.com</string>
+    <string name="settings_label_user_id">User ID</string>
+    <string name="settings_value_user_id">a27ec535-93b5-40ae-aff7-0a029d64aada</string>
+    <string name="settings_msg_copied_email">Email address copied to clipboard</string>
+    <string name="settings_msg_copied_user_id">User ID copied to clipboard</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_appearance_subtitle">Customize your application theme.</string>
+    <string name="settings_label_dark_mode">Dark Mode</string>
+    <string name="settings_desc_dark_mode">Switch between light and dark themes.</string>
+    <string name="settings_section_password">Password</string>
+    <string name="settings_password_subtitle">Change your account password.</string>
+    <string name="settings_btn_change_password">Change Password</string>
+    <string name="settings_section_session">Session</string>
+    <string name="settings_session_subtitle">Manage your active session.</string>
+    <string name="settings_btn_sign_out">Sign Out</string>
+    <string name="settings_section_danger_zone">Danger Zone</string>
+    <string name="settings_danger_zone_subtitle">Irreversible actions. Proceed with caution.</string>
+    <string name="settings_btn_delete_account">Delete Account</string>
+
+    <!-- Subscription -->
+    <string name="subscription_title">Subscription</string>
+    <string name="subscription_subtitle">Manage your plan, billing, and usage.</string>
+    <string name="subscription_already_paid_title">Already paid?</string>
+    <string name="subscription_already_paid_subtitle">If checkout closed or your plan has not updated, check your payment here before trying another payment.</string>
+    <string name="subscription_hint_transaction_ref">Transaction reference (optional)</string>
+    <string name="subscription_btn_check_payment">Check Payment Status</string>
+    <string name="subscription_current_plan_title">Current Plan</string>
+    <string name="subscription_current_plan_subtitle">Your subscription details and billing information.</string>
+    <string name="subscription_label_period_ends">Current period ends</string>
+    <string name="subscription_usage_title">Usage</string>
+    <string name="subscription_usage_subtitle">Resource usage for the current billing period.</string>
+    <string name="subscription_label_ai_tokens">AI Tokens</string>
+    <string name="subscription_label_resumes">Resumes</string>
+    <string name="subscription_plans_title">Available Plans</string>
+    <string name="subscription_badge_current">Current</string>
+    <string name="subscription_terms_text">I understand there is No Job Guarantee and No Refunds. I agree to the Terms &amp; Refund Policy.</string>
+    <string name="subscription_choose_payment_method">Choose Payment Method</string>
+    <string name="subscription_method_card">Credit / Debit Card</string>
+    <string name="subscription_method_upi">UPI</string>
+    <string name="subscription_method_netbanking">Net Banking</string>
+    <string name="subscription_btn_pay_fmt">Pay in INR (%1$s)</string>
+
+    <!-- Job Search -->
+    <string name="job_search_title">Job Search</string>
+    <string name="job_search_subtitle">Find your next opportunity. Search jobs and add them to your auto-apply queue.</string>
+    <string name="job_search_label_keywords">Job title / keywords</string>
+    <string name="job_search_hint_keywords">e.g., Android Developer, Data Analyst</string>
+    <string name="job_search_label_location">City or region</string>
+    <string name="job_search_hint_location">e.g., Hyderabad, New York</string>
+    <string name="job_search_helper_location">Leave blank for nationwide search.</string>
+    <string name="job_search_label_country">Country</string>
+    <string name="job_search_label_sort_by">Sort by</string>
+    <string name="job_search_label_more_filters">More filters</string>
+    <string name="job_search_label_min_salary">Minimum annual salary (INR)</string>
+    <string name="job_search_hint_min_salary">e.g., 6,00,000</string>
+    <string name="job_search_label_max_salary">Maximum annual salary (INR)</string>
+    <string name="job_search_hint_max_salary">e.g., 18,00,000</string>
+    <string name="job_search_label_exclude_keywords">Exclude keywords</string>
+    <string name="job_search_hint_exclude_keywords">e.g., internship, trainee</string>
+    <string name="job_search_label_posted_within">Posted within</string>
+    <string name="job_search_label_employment_type">Employment type</string>
+    <string name="job_search_remote_guidance">For remote roles, include “remote” in keywords. Work arrangement and sponsorship still need verification in the original listing.</string>
+    <string name="job_search_btn_search">Search jobs</string>
+    <string name="job_search_btn_queue_fmt">Queue (%1$d)</string>
+    <string name="job_search_results_title">Job Search Results</string>
+    <string name="auto_apply_queue_title">Auto-Apply Queue</string>
+
+    <!-- Application Tracker -->
+    <string name="app_tracker_title">Application Tracker</string>
+    <string name="app_tracker_subtitle">Track your job applications from applied to offer. Stay organized and never miss a follow-up.</string>
+    <string name="app_tracker_stat_total_fmt">%1$d total</string>
+    <string name="app_tracker_stat_interviews_fmt">%1$d interviews</string>
+    <string name="app_tracker_stat_offers_fmt">%1$d offers</string>
+    <string name="app_tracker_stat_pending_fmt">%1$d pending follow-ups</string>
+    <string name="app_tracker_hint_search">Search company or role</string>
+    <string name="app_tracker_status_all">All statuses</string>
+    <string name="app_tracker_status_applied">Applied</string>
+    <string name="app_tracker_status_screening">Screening</string>
+    <string name="app_tracker_status_interview">Interview</string>
+    <string name="app_tracker_status_offer">Offer</string>
+    <string name="app_tracker_apps_count_fmt">Applications (%1$d)</string>
+    <string name="app_tracker_btn_add_app">+ Add Application</string>
+    <string name="app_tracker_empty_title">No applications yet</string>
+    <string name="app_tracker_empty_subtitle">Track your job applications by adding your first application.</string>
+    <string name="app_sheet_add_title">Add Application</string>
+    <string name="app_sheet_label_company">Company *</string>
+    <string name="app_sheet_hint_company">e.g., Google</string>
+    <string name="app_sheet_label_position">Position *</string>
+    <string name="app_sheet_hint_position">e.g., Senior Software Engineer</string>
+    <string name="app_sheet_label_job_url">Job URL</string>
+    <string name="app_sheet_hint_job_url">https://...</string>
+    <string name="app_sheet_label_status">Status</string>
+    <string name="app_sheet_label_follow_up">Follow-up Date</string>
+    <string name="app_sheet_hint_follow_up">dd-mm-yyyy</string>
+    <string name="app_sheet_label_notes">Notes</string>
+    <string name="app_sheet_hint_notes">Any additional notes...</string>
+    <string name="app_sheet_btn_cancel">Cancel</string>
+    <string name="app_sheet_btn_add">Add</string>
+
+    <!-- My Resumes -->
+    <string name="my_resumes_title">My Resumes</string>
+    <string name="my_resumes_subtitle">Manage your tailored resumes. Use AI to optimize for each job.</string>
+    <string name="my_resumes_upload_box_text">Upload Resume</string>
+    <string name="my_resumes_file_selected_fmt">Selected document: %1$s</string>
+
+    <!-- Legal & Policies Link -->
+    <string name="legal_and_policies_link">Legal &amp; Policies</string>
 </resources>

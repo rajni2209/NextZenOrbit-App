@@ -6,14 +6,6 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <include
-        android:id="@+id/include_policy_back_bar"
-        layout="@layout/component_legal_back_bar"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/walkthrough_horizontal_padding"
-        android:layout_marginEnd="@dimen/walkthrough_horizontal_padding" />
-
     <androidx.core.widget.NestedScrollView
         android:id="@+id/nsv_policy_detail"
         android:layout_width="match_parent"

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card_match_score"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Circular Progress Indicator -->
+        <com.nextzenorbit.app.feature.dashboard.ui.CircularScoreView
+            android:id="@+id/circular_score_view"
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:layout_marginEnd="12dp" />
+
+        <!-- Score Description & Progress Bar -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_match_score_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Match Score"
+                android:textColor="@color/home_text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_match_score_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:lineSpacingMultiplier="1.15"
+                android:text="Good match with room for improvement. Consider enhancing the gaps below."
+                android:textColor="@color/home_text_secondary"
+                android:textSize="13sp" />
+
+            <!-- Horizontal Progress Bar -->
+            <ProgressBar
+                android:id="@+id/pb_horizontal_match_score"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="140dp"
+                android:layout_height="6dp"
+                android:layout_marginTop="10dp"
+                android:max="100"
+                android:progress="72"
+                android:progressDrawable="@drawable/bg_score_progress_bar" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

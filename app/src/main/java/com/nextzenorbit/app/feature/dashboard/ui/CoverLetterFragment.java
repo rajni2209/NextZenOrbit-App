@@ -89,6 +89,8 @@ public class CoverLetterFragment extends Fragment {
         final int baseStart = introView.getPaddingStart();
         final int baseEnd = introView.getPaddingEnd();
 
+        binding.llCoverLetterFormCard.setClipToOutline(true);
+
         ViewCompat.setOnApplyWindowInsetsListener(binding.llCoverLetterRoot, (v, windowInsets) -> {
             Insets sysInsets = windowInsets.getInsets(
                     WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout()
@@ -100,10 +102,10 @@ public class CoverLetterFragment extends Fragment {
                     UiUtils.dpToPxInt(requireContext(), 8)
             );
             contentView.setPaddingRelative(
-                    baseStart + sysInsets.left,
-                    UiUtils.dpToPxInt(requireContext(), 4),
-                    baseEnd + sysInsets.right,
-                    sysInsets.bottom + UiUtils.dpToPxInt(requireContext(), 28)
+                    contentView.getPaddingStart(),
+                    contentView.getPaddingTop(),
+                    contentView.getPaddingEnd(),
+                    sysInsets.bottom + UiUtils.dpToPxInt(requireContext(), 16)
             );
             return windowInsets;
         });
@@ -184,7 +186,9 @@ public class CoverLetterFragment extends Fragment {
             if (isGenerating) {
                 return;
             }
-            // Future backend AI integration hook
+            if (getActivity() instanceof DashboardActivity) {
+                ((DashboardActivity) getActivity()).openGeneratedCoverLetterScreen();
+            }
         });
     }
 

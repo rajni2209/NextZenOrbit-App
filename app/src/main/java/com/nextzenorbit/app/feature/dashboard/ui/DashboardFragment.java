@@ -46,6 +46,12 @@ public class DashboardFragment extends Fragment {
         void onDashboardPlaceholderAction(@NonNull String featureTitle);
 
         void onUploadResumePlaceholderClicked();
+
+        void onViewResumeClicked();
+
+        void onAnalyseJobClicked();
+
+        void onTrackApplicationClicked();
     }
 
     private static final long ENTRANCE_DURATION_MS = 270L;
@@ -212,7 +218,12 @@ public class DashboardFragment extends Fragment {
                 R.string.dashboard_qa_create_resume_title,
                 R.string.dashboard_qa_create_resume_desc,
                 R.string.dashboard_qa_create_resume_cta,
-                false
+                false,
+                v -> {
+                    if (actionListener != null) {
+                        actionListener.onViewResumeClicked();
+                    }
+                }
         );
 
         bindQuickActionCard(
@@ -224,7 +235,12 @@ public class DashboardFragment extends Fragment {
                 R.string.dashboard_qa_analyze_job_title,
                 R.string.dashboard_qa_analyze_job_desc,
                 R.string.dashboard_qa_analyze_job_cta,
-                true
+                true,
+                v -> {
+                    if (actionListener != null) {
+                        actionListener.onAnalyseJobClicked();
+                    }
+                }
         );
 
         bindQuickActionCard(
@@ -236,7 +252,12 @@ public class DashboardFragment extends Fragment {
                 R.string.dashboard_qa_track_app_title,
                 R.string.dashboard_qa_track_app_desc,
                 R.string.dashboard_qa_track_app_cta,
-                false
+                false,
+                v -> {
+                    if (actionListener != null) {
+                        actionListener.onTrackApplicationClicked();
+                    }
+                }
         );
     }
 
@@ -249,7 +270,8 @@ public class DashboardFragment extends Fragment {
             @StringRes int titleRes,
             @StringRes int descriptionRes,
             @StringRes int ctaRes,
-            boolean showAiBadge
+            boolean showAiBadge,
+            @NonNull View.OnClickListener clickListener
     ) {
         Context context = requireContext();
         cardBinding.qaCardContainer.setBackgroundResource(cardBackgroundRes);
@@ -266,8 +288,6 @@ public class DashboardFragment extends Fragment {
         cardBinding.btnQaAction.setText(ctaRes);
         applyResponsiveQuickActionLayout(cardBinding);
 
-        String title = getString(titleRes);
-        View.OnClickListener clickListener = v -> notifyPlaceholderAction(title);
         UiUtils.attachPressScaleFeedback(cardBinding.qaCardContainer, PRESS_SCALE);
         UiUtils.attachPressScaleFeedback(cardBinding.btnQaAction, PRESS_SCALE);
         cardBinding.qaCardContainer.setOnClickListener(clickListener);
