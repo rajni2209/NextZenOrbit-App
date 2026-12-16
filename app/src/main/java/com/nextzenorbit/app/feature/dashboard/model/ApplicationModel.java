@@ -11,19 +11,19 @@ public class ApplicationModel {
     @NonNull
     private final String id;
     @NonNull
-    private final String company;
+    private String company;
     @NonNull
-    private final String position;
+    private String position;
     @NonNull
     private String status; // "Applied", "Screening", "Interview", "Offer"
     @NonNull
-    private final String appliedDate;
+    private String appliedDate;
     @Nullable
-    private final String jobUrl;
+    private String jobUrl;
     @Nullable
-    private final String followUpDate;
+    private String followUpDate;
     @Nullable
-    private final String notes;
+    private String notes;
 
     public ApplicationModel(
             @NonNull String id,
@@ -55,9 +55,17 @@ public class ApplicationModel {
         return company;
     }
 
+    public void setCompany(@NonNull String company) {
+        this.company = company;
+    }
+
     @NonNull
     public String getPosition() {
         return position;
+    }
+
+    public void setPosition(@NonNull String position) {
+        this.position = position;
     }
 
     @NonNull
@@ -74,9 +82,17 @@ public class ApplicationModel {
         return appliedDate;
     }
 
+    public void setAppliedDate(@NonNull String appliedDate) {
+        this.appliedDate = appliedDate;
+    }
+
     @Nullable
     public String getJobUrl() {
         return jobUrl;
+    }
+
+    public void setJobUrl(@Nullable String jobUrl) {
+        this.jobUrl = jobUrl;
     }
 
     @Nullable
@@ -84,8 +100,16 @@ public class ApplicationModel {
         return followUpDate;
     }
 
+    public void setFollowUpDate(@Nullable String followUpDate) {
+        this.followUpDate = followUpDate;
+    }
+
     @Nullable
     public String getNotes() {
         return notes;
+    }
+
+    public void setNotes(@Nullable String notes) {
+        this.notes = notes;
     }
 }

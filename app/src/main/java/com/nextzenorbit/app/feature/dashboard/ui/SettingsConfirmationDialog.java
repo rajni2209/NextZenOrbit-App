@@ -20,8 +20,8 @@ import com.nextzenorbit.app.core.utils.UiUtils;
 import com.nextzenorbit.app.databinding.DialogSettingsConfirmationBinding;
 
 /**
- * Reusable centered DialogFragment displaying confirmation popups for Sign Out and Delete Account
- * actions with transparent window backgrounds, scale animations, and UI-only dismissal actions.
+ * Reusable centered DialogFragment displaying confirmation popups for Sign Out, Delete Account,
+ * Delete Offer, and Delete Application with transparent window backgrounds and scale animations.
  */
 public class SettingsConfirmationDialog extends DialogFragment {
 
@@ -30,10 +30,14 @@ public class SettingsConfirmationDialog extends DialogFragment {
 
     public static final int TYPE_SIGN_OUT = 1;
     public static final int TYPE_DELETE_ACCOUNT = 2;
+    public static final int TYPE_DELETE_OFFER = 3;
+    public static final int TYPE_DELETE_APPLICATION = 4;
 
     @Nullable
     private DialogSettingsConfirmationBinding binding;
     private int actionType = TYPE_SIGN_OUT;
+    @Nullable
+    private Runnable onConfirmRunnable;
 
     public static SettingsConfirmationDialog newInstanceForSignOut() {
         SettingsConfirmationDialog fragment = new SettingsConfirmationDialog();
@@ -49,6 +53,28 @@ public class SettingsConfirmationDialog extends DialogFragment {
         args.putInt(ARG_ACTION_TYPE, TYPE_DELETE_ACCOUNT);
         fragment.setArguments(args);
         return fragment;
+    }
+
+    public static SettingsConfirmationDialog newInstanceForDeleteOffer(@NonNull Runnable onConfirm) {
+        SettingsConfirmationDialog fragment = new SettingsConfirmationDialog();
+        Bundle args = new Bundle();
+        args.putInt(ARG_ACTION_TYPE, TYPE_DELETE_OFFER);
+        fragment.setArguments(args);
+        fragment.setOnConfirmRunnable(onConfirm);
+        return fragment;
+    }
+
+    public static SettingsConfirmationDialog newInstanceForDeleteApplication(@NonNull Runnable onConfirm) {
+        SettingsConfirmationDialog fragment = new SettingsConfirmationDialog();
+        Bundle args = new Bundle();
+        args.putInt(ARG_ACTION_TYPE, TYPE_DELETE_APPLICATION);
+        fragment.setArguments(args);
+        fragment.setOnConfirmRunnable(onConfirm);
+        return fragment;
+    }
+
+    public void setOnConfirmRunnable(@Nullable Runnable onConfirmRunnable) {
+        this.onConfirmRunnable = onConfirmRunnable;
     }
 
     @Override
@@ -111,7 +137,6 @@ public class SettingsConfirmationDialog extends DialogFragment {
         }
 
         if (actionType == TYPE_DELETE_ACCOUNT) {
-            // Delete Account styling
             binding.flDialogIconContainer.setBackgroundResource(R.drawable.bg_destructive_icon);
             binding.ivDialogIcon.setImageResource(R.drawable.ic_close);
             binding.ivDialogIcon.setColorFilter(ContextCompat.getColor(requireContext(), R.color.status_error));
@@ -126,8 +151,35 @@ public class SettingsConfirmationDialog extends DialogFragment {
             binding.btnDialogConfirm.setBackgroundResource(R.drawable.bg_destructive_button);
             binding.tvDialogConfirmText.setText("Delete");
 
+        } else if (actionType == TYPE_DELETE_OFFER) {
+            binding.flDialogIconContainer.setBackgroundResource(R.drawable.bg_destructive_icon);
+            binding.ivDialogIcon.setImageResource(R.drawable.ic_close);
+            binding.ivDialogIcon.setColorFilter(ContextCompat.getColor(requireContext(), R.color.status_error));
+
+            binding.tvDialogTitle.setText("Delete Offer");
+            binding.tvDialogTitle.setTextColor(ContextCompat.getColor(requireContext(), R.color.status_error));
+
+            binding.tvDialogDescription.setText("Are you sure you want to delete this offer?");
+            binding.tvDialogWarning.setVisibility(View.GONE);
+
+            binding.btnDialogConfirm.setBackgroundResource(R.drawable.bg_destructive_button);
+            binding.tvDialogConfirmText.setText("Delete");
+
+        } else if (actionType == TYPE_DELETE_APPLICATION) {
+            binding.flDialogIconContainer.setBackgroundResource(R.drawable.bg_destructive_icon);
+            binding.ivDialogIcon.setImageResource(R.drawable.ic_close);
+            binding.ivDialogIcon.setColorFilter(ContextCompat.getColor(requireContext(), R.color.status_error));
+
+            binding.tvDialogTitle.setText("Delete Application");
+            binding.tvDialogTitle.setTextColor(ContextCompat.getColor(requireContext(), R.color.status_error));
+
+            binding.tvDialogDescription.setText("Are you sure you want to delete this application?");
+            binding.tvDialogWarning.setVisibility(View.GONE);
+
+            binding.btnDialogConfirm.setBackgroundResource(R.drawable.bg_destructive_button);
+            binding.tvDialogConfirmText.setText("Delete");
+
         } else {
-            // Sign Out styling
             binding.flDialogIconContainer.setBackgroundResource(R.drawable.bg_dashboard_qa_analyzer_icon);
             binding.ivDialogIcon.setImageResource(R.drawable.ic_close);
             binding.ivDialogIcon.setColorFilter(ContextCompat.getColor(requireContext(), R.color.brand_secondary));
@@ -155,7 +207,12 @@ public class SettingsConfirmationDialog extends DialogFragment {
         UiUtils.attachPressScaleFeedback(btnConfirm, PRESS_SCALE);
 
         btnCancel.setOnClickListener(v -> dismiss());
-        btnConfirm.setOnClickListener(v -> dismiss()); // UI-only dismissal
+        btnConfirm.setOnClickListener(v -> {
+            if (onConfirmRunnable != null) {
+                onConfirmRunnable.run();
+            }
+            dismiss();
+        });
     }
 
     @Override

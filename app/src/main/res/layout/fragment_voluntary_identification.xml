@@ -29,7 +29,8 @@
             android:clipToPadding="false"
             android:fillViewport="true"
             android:overScrollMode="ifContentScrolls"
-            android:scrollbars="vertical">
+            android:scrollbars="none"
+            android:fadeScrollbars="true">
 
             <LinearLayout
                 android:id="@+id/ll_step_4_content"

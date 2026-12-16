@@ -141,6 +141,24 @@ public class ApplicationsFragment extends Fragment {
         RecyclerView rv = binding.rvApplicationsList;
         rv.setLayoutManager(new LinearLayoutManager(requireContext()));
         adapter = new ApplicationsAdapter();
+        adapter.setOnApplicationMenuActionListener(new ApplicationsAdapter.OnApplicationMenuActionListener() {
+            @Override
+            public void onEditApplication(@NonNull ApplicationModel application) {
+                AddApplicationBottomSheet sheet = new AddApplicationBottomSheet();
+                sheet.setApplicationToEdit(application);
+                sheet.setOnApplicationAddedListener(app -> refreshAllData());
+                sheet.show(getChildFragmentManager(), "edit_application_bottom_sheet");
+            }
+
+            @Override
+            public void onDeleteApplication(@NonNull ApplicationModel application) {
+                SettingsConfirmationDialog dialog = SettingsConfirmationDialog.newInstanceForDeleteApplication(() -> {
+                    masterApplicationsList.remove(application);
+                    refreshAllData();
+                });
+                dialog.show(getChildFragmentManager(), "delete_application_confirmation_dialog");
+            }
+        });
         rv.setAdapter(adapter);
     }
 

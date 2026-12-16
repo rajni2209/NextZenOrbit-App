@@ -64,6 +64,10 @@ public class OfferCompareFragment extends Fragment {
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
+        if (binding != null) {
+            binding.nsvOfferCompareContent.setVerticalScrollBarEnabled(false);
+            binding.nsvOfferCompareContent.setHorizontalScrollBarEnabled(false);
+        }
         applyWindowInsets();
         loadSavedOffers();
         renderOffers();
@@ -208,6 +212,12 @@ public class OfferCompareFragment extends Fragment {
 
     private View renderExpandedForm(@NonNull LayoutInflater inflater, @NonNull ViewGroup container, @NonNull OfferInput offer, int index) {
         View form = inflater.inflate(R.layout.item_offer_expanded, container, false);
+
+        androidx.core.widget.NestedScrollView nsvExpanded = form.findViewById(R.id.nsv_expanded_form_content);
+        if (nsvExpanded != null) {
+            nsvExpanded.setVerticalScrollBarEnabled(false);
+            nsvExpanded.setHorizontalScrollBarEnabled(false);
+        }
 
         TextView tvTitle = form.findViewById(R.id.tv_expanded_offer_title);
         View ivChevron = form.findViewById(R.id.iv_expanded_chevron);
@@ -394,23 +404,15 @@ public class OfferCompareFragment extends Fragment {
         if (offers.size() <= 1) {
             return;
         }
-        Context context = getContext();
-        if (context == null) {
-            return;
-        }
-        new AlertDialog.Builder(context)
-                .setTitle("Delete Offer")
-                .setMessage("Are you sure you want to delete Offer " + offers.get(index).getOfferNumber() + "?")
-                .setPositiveButton("Delete", (dialog, which) -> {
-                    offers.remove(index);
-                    for (int i = 0; i < offers.size(); i++) {
-                        offers.get(i).setOfferNumber(i + 1);
-                    }
-                    renderOffers();
-                    saveOffersToStorage();
-                })
-                .setNegativeButton("Cancel", null)
-                .show();
+        SettingsConfirmationDialog dialog = SettingsConfirmationDialog.newInstanceForDeleteOffer(() -> {
+            offers.remove(index);
+            for (int i = 0; i < offers.size(); i++) {
+                offers.get(i).setOfferNumber(i + 1);
+            }
+            renderOffers();
+            saveOffersToStorage();
+        });
+        dialog.show(getChildFragmentManager(), "delete_offer_confirmation_dialog");
     }
 
     private void setupActionButtons() {

@@ -1,6 +1,7 @@
 package com.nextzenorbit.app.feature.dashboard.ui;
 
 import android.app.DatePickerDialog;
+import android.app.Dialog;
 import android.content.Context;
 import android.os.Bundle;
 import android.text.Editable;
@@ -12,6 +13,7 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
+import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment;
 import com.nextzenorbit.app.R;
 import com.nextzenorbit.app.core.utils.UiUtils;
@@ -27,7 +29,7 @@ import java.util.Locale;
 import java.util.UUID;
 
 /**
- * BottomSheetDialogFragment for entering a new job application with required company/position validation,
+ * BottomSheetDialogFragment for entering or editing a job application with required company/position validation,
  * status dropdown, and native Android date picker.
  */
 public class AddApplicationBottomSheet extends BottomSheetDialogFragment {
@@ -44,6 +46,8 @@ public class AddApplicationBottomSheet extends BottomSheetDialogFragment {
     private BottomSheetAddApplicationBinding binding;
     @Nullable
     private OnApplicationAddedListener listener;
+    @Nullable
+    private ApplicationModel applicationToEdit;
 
     private String selectedStatus = "Applied";
     @Nullable
@@ -51,6 +55,10 @@ public class AddApplicationBottomSheet extends BottomSheetDialogFragment {
 
     public void setOnApplicationAddedListener(@Nullable OnApplicationAddedListener listener) {
         this.listener = listener;
+    }
+
+    public void setApplicationToEdit(@Nullable ApplicationModel applicationToEdit) {
+        this.applicationToEdit = applicationToEdit;
     }
 
     @Override
@@ -77,6 +85,45 @@ public class AddApplicationBottomSheet extends BottomSheetDialogFragment {
         setupDatePicker();
         setupValidation();
         setupAddButton();
+        populateFormIfEditing();
+    }
+
+    @Override
+    public void onStart() {
+        super.onStart();
+        Dialog dialog = getDialog();
+        if (dialog instanceof BottomSheetDialog) {
+            BottomSheetDialog bsDialog = (BottomSheetDialog) dialog;
+            View bottomSheet = bsDialog.findViewById(com.google.android.material.R.id.design_bottom_sheet);
+            if (bottomSheet != null) {
+                bottomSheet.setBackground(new android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT));
+            }
+        }
+    }
+
+    private void populateFormIfEditing() {
+        if (binding == null || applicationToEdit == null) {
+            return;
+        }
+        binding.tvSheetTitle.setText("Edit Application");
+        binding.tvSheetBtnAddText.setText("Save Changes");
+
+        binding.etSheetCompany.setText(applicationToEdit.getCompany());
+        binding.etSheetPosition.setText(applicationToEdit.getPosition());
+        if (applicationToEdit.getJobUrl() != null) {
+            binding.etSheetJobUrl.setText(applicationToEdit.getJobUrl());
+        }
+        selectedStatus = applicationToEdit.getStatus();
+        binding.tvSheetSelectedStatus.setText(selectedStatus);
+
+        if (applicationToEdit.getFollowUpDate() != null) {
+            selectedFollowUpDateFormatted = applicationToEdit.getFollowUpDate();
+            binding.tvSheetSelectedDate.setText(selectedFollowUpDateFormatted);
+        }
+        if (applicationToEdit.getNotes() != null) {
+            binding.etSheetNotes.setText(applicationToEdit.getNotes());
+        }
+        validateForm();
     }
 
     private void setupCloseAndCancel() {
@@ -209,22 +256,35 @@ public class AddApplicationBottomSheet extends BottomSheetDialogFragment {
                 return;
             }
 
-            SimpleDateFormat todayFmt = new SimpleDateFormat("d MMM", Locale.US);
-            String appliedDateStr = todayFmt.format(Calendar.getInstance().getTime());
+            if (applicationToEdit != null) {
+                applicationToEdit.setCompany(company);
+                applicationToEdit.setPosition(position);
+                applicationToEdit.setStatus(selectedStatus);
+                applicationToEdit.setJobUrl(jobUrl.isEmpty() ? null : jobUrl);
+                applicationToEdit.setFollowUpDate(selectedFollowUpDateFormatted);
+                applicationToEdit.setNotes(notes.isEmpty() ? null : notes);
 
-            ApplicationModel app = new ApplicationModel(
-                    UUID.randomUUID().toString(),
-                    company,
-                    position,
-                    selectedStatus,
-                    appliedDateStr,
-                    jobUrl.isEmpty() ? null : jobUrl,
-                    selectedFollowUpDateFormatted,
-                    notes.isEmpty() ? null : notes
-            );
+                if (listener != null) {
+                    listener.onApplicationAdded(applicationToEdit);
+                }
+            } else {
+                SimpleDateFormat todayFmt = new SimpleDateFormat("d MMM", Locale.US);
+                String appliedDateStr = todayFmt.format(Calendar.getInstance().getTime());
 
-            if (listener != null) {
-                listener.onApplicationAdded(app);
+                ApplicationModel app = new ApplicationModel(
+                        UUID.randomUUID().toString(),
+                        company,
+                        position,
+                        selectedStatus,
+                        appliedDateStr,
+                        jobUrl.isEmpty() ? null : jobUrl,
+                        selectedFollowUpDateFormatted,
+                        notes.isEmpty() ? null : notes
+                );
+
+                if (listener != null) {
+                    listener.onApplicationAdded(app);
+                }
             }
 
             dismiss();

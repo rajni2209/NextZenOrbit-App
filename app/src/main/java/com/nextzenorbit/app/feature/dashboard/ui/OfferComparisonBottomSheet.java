@@ -1,5 +1,6 @@
 package com.nextzenorbit.app.feature.dashboard.ui;
 
+import android.app.Dialog;
 import android.content.Context;
 import android.graphics.Color;
 import android.graphics.Typeface;
@@ -15,6 +16,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
+import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment;
 import com.nextzenorbit.app.R;
 import com.nextzenorbit.app.core.utils.UiUtils;
@@ -70,6 +72,19 @@ public class OfferComparisonBottomSheet extends BottomSheetDialogFragment {
         setupHeader();
         setupWinnerSummary();
         setupComparisonTable();
+    }
+
+    @Override
+    public void onStart() {
+        super.onStart();
+        Dialog dialog = getDialog();
+        if (dialog instanceof BottomSheetDialog) {
+            BottomSheetDialog bsDialog = (BottomSheetDialog) dialog;
+            View bottomSheet = bsDialog.findViewById(com.google.android.material.R.id.design_bottom_sheet);
+            if (bottomSheet != null) {
+                bottomSheet.setBackground(new android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT));
+            }
+        }
     }
 
     private void setupHeader() {

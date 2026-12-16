@@ -67,6 +67,7 @@ public class NotificationsBottomSheet extends BottomSheetDialogFragment {
             BottomSheetDialog bsDialog = (BottomSheetDialog) dialog;
             View bottomSheet = bsDialog.findViewById(com.google.android.material.R.id.design_bottom_sheet);
             if (bottomSheet != null) {
+                bottomSheet.setBackground(new android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT));
                 int displayHeight = getResources().getDisplayMetrics().heightPixels;
                 int targetHeight = Math.round(displayHeight * 0.75f);
 

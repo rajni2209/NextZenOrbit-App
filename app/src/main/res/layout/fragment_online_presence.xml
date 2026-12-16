@@ -29,7 +29,8 @@
             android:clipToPadding="false"
             android:fillViewport="true"
             android:overScrollMode="ifContentScrolls"
-            android:scrollbars="vertical">
+            android:scrollbars="none"
+            android:fadeScrollbars="true">
 
             <LinearLayout
                 android:id="@+id/ll_step_3_content"
@@ -226,7 +227,8 @@
                     android:maxLines="8"
                     android:minHeight="@dimen/app_cover_letter_min_height"
                     android:overScrollMode="always"
-                    android:scrollbars="vertical"
+                    android:scrollbars="none"
+                    android:fadeScrollbars="true"
                     android:singleLine="false" />
 
                 <!-- How did you hear about us? (optional) -->

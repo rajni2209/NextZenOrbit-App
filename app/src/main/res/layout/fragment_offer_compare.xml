@@ -18,7 +18,8 @@
         android:clipToPadding="false"
         android:fillViewport="true"
         android:overScrollMode="ifContentScrolls"
-        android:scrollbars="none">
+        android:scrollbars="none"
+        android:fadeScrollbars="true">
 
         <LinearLayout
             android:id="@+id/ll_offer_compare_scroll_content"

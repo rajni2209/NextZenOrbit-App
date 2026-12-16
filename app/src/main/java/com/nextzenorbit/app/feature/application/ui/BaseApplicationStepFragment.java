@@ -25,6 +25,8 @@ public abstract class BaseApplicationStepFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
         NestedScrollView scrollView = getStepScrollView();
         if (scrollView != null) {
+            scrollView.setVerticalScrollBarEnabled(false);
+            scrollView.setHorizontalScrollBarEnabled(false);
             baseScrollBottomPadding = scrollView.getPaddingBottom();
             if (pendingImeBottomPadding > 0) {
                 applyScrollBottomPadding(scrollView);
