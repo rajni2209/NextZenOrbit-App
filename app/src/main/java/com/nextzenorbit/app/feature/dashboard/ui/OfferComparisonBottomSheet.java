@@ -80,7 +80,9 @@ public class OfferComparisonBottomSheet extends BottomSheetDialogFragment {
         Dialog dialog = getDialog();
         if (dialog instanceof BottomSheetDialog) {
             BottomSheetDialog bsDialog = (BottomSheetDialog) dialog;
-            View bottomSheet = bsDialog.findViewById(com.google.android.material.R.id.design_bottom_sheet);
+            int pkgResId = getResources().getIdentifier("design_bottom_sheet", "id", requireContext().getPackageName());
+            int resId = pkgResId != 0 ? pkgResId : getResources().getIdentifier("design_bottom_sheet", "id", "com.google.android.material");
+            View bottomSheet = resId != 0 ? bsDialog.findViewById(resId) : null;
             if (bottomSheet != null) {
                 bottomSheet.setBackground(new android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT));
             }
